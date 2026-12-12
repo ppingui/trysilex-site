@@ -9,7 +9,7 @@ Silex er en iPhone-app til dig, der vil stoppe med at spille om penge. Den bloke
 - **Enhed:** iPhone med iOS 17.0 eller nyere. Appen kører i stående format og har mørkt udseende. Silex findes også til Android (Google Play, Android 8.0 eller nyere). Siderne her beskriver iPhone-appen.
 - **Sprog:** 22: engelsk, dansk, finsk, forenklet kinesisk, fransk, indonesisk, italiensk, japansk, koreansk, nederlandsk, norsk, polsk, portugisisk (Brasilien), russisk, spansk, svensk, thai, traditionelt kinesisk, tyrkisk, tysk, ukrainsk og vietnamesisk.
 - **Konto:** ingen. Du skal ikke oprette dig og ikke logge ind. Dine data ligger på din telefon og, hvis du bruger iCloud, i din egen private iCloud-database.
-- **Pris:** på iPhone 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Se [Abonnement](https://trysilex.com/da/docs/subscriptions/).
+- **Pris:** 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Se [Abonnement](https://trysilex.com/da/docs/subscriptions/).
 
 ## Her kan du begynde
 

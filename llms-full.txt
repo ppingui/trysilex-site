@@ -1,6 +1,6 @@
 # Silex — Stop Gambling
 
-An iPhone and Android app that blocks gambling across the phone, runs a 90-day quit program built from CBT workbooks and gambling research, and tracks the money you keep. No accounts, no ads, and nothing a user writes leaves the phone. Built by Kyrylo Lozovyi. On iPhone: $29.99 once for lifetime access, or $2.99 a week, with no free trial (US prices; lower in many countries). On Android: weekly, or yearly with a 7-day free trial.
+An iPhone and Android app that blocks gambling across the phone, runs a 90-day quit program built from CBT workbooks and gambling research, and tracks the money you keep. No accounts, no ads, and nothing a user writes leaves the phone. Built by Kyrylo Lozovyi. $29.99 once for lifetime access, or $2.99 a week, with no free trial (US prices; lower in many countries).
 
 Silex is a wellness app, not medical care, and does not diagnose or treat any condition.
 
@@ -61,7 +61,7 @@ Language: en
 Description: Silex blocks gambling across your iPhone or Android phone, walks you through a 90-day quit program built from CBT workbooks, and counts the money you keep. No accounts, no ads, no profile of you.
 
 Silex is an app for iPhone and Android that blocks gambling across your whole phone, walks you through 90 days one at a time, and counts the money you didn't lose. No accounts. No ads. No profile of you. Ever.
-On iPhone: $29.99 once, or $2.99 a week (US prices). On Android: weekly, or yearly with a 7-day free trial.
+$29.99 once, or $2.99 a week (US prices). No free trial.
 
 ## One blocker is one tap from off. So Silex sets up five.
 - A system-wide DNS shield Covers every app and every browser.
@@ -94,7 +94,7 @@ Above: Kintsugi, the piece you earn by finishing a Reset day.
 What to do in the hour after you gamble again
 
 ## What it costs, plainly
-Silex is a paid app and it tells you so before you invest any time: after the intake questions you reach a paywall. On iPhone: $29.99 once for lifetime access with no subscription, or $2.99 per week, cancelled any time in your Apple account; there is no free trial (US prices; £29.99 and £2.99 in the UK, and less in many countries: the store shows yours before you pay). On Android: a weekly plan, or a yearly plan with a 7-day free trial, cancelled any time in your Google Play account.
+Silex is a paid app and it tells you so before you invest any time: after the intake questions you reach a paywall. $29.99 once for lifetime access with no subscription, or $2.99 per week, cancelled any time in your Apple or Google Play account; there is no free trial (US App Store prices; £29.99 and £2.99 in the UK, and less in many countries. Google Play prices can differ a little, and the store shows yours before you pay).
 The crisis helplines are one tap away on the subscribe screen, free, whether or not you ever pay. If a subscription ends, the urge button, the helplines and lapse support keep working. Those are safety features, and safety features should never sit behind a payment screen.
 
 ## Private because there is nothing to identify you by
@@ -134,7 +134,7 @@ Everything below is free to read, with no email required.
 ## Common questions
 
 Q: Is Silex free?
-A: No. On iPhone you pay once ($29.99, lifetime access, no subscription) or $2.99 a week, with no free trial (US prices). On Android it is a subscription: weekly, or yearly with a 7-day free trial. The crisis helplines are free on the subscribe screen whether or not you ever pay, and if a subscription ends, the urge button, the helplines and lapse support keep working.
+A: No. Silex is a paid app: you pay once ($29.99, lifetime access, no subscription) or $2.99 a week, with no free trial (US App Store prices; Google Play can differ a little). The crisis helplines are free on the subscribe screen whether or not you ever pay, and if a subscription ends, the urge button, the helplines and lapse support keep working.
 
 Q: Does Silex work on Android?
 A: Yes. Silex is on Google Play for Android 8.0 and later, with the same 90-day program, SOS button and money counter. On Android the system-wide shield runs through Private DNS (Android 9 and later). The iPhone app needs iOS 17 or later and adds a Safari content blocker.
@@ -203,7 +203,7 @@ App | Price | Platforms | Best for
 BetBlocker | Free, forever, no ads | iOS, Android, Windows, Mac, Linux, Fire OS | The first thing anyone should install
 Gamban | £4.99/month or £29.99/year, 7-day free trial | iOS, Android, Windows, Mac | Gambling across phone and computer
 GamBlock | Paid; not published on the homepage | Windows, Mac/iOS, Android | Maximum removal resistance on Windows/Android
-Silex (ours) | iPhone: $29.99 once or $2.99/week, no trial. Android: weekly, or yearly with a 7-day trial | iPhone, Android; free blocker extension for Chrome and Edge | Blocking plus a structured 90-day program
+Silex (ours) | $29.99 once or $2.99/week, no trial | iPhone, Android; free blocker extension for Chrome and Edge | Blocking plus a structured 90-day program
 iOS Screen Time | Free, built in | iPhone, iPad | Stopping reinstalls; needs someone else to hold the passcode
 
 ## BetBlocker: free, and not a lesser option
@@ -226,7 +226,7 @@ Two caveats. Its pricing isn't shown on the homepage, which makes comparison sho
 Source: gamblock.com, checked 10 August 2026. Claims are the vendor's, not ours.
 
 ## Silex: ours, so read this sceptically
-Silex is on iPhone and Android. On iPhone: $29.99 once for lifetime access, or $2.99 a week, with no free trial. On Android: weekly, or yearly with a 7-day free trial. It sets up a system-wide DNS shield that covers every app and browser, ships a Safari content blocker on iPhone built on a large bundled domain list, and walks you through setting up the layers it can't provide itself: self-exclusion, a bank block, killing promo emails.
+Silex is on iPhone and Android: $29.99 once for lifetime access, or $2.99 a week, with no free trial (App Store prices; Google Play can differ a little). It sets up a system-wide DNS shield that covers every app and browser, ships a Safari content blocker on iPhone built on a large bundled domain list, and walks you through setting up the layers it can't provide itself: self-exclusion, a bank block, killing promo emails.
 The actual reason it exists is the other half: a 90-day program written from clinical CBT material, an always-available urge button that is never paywalled, and a counter for the money you kept. Blocking buys ninety seconds; the program is about what you do with them.
 On a computer there is a free Silex browser extension for Chrome and Edge. It blocks the same gambling domain list inside that one browser and nothing else, so another browser or an app gets round it.
 Where it loses to the apps above: there is no desktop app. On a computer, only the browser extension. It costs more than BetBlocker, which is free. And it is new, with none of Gamban's operating history. If you want a blocker and nothing more, we are not the best-value answer, and saying otherwise would be the kind of claim this page exists to avoid.
@@ -333,7 +333,7 @@ Q: Can I stop myself turning Private DNS off?
 A: Not by itself. It's a Settings toggle, so it's a speed bump rather than a wall. A parental controls PIN that someone else keeps (Android 17 and later) can block apps and installs, but Google doesn't list Private DNS among the settings it locks. Family Link won't do it either: Google describes it for children and teens, and only under-18s need a parent's approval to stop it. Use a blocker that resists removal if you need one, and rely on the layers you can't undo at all: self-exclusion and a bank block.
 
 Q: Does Silex work on Android?
-A: Yes, on Android 8.0 and later, from Google Play. It sets up the Private DNS block from this page for you and adds a 90-day quit program, an urge button and a count of the money you keep; it is a paid subscription. If all you want is the block, the free setup on this page plus BetBlocker or Gamban does that job.
+A: Yes, on Android 8.0 and later, from Google Play. It sets up the Private DNS block from this page for you and adds a 90-day quit program, an urge button and a count of the money you keep; it is a paid app, bought once for lifetime access or by the week. If all you want is the block, the free setup on this page plus BetBlocker or Gamban does that job.
 
 Q: Will a VPN block gambling sites on Android?
 A: A standard VPN, no. It moves where your traffic exits, it doesn't filter it. Some privacy VPNs include a content-filtering DNS mode that does block gambling categories. Note that an active VPN can override your Private DNS setting, which is a common reason blocking silently stops working.
@@ -519,7 +519,7 @@ Silex is an iPhone app for people who want to stop gambling. It blocks gambling 
 - Device: iPhone with iOS 17.0 or later, in portrait, with a dark interface. Silex is also on Android (Google Play, Android 8.0 or later); these pages describe the iPhone app.
 - Languages: 22: English, Danish, Dutch, Finnish, French, German, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Simplified Chinese, Spanish, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
 - Account: none. There is no sign-up and no login. Your data lives on your phone and, if you use iCloud, in your own private iCloud database.
-- Price: on iPhone, $29.99 once for lifetime access or $2.99 a week, with no free trial (US prices). See Subscriptions.
+- Price: $29.99 once for lifetime access or $2.99 a week, with no free trial (US prices). See Subscriptions.
 
 ## Where to start
 - Getting started: what onboarding asks, and Day 1 with its three tips.
@@ -826,11 +826,11 @@ Description: Silex plans and prices: the one-time lifetime purchase and the week
 
 Silex is sold and billed by Apple through the App Store, or by Google through Google Play. Silex never sees your payment details.
 
-## Plans on iPhone
+## Plans
 - Lifetime. One payment, no subscription, nothing renews. Access stays for good.
 - Weekly. A subscription that renews every week until you cancel, which you can do any time.
 
-There is no free trial on iPhone.
+There is no free trial, on iPhone or on Android.
 Country | Weekly | Lifetime (one payment)
 United States | $2.99 | $29.99
 United Kingdom | £2.99 | £29.99
@@ -840,13 +840,10 @@ Denmark | 29 DKK | 249 DKK
 Finland | €2.99 | €34.99
 
 App Store prices, checked November 25, 2026.
-Prices are set country by country and are lower in many countries than in the US; the paywall always shows your local price before you confirm. The yearly plan is no longer sold on iPhone. If you already subscribe to it, it keeps working and renews as before until you cancel.
-
-## Plans on Android
-On Google Play, Silex is sold as a weekly subscription, or a yearly subscription that starts with a 7-day free trial. Nothing is charged when the trial starts, the app sends a notification two days before it ends if you've allowed notifications, and if you cancel before it ends you pay nothing. Google Play shows your price and the exact trial length before you confirm.
+Prices are set country by country and are lower in many countries than in the US; the paywall always shows your local price before you confirm. Google Play prices can differ a little from the App Store prices in the table. The yearly plan is no longer sold. If you already subscribe to it, it keeps working and renews as before until you cancel.
 
 ## Cancelling
-The lifetime purchase is not a subscription, so there is nothing to cancel. For the weekly plan, on your iPhone: Settings › your name › Subscriptions › Silex › Cancel Subscription. Silex's own Settings has a Manage subscription shortcut to the same place. Deleting the app does not cancel a subscription.
+The lifetime purchase is not a subscription, so there is nothing to cancel. For the weekly plan, on your iPhone: Settings › your name › Subscriptions › Silex › Cancel Subscription. Silex's own Settings has a Manage subscription shortcut to the same place. On Android: Google Play › your profile › Payments & subscriptions › Subscriptions › Silex › Cancel. Deleting the app does not cancel a subscription.
 
 ## Restoring a purchase
 New phone, or the paywall is showing even though you paid? Tap Restore on the paywall or Restore purchases in Settings, signed in with the Apple Account you bought with.
@@ -913,7 +910,7 @@ People usually look for an alternative for one of four reasons: they want it fre
 Option | Price | Platforms | Better than Gamban at
 BetBlocker | Free, no ads | iOS, Android, Windows, Mac, Linux, Fire OS | Cost, platform breadth, lockable periods up to 5 years
 GamBlock | Paid, not published on homepage | Windows, Apple, Android | Removal resistance on Windows and Android
-Silex (ours) | iPhone: $29.99 once or $2.99/wk, no trial. Android: weekly, or yearly with a 7-day trial | iPhone, Android | A 90-day program, urge tools, money-kept tracking
+Silex (ours) | $29.99 once or $2.99/wk, no trial | iPhone, Android | A 90-day program, urge tools, money-kept tracking
 NextDNS or Control D | NextDNS free up to 300,000 queries a month, then $1.99/month or $19.90/year; Control D has free resolvers and paid plans | Anything that can set DNS | Whole-network coverage, granular control
 iOS Screen Time + a filtering resolver | Free | iPhone, iPad | Costing nothing, if iPhone is your only risk
 
@@ -930,7 +927,7 @@ Not blocker apps but filtering DNS services with gambling categories you switch 
 Where Gamban wins: you have to be comfortable with profiles and DNS settings, and nothing stops you switching the profile off. There's no commitment mechanism at all.
 
 ### Silex: different product, not a cheaper Gamban
-iPhone and Android. On iPhone: $29.99 once for lifetime access, or $2.99 a week, with no free trial. On Android: weekly, or yearly with a 7-day free trial. It sets up a system-wide DNS shield covering every app and browser, ships a Safari content blocker on iPhone, and guides setup of the layers software can't provide: self-exclusion, bank blocks, killing promo emails.
+iPhone and Android, $29.99 once for lifetime access or $2.99 a week, with no free trial (App Store prices; Google Play can differ a little). It sets up a system-wide DNS shield covering every app and browser, ships a Safari content blocker on iPhone, and guides setup of the layers software can't provide: self-exclusion, bank blocks, killing promo emails.
 The reason to choose it is the other half: a 90-day program written from clinical CBT material, an urge button that is never paywalled, and a running total of the money you kept.
 Where Gamban wins, clearly: platforms. Gamban covers your laptop; Silex is a phone app, and on a computer there is only its free browser extension. Gamban also has years of operating history where we have months. If what you need is a blocker, Gamban or BetBlocker is the better buy and we'd rather say so than sell you the wrong thing.
 
@@ -1855,9 +1852,8 @@ Email support@trysilex.com. One person reads it, so replies usually take a day a
 If you are in crisis, don't wait for an email reply. The helplines at the bottom of this page are free, confidential and answer 24/7.
 
 ## Subscriptions
-- Prices. On iPhone: $29.99 once for lifetime access with no subscription, or $2.99 per week; there is no free trial (US prices). On Android: weekly, or yearly with a 7-day free trial. Prices are set country by country and are lower in many of them; the store shows yours before you pay.
+- Prices. $29.99 once for lifetime access with no subscription, or $2.99 per week; there is no free trial (US App Store prices; Google Play can differ a little). Prices are set country by country and are lower in many of them; the store shows yours before you pay.
 - Cancelling. The lifetime purchase is not a subscription, so there is nothing to cancel. For the weekly plan: Settings → your name → Subscriptions → Silex → Cancel Subscription. On Android: Google Play → your profile → Payments & subscriptions → Subscriptions → Silex → Cancel. Deleting the app does not cancel the subscription.
-- Trial (Android only). There is no free trial on iPhone. On Android, the yearly plan's 7-day trial charges nothing up front, and the app notifies you two days before it ends, if you've allowed notifications. Cancel any time before it ends and you pay nothing.
 - Refunds are handled by Apple or Google, not by us: reportaproblem.apple.com on iPhone, Google Play's order history on Android. We can't issue them, but tell us what went wrong anyway — it usually points at something worth fixing.
 - If your subscription lapses, the safety tools keep working. The urge button, the helplines and lapse support are free forever.
 
@@ -1935,7 +1931,7 @@ Language: es
 Description: Silex bloquea el juego en tu iPhone o Android, te acompaña en un programa de 90 días con base en la TCC y cuenta el dinero que guardas. Sin cuentas.
 
 Silex es una app para iPhone y Android que bloquea el juego en todo tu teléfono, te acompaña durante 90 días, uno a uno, y cuenta el dinero que no perdiste. Sin cuentas. Sin anuncios. Sin perfil tuyo. Nunca.
-En iPhone: pago único o plan semanal. En Android: plan semanal, o anual con 7 días de prueba gratis. El precio en tu moneda aparece en la tienda antes de pagar.
+Pago único o plan semanal, sin prueba gratis. El precio en tu moneda aparece en la tienda antes de pagar.
 
 ## Un bloqueador está a un toque de apagarse. Por eso Silex configura cinco.
 - Un escudo DNS para todo el sistema Cubre cada app y cada navegador.
@@ -1967,7 +1963,7 @@ Dejar el juego no es una línea recta, y una app que pone tu progreso a cero en 
 Arriba: Kintsugi, la pieza que ganas al completar un día de reinicio.
 
 ## Lo que cuesta, sin rodeos
-Silex es una app de pago y te lo dice antes de que inviertas tiempo: después de las preguntas iniciales llegas a la pantalla de suscripción. En iPhone hay un pago único, con acceso para siempre y sin suscripción, y un plan semanal; no hay prueba gratis. En Android hay un plan semanal y uno anual con 7 días de prueba gratis. El precio exacto en tu moneda aparece en la tienda antes de pagar. Los planes semanal y anual se cancelan cuando quieras desde tu cuenta de Apple o de Google Play.
+Silex es una app de pago y te lo dice antes de que inviertas tiempo: después de las preguntas iniciales llegas a la pantalla de suscripción. Hay un pago único, con acceso para siempre y sin suscripción, y un plan semanal; no hay prueba gratis. El precio exacto en tu moneda aparece en la tienda antes de pagar. El plan semanal se cancela cuando quieras desde tu cuenta de Apple o de Google Play.
 Las líneas de crisis están a un toque en la pantalla de suscripción, gratis, pagues o no. Si la suscripción termina, el botón de ayuda para los impulsos, las líneas de crisis y el apoyo tras una recaída siguen funcionando. Son funciones de seguridad, y la seguridad nunca debería estar detrás de un pago.
 
 ## Privada porque no hay nada que te identifique
@@ -1990,7 +1986,7 @@ Todo esto es gratis de leer, sin pedirte el correo.
 ## Preguntas frecuentes
 
 Q: ¿Silex es gratis?
-A: No. En iPhone pagas una sola vez (acceso para siempre, sin suscripción) o por semana, y no hay prueba gratis. En Android es una suscripción: semanal, o anual con 7 días de prueba gratis. El precio exacto en tu moneda aparece en la tienda antes de pagar. Las líneas de crisis son gratis en la pantalla de suscripción, pagues o no, y si la suscripción termina, el botón de ayuda para los impulsos, las líneas de crisis y el apoyo tras una recaída siguen funcionando.
+A: No. Silex es de pago: pagas una sola vez (acceso para siempre, sin suscripción) o por semana, y no hay prueba gratis. El precio exacto en tu moneda aparece en la tienda antes de pagar. Las líneas de crisis son gratis en la pantalla de suscripción, pagues o no, y si la suscripción termina, el botón de ayuda para los impulsos, las líneas de crisis y el apoyo tras una recaída siguen funcionando.
 
 Q: ¿Silex funciona en Android?
 A: Sí. Silex está en Google Play para Android 8.0 o posterior, con el mismo programa de 90 días, el botón SOS y el contador de dinero. En Android el escudo para todo el sistema funciona con DNS privado (Android 9 o posterior). La app de iPhone necesita iOS 17 o posterior y añade un bloqueador de contenido de Safari.
@@ -3530,7 +3526,7 @@ Language: sv
 Description: Silex blockerar spel om pengar i din iPhone eller Android, tar dig genom 90 dagar byggda på KBT-böcker och räknar pengarna du behåller. Inget konto.
 
 Silex är en app för iPhone och Android som blockerar spel om pengar i hela telefonen, tar dig genom 90 dagar, en i taget, och räknar pengarna du inte förlorade. Inget konto. Inga annonser. Ingen profil på dig. Aldrig.
-På iPhone: 399 kr en gång, eller 39 kr i veckan. På Android: per vecka, eller per år med 7 dagars gratis provperiod.
+399 kr en gång, eller 39 kr i veckan. Ingen gratis provperiod.
 
 ## En ensam blockerare är ett tryck från att stängas av. Därför sätter Silex upp fem.
 - En DNS-sköld för hela systemet Täcker alla appar och alla webbläsare.
@@ -3563,7 +3559,7 @@ Ovan: Kintsugi, klotet du får när du har klarat en omstartsdag.
 Vad du gör timmen efter att du har spelat igen
 
 ## Vad det kostar, rakt på sak
-Silex är en betalapp och säger det innan du har lagt ner någon tid: efter frågorna i början kommer en betalvägg. På iPhone: 399 kr en gång, ett köp som gäller för alltid utan prenumeration, eller 39 kr i veckan, som du säger upp när du vill i ditt Apple-konto. Någon gratis provperiod finns inte (priser i App Store i Sverige; butiken visar ditt pris innan du betalar). På Android: per vecka, eller per år med 7 dagars gratis provperiod, och du säger upp när du vill i ditt Google Play-konto.
+Silex är en betalapp och säger det innan du har lagt ner någon tid: efter frågorna i början kommer en betalvägg. 399 kr en gång, ett köp som gäller för alltid utan prenumeration, eller 39 kr i veckan, som du säger upp när du vill i ditt Apple- eller Google Play-konto. Någon gratis provperiod finns inte. Det är priserna i App Store i Sverige; på Google Play kan de skilja sig lite, och butiken visar ditt pris innan du betalar.
 Stödlinjerna ligger ett tryck bort på prenumerationsskärmen, gratis, oavsett om du någonsin betalar. Om en prenumeration tar slut fortsätter SOS-knappen, stödlinjerna och stödet vid snedsteg att fungera. Det är säkerhetsfunktioner, och sådana ska aldrig ligga bakom en betalskärm.
 
 ## Privat, för det finns inget att identifiera dig med
@@ -3603,7 +3599,7 @@ Allt här nedanför är gratis att läsa, och du behöver inte lämna någon mej
 ## Vanliga frågor
 
 Q: Är Silex gratis?
-A: Nej. På iPhone betalar du en gång (399 kr, gäller för alltid, ingen prenumeration) eller 39 kr i veckan, utan gratis provperiod. På Android är det en prenumeration: per vecka, eller per år med 7 dagars gratis provperiod. Stödlinjerna på prenumerationsskärmen är gratis oavsett om du någonsin betalar, och om en prenumeration tar slut fortsätter SOS-knappen, stödlinjerna och stödet vid snedsteg att fungera.
+A: Nej. Du betalar en gång (399 kr, gäller för alltid, ingen prenumeration) eller 39 kr i veckan, utan gratis provperiod. Det är priserna i App Store; på Google Play kan de skilja sig lite. Stödlinjerna på prenumerationsskärmen är gratis oavsett om du någonsin betalar, och om en prenumeration tar slut fortsätter SOS-knappen, stödlinjerna och stödet vid snedsteg att fungera.
 
 Q: Fungerar Silex på Android?
 A: Ja. Silex finns på Google Play för Android 8.0 och senare, med samma 90-dagarsprogram, SOS-knapp och pengaräknare. På Android går skölden för hela systemet via Privat DNS (Android 9 och senare). iPhone-appen kräver iOS 17 eller senare och har dessutom en innehållsblockerare för Safari.
@@ -3637,7 +3633,7 @@ De flesta letar efter ett alternativ av ett av fyra skäl: de vill ha det gratis
 Alternativ | Pris | Plattformar | Bättre än Gamban på
 BetBlocker | Gratis, inga annonser | iOS, Android, Windows, Mac, Linux, Fire OS | Pris, fler plattformar, spärrar som går att låsa i upp till 5 år
 GamBlock | Kostar pengar, priset står inte på startsidan | Windows, Apple, Android | Svårare att ta bort på Windows och Android
-Silex (vår) | iPhone: 399 kr som engångsköp eller 39 kr/vecka, ingen provperiod. Android: per vecka, eller per år med 7 dagars gratis provperiod | iPhone, Android | Ett 90-dagarsprogram, verktyg mot sug, räknare för behållna pengar
+Silex (vår) | 399 kr som engångsköp eller 39 kr/vecka, ingen provperiod | iPhone, Android | Ett 90-dagarsprogram, verktyg mot sug, räknare för behållna pengar
 NextDNS eller Control D | NextDNS är gratis upp till 300 000 förfrågningar i månaden, sedan 1,99 dollar/månad eller 19,90 dollar/år. Control D har gratis DNS-tjänster och betalda planer | Allt där du kan ställa in DNS | Täcker hela nätverket, detaljerad kontroll
 Skärmtid i iOS + en filtrerande DNS-tjänst | Gratis | iPhone, iPad | Kostar ingenting, om iPhone är din enda risk
 
@@ -3654,7 +3650,7 @@ Det här är inga blockerare utan filtrerande DNS-tjänster med kategorier för 
 Där Gamban är bättre: du måste vara bekväm med profiler och DNS-inställningar, och inget hindrar dig från att stänga av profilen. Det finns inget som binder dig alls.
 
 ### Silex: en annan sak, inte en billigare Gamban
-iPhone och Android. På iPhone: 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod (priser i App Store). På Android: per vecka, eller per år med 7 dagars gratis provperiod. Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone och hjälper dig med de lager som ingen app kan ge: självavstängning, spärr hos banken och att bli av med reklamutskicken.
+iPhone och Android, 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod (priser i App Store, i Google Play kan de skilja lite). Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone och hjälper dig med de lager som ingen app kan ge: självavstängning, spärr hos banken och att bli av med reklamutskicken.
 Skälet att välja den är den andra halvan: ett 90-dagarsprogram skrivet utifrån kliniskt KBT-material, en SOS-knapp mot suget som aldrig ligger bakom en betalvägg och en löpande summa av dina behållna pengar.
 Där Gamban är tydligt bättre: plattformarna. Gamban täcker datorn. Silex är en app för mobilen, och på datorn finns bara det gratis webbläsartillägget. Gamban har också många år bakom sig där vi har månader. Om du behöver en blockerare är Gamban eller BetBlocker det bättre köpet, och det säger vi hellre än att sälja fel sak till dig.
 
@@ -3773,7 +3769,7 @@ App | Pris | Plattformar | Passar bäst för
 BetBlocker | Gratis, för alltid, inga annonser | iOS, Android, Windows, Mac, Linux, Fire OS | Det första alla bör installera
 Gamban | 4,99 pund/månad eller 29,99 pund/år, 7 dagars gratis provperiod | iOS, Android, Windows, Mac | Den som spelar på både mobil och dator
 GamBlock | Kostar pengar, men priset står inte på startsidan | Windows, Mac/iOS, Android | Den som vill ha något som är så svårt som möjligt att ta bort på Windows eller Android
-Silex (vår) | iPhone: 399 kr som engångsköp eller 39 kr/vecka, ingen provperiod. Android: per vecka, eller per år med 7 dagars gratis provperiod | iPhone, Android; gratis blockerande tillägg för Chrome och Edge | Blockering plus ett strukturerat 90-dagarsprogram
+Silex (vår) | 399 kr som engångsköp eller 39 kr/vecka, ingen provperiod | iPhone, Android; gratis blockerande tillägg för Chrome och Edge | Blockering plus ett strukturerat 90-dagarsprogram
 Skärmtid i iOS | Gratis, finns redan i telefonen | iPhone, iPad | Att hindra ominstallation, om någon annan har lösenkoden
 
 ## BetBlocker: gratis, och inget andrahandsval
@@ -3796,7 +3792,7 @@ Två förbehåll. Priset står inte på startsidan, vilket gör den krånglig at
 Källa: gamblock.com, kollad 10 augusti 2026. Påståendena är företagets, inte våra.
 
 ## Silex: vår egen, så läs med lite skepsis
-Silex finns på iPhone och Android. På iPhone kostar appen 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod. Det är priserna i App Store. På Android betalar du per vecka, eller per år med 7 dagars gratis provperiod. Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone med en stor inbyggd domänlista och hjälper dig steg för steg med de lager den inte själv kan ge dig: självavstängning, spärr hos banken och att bli av med reklamutskicken.
+Silex finns på iPhone och Android och kostar 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod. Det är priserna i App Store; i Google Play kan de skilja lite. Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone med en stor inbyggd domänlista och hjälper dig steg för steg med de lager den inte själv kan ge dig: självavstängning, spärr hos banken och att bli av med reklamutskicken.
 Den egentliga anledningen till att appen finns är den andra halvan: ett 90-dagarsprogram skrivet utifrån kliniskt KBT-material, en SOS-knapp mot suget som alltid finns där och aldrig ligger bakom en betalvägg, och en räknare för dina behållna pengar. En spärr ger dig nittio sekunder. Programmet handlar om vad du gör med dem.
 På datorn finns Silex webbläsartillägg, gratis för Chrome och Edge. Det blockerar samma lista med speldomäner i just den webbläsaren och ingen annanstans, så en annan webbläsare eller en app går runt det.
 Där den är sämre än apparna ovan: det finns inget datorprogram. På datorn finns bara webbläsartillägget. Den kostar mer än BetBlocker, som är gratis. Och den är ny, utan Gambans många år i ryggen. Om du vill ha en blockerare och inget mer är vi inte det prisvärda valet. Att påstå något annat vore precis den sortens löfte som den här sidan finns till för att undvika.
@@ -3905,7 +3901,7 @@ Q: Kan jag hindra mig själv från att stänga av Privat DNS?
 A: Inte med bara den inställningen. Den går att stänga av i Inställningar, så den är ett farthinder och ingen mur. Family Link hjälper inte mycket för en vuxen: Google beskriver det för barn och tonåringar, och det är bara den som är under 18 som behöver en förälders godkännande för att avsluta kontrollen. På Android 17 och senare kan någon annan välja din pinkod för föräldrakontroller, och det finns blockerare som är svåra att ta bort. Lita i första hand på Spelpaus, som inte kan avslutas i förtid, och på en spärr på pengarna som tar tid att häva.
 
 Q: Fungerar Silex på Android?
-A: Ja, på Android 8.0 och senare, från Google Play. Appen ställer in Privat DNS-spärren från den här sidan åt dig och lägger till ett 90-dagarsprogram, en SOS-knapp mot suget och en räknare för dina behållna pengar. Det är en betald prenumeration. Om du bara vill ha spärren klarar gratisinställningen på den här sidan plus BetBlocker eller Gamban det jobbet.
+A: Ja, på Android 8.0 och senare, från Google Play. Appen ställer in Privat DNS-spärren från den här sidan åt dig och lägger till ett 90-dagarsprogram, en SOS-knapp mot suget och en räknare för dina behållna pengar. Appen kostar pengar: ett engångsköp som gäller för alltid, eller en veckoprenumeration. Om du bara vill ha spärren klarar gratisinställningen på den här sidan plus BetBlocker eller Gamban det jobbet.
 
 Q: Blockerar en VPN spelsajter på Android?
 A: En vanlig VPN, nej. Den flyttar platsen där din trafik går ut på nätet, den filtrerar inget. En del integritets-VPN har ett DNS-läge som filtrerar innehåll och som kan blockera spel. Tänk på att en aktiv VPN kan köra över inställningen Privat DNS. Det är en vanlig orsak till att blockeringen slutar fungera utan att du märker det.
@@ -4022,7 +4018,7 @@ Silex är en iPhone-app för dig som vill sluta spela om pengar. Den blockerar s
 - Enhet: iPhone med iOS 17.0 eller senare, i stående läge, med mörkt gränssnitt. Silex finns också för Android (Google Play, Android 8.0 eller senare). De här sidorna beskriver iPhone-appen.
 - Språk: 22: engelska, danska, finska, franska, förenklad kinesiska, indonesiska, italienska, japanska, koreanska, nederländska, norska, polska, portugisiska (Brasilien), ryska, spanska, svenska, thailändska, traditionell kinesiska, turkiska, tyska, ukrainska och vietnamesiska.
 - Konto: inget. Det finns ingen registrering och ingen inloggning. Dina data finns på din telefon och, om du använder iCloud, i din egen privata iCloud-databas.
-- Pris: på iPhone 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod. Se Prenumerationer.
+- Pris: 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod. Se Prenumerationer.
 
 ## Var du börjar
 - Kom igång: vad introduktionen frågar om, och dag 1 med sina tre förslag.
@@ -4329,11 +4325,11 @@ Description: Alternativ och priser: engångsköpet och veckoprenumerationen, hur
 
 Silex säljs och debiteras av Apple genom App Store, eller av Google genom Google Play. Silex ser aldrig dina betalningsuppgifter.
 
-## Alternativ på iPhone
+## Alternativ
 - Livstid. En betalning, ingen prenumeration och inget som förnyas. Du behåller tillgången för alltid.
 - Per vecka. En prenumeration som förnyas varje vecka tills du säger upp den, och det kan du göra när som helst.
 
-På iPhone finns ingen gratis provperiod.
+Någon gratis provperiod finns inte, varken på iPhone eller på Android.
 Land | Per vecka | Livstid (engångsköp)
 Sverige | 39 kr | 399 kr
 USA | 2,99 USD | 29,99 USD
@@ -4343,13 +4339,10 @@ Danmark | 29 DKK | 249 DKK
 Finland | 2,99 € | 34,99 €
 
 App Store-priser, kontrollerade 25 november 2026.
-Priserna sätts land för land och är lägre i många länder än i USA. Betalväggen visar alltid priset där du är innan du bekräftar. Årsprenumerationen säljs inte längre på iPhone. Har du redan en fortsätter den att gälla och förnyas som förut tills du säger upp den.
-
-## Alternativ på Android
-På Google Play säljs Silex som veckoprenumeration, eller som årsprenumeration med 7 dagars gratis provperiod. Inget dras när provperioden startar, appen skickar en notis två dagar innan den slutar om du har tillåtit notiser, och säger du upp innan dess betalar du ingenting. Google Play visar ditt pris och exakt hur lång provperioden är innan du bekräftar.
+Priserna sätts land för land och är lägre i många länder än i USA. Betalväggen visar alltid priset där du är innan du bekräftar. Priserna på Google Play kan skilja sig lite från App Store-priserna i tabellen. Årsprenumerationen säljs inte längre. Har du redan en fortsätter den att gälla och förnyas som förut tills du säger upp den.
 
 ## Säga upp
-Livstidsköpet är ingen prenumeration, så där finns inget att säga upp. Veckoprenumerationen säger du upp på din iPhone: Inställningar › ditt namn › Abonnemang › Silex › Avbryt abonnemang. I Silex egna inställningar finns genvägen Hantera prenumeration till samma ställe. Att radera appen säger inte upp prenumerationen.
+Livstidsköpet är ingen prenumeration, så där finns inget att säga upp. Veckoprenumerationen säger du upp på din iPhone: Inställningar › ditt namn › Abonnemang › Silex › Avbryt abonnemang. I Silex egna inställningar finns genvägen Hantera prenumeration till samma ställe. På Android: öppna dina prenumerationer i Google Play, välj Silex och tryck på Säg upp prenumerationen. Att radera appen säger inte upp prenumerationen.
 
 ## Återställa ett köp
 Ny telefon, eller visas betalväggen fast du har betalat? Tryck på Återställ köp på betalväggen eller i Inställningar, inloggad på det Apple-konto du köpte med.
@@ -5232,9 +5225,8 @@ Mejla support@trysilex.com. Det är en person som läser, så svaret brukar ta e
 Är du i kris, vänta inte på ett mejlsvar. Ring 112 vid fara för livet. Självmordslinjen 90101 och Hjälplinjen 90390 svarar dygnet runt, och du kan vara anonym. Fler nummer finns längst ner på sidan.
 
 ## Prenumeration
-- Priser. På iPhone: 399 kr en gång, ett köp som gäller för alltid utan prenumeration, eller 39 kr i veckan. Någon gratis provperiod finns inte (priser i App Store i Sverige). På Android: per vecka, eller per år med 7 dagars gratis provperiod. Priserna sätts land för land, och butiken visar ditt innan du betalar.
+- Priser. 399 kr en gång, ett köp som gäller för alltid utan prenumeration, eller 39 kr i veckan. Någon gratis provperiod finns inte (App Store i Sverige; på Google Play kan priset skilja sig lite). Priserna sätts land för land, och butiken visar ditt innan du betalar.
 - Säga upp. Livstidsköpet är ingen prenumeration, så där finns inget att säga upp. Veckoprenumerationen: Inställningar → ditt namn → Abonnemang → Silex → Avbryt abonnemang. På Android: öppna dina prenumerationer i Google Play, välj Silex och tryck på Säg upp prenumerationen. Att radera appen säger inte upp prenumerationen.
-- Provperiod (bara på Android). På iPhone finns ingen gratis provperiod. På Android kostar årsprenumerationens 7 dagar inget i förväg, och appen påminner dig två dagar innan de tar slut, om du har tillåtit notiser. Säger du upp innan dess betalar du ingenting.
 - Återbetalningar hanteras av Apple eller Google, inte av oss: reportaproblem.apple.com på iPhone, orderhistoriken i Google Play på Android. Vi kan inte betala tillbaka, men berätta ändå vad som gick fel. Det pekar oftast på något som är värt att fixa.
 - Om prenumerationen tar slut fortsätter säkerhetsverktygen att fungera. SOS-knappen, stödlinjerna och stödet vid snedsteg är gratis för alltid.
 
@@ -5415,7 +5407,7 @@ Language: no
 Description: Silex blokkerer pengespill på iPhone og Android, tar deg gjennom 90 dager bygget på kognitiv atferdsterapi og teller pengene du beholder. Ingen konto.
 
 Silex er en app for iPhone og Android som blokkerer pengespill på hele telefonen, tar deg gjennom 90 dager, én om gangen, og teller pengene du ikke tapte. Ingen konto. Ingen reklame. Ingen profil av deg. Aldri.
-På iPhone: 399 kr én gang, eller 39 kr i uken. På Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode.
+399 kr én gang, eller 39 kr i uken. Ingen gratis prøveperiode.
 
 ## Én sperre er ett trykk unna å være av. Derfor setter Silex opp fem.
 - Et DNS-skjold for hele systemet Dekker alle apper og alle nettlesere.
@@ -5448,7 +5440,7 @@ Over: Kintsugi, orben du får når du fullfører en omstartsdag.
 Hva du gjør den første timen etter at du har spilt igjen
 
 ## Hva det koster, rett ut
-Silex er en betalt app, og den sier det før du har brukt tid på den: Etter spørsmålene i starten kommer betalingsskjermen. På iPhone: 399 kr én gang, et kjøp som gjelder for alltid uten abonnement, eller 39 kr i uken, som du kan avslutte når som helst i Apple-kontoen din. Det er ingen gratis prøveperiode (prisene i App Store i Norge; butikken viser prisen din før du betaler). På Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode, som du avslutter når som helst i Google Play-kontoen din.
+Silex er en betalt app, og den sier det før du har brukt tid på den: Etter spørsmålene i starten kommer betalingsskjermen. 399 kr én gang, et kjøp som gjelder for alltid uten abonnement, eller 39 kr i uken, som du kan avslutte når som helst i Apple- eller Google Play-kontoen din. Det er ingen gratis prøveperiode. Dette er prisene i App Store i Norge; på Google Play kan de være litt annerledes, og butikken viser prisen din før du betaler.
 Hjelpelinjene ligger ett trykk unna på abonnementsskjermen, enten du noen gang betaler eller ikke. Går et abonnement ut, virker SOS-knappen, hjelpelinjene og støtten etter en sprekk fortsatt. Det er sikkerhetsfunksjoner, og sikkerhet skal aldri ligge bak en betalingsskjerm.
 
 ## Privat, fordi det ikke finnes noe å kjenne deg igjen på
@@ -5488,7 +5480,7 @@ Alt under her er gratis å lese, og du trenger ikke oppgi e-postadressen din.
 ## Vanlige spørsmål
 
 Q: Er Silex gratis?
-A: Nei. På iPhone betaler du én gang (399 kr, gjelder for alltid, ikke noe abonnement) eller 39 kr i uken, uten gratis prøveperiode. På Android er det et abonnement: ukentlig, eller årlig med 7 dagers gratis prøveperiode. Hjelpelinjene ligger åpent på abonnementsskjermen enten du noen gang betaler eller ikke, og hvis et abonnement går ut, virker SOS-knappen, hjelpelinjene og støtten etter en sprekk fortsatt.
+A: Nei. Du betaler én gang (399 kr, gjelder for alltid, ikke noe abonnement) eller 39 kr i uken, uten gratis prøveperiode. Det er prisene i App Store; på Google Play kan de være litt annerledes. Hjelpelinjene ligger åpent på abonnementsskjermen enten du noen gang betaler eller ikke, og hvis et abonnement går ut, virker SOS-knappen, hjelpelinjene og støtten etter en sprekk fortsatt.
 
 Q: Virker Silex på Android?
 A: Ja. Silex ligger på Google Play for Android 8.0 og nyere, med det samme 90-dagersprogrammet, SOS-knappen og pengetelleren. På Android går skjoldet for hele systemet via Privat DNS (Android 9 og nyere). iPhone-appen krever iOS 17 eller nyere og har i tillegg en innholdsblokkering for Safari.
@@ -5527,7 +5519,7 @@ Er prisen grunnen til at du ser etter et alternativ, er du altså ferdig her. El
 Valg | Pris | Plattformer | Bedre enn Gamban på
 BetBlocker | Gratis, uten reklame | iOS, Android, Windows, Mac, Linux, Fire OS | Ingen registrering, flere plattformer, perioder du kan låse i inntil 5 år
 GamBlock | Koster penger, prisen står ikke på forsiden | Windows, Apple, Android | Hvor vanskelig den er å fjerne på Windows og Android
-Silex (vår) | iPhone: 399 kr som engangskjøp eller 39 kr/uke, ingen prøveperiode. Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode | iPhone, Android | Et 90-dagersprogram, verktøy mot sug og en teller for penger beholdt
+Silex (vår) | 399 kr som engangskjøp eller 39 kr/uke, ingen prøveperiode | iPhone, Android | Et 90-dagersprogram, verktøy mot sug og en teller for penger beholdt
 NextDNS eller Control D | NextDNS er gratis opp til 300 000 oppslag i måneden, deretter 1,99 dollar/måned eller 19,90 dollar/år. Control D har gratis tjenester og betalte abonnementer | Alt der du kan velge DNS | Hele hjemmenettet, finere kontroll
 Skjermtid i iOS + en filtrerende DNS-tjeneste | Gratis | iPhone, iPad | At du ikke trenger noen lisens, hvis iPhone er den eneste risikoen
 
@@ -5544,7 +5536,7 @@ Dette er ikke blokkeringsapper, men filtrerende DNS-tjenester der du slår på e
 Her er Gamban bedre: Du må være fortrolig med profiler og DNS-innstillinger, og ingenting hindrer deg i å slå av profilen. Det finnes ingen måte å binde seg på.
 
 ### Silex: et annet produkt, ikke en billigere Gamban
-iPhone og Android. På iPhone: 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. På Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode. Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone og hjelper deg med lagene programvare ikke kan gi: utestenging, banksperre og å bli kvitt reklame-e-postene.
+iPhone og Android, 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode (prisene i App Store; i Google Play kan de være litt annerledes). Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone og hjelper deg med lagene programvare ikke kan gi: utestenging, banksperre og å bli kvitt reklame-e-postene.
 Grunnen til å velge den er den andre halvdelen: et 90-dagersprogram skrevet ut fra klinisk materiale om kognitiv atferdsterapi, en pulsknapp for suget som aldri koster noe, og en løpende oversikt over penger beholdt.
 Her er Gamban klart bedre: plattformene. Gamban dekker pc-en din. Silex er en mobilapp, og på pc finnes bare den gratis nettleserutvidelsen. Gamban har også mange år bak seg, der vi har måneder. Er det en blokkering du trenger, er Gamban eller BetBlocker det beste valget, og begge er gratis for deg i Norge. Det sier vi heller enn å selge deg feil ting.
 
@@ -5601,7 +5593,7 @@ App | Pris | Plattformer | Passer best for
 Gamban | Gratis i Norge via Hjelpelinjen, Norsk Tipping, Spillavhengighet Norge og Rikstoto. Kjøpt selv: 4,99 pund/måned eller 29,99 pund/år, 7 dagers gratis prøveperiode | iOS, Android, Windows, Mac | Nesten alle i Norge, særlig deg som spiller på både mobil og pc
 BetBlocker | Gratis, for alltid, uten reklame | iOS, Android, Windows, Mac, Linux, Fire OS | Deg som vil ha noe på plass nå, uten å kontakte noen
 GamBlock | Koster penger, men prisen står ikke på forsiden | Windows, Mac/iOS, Android | Deg som vil ha noe som er så vanskelig som mulig å fjerne på Windows eller Android
-Silex (vår) | iPhone: 399 kr som engangskjøp eller 39 kr/uke, ingen prøveperiode. Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode | iPhone, Android; gratis blokkeringsutvidelse for Chrome og Edge | Blokkering sammen med et strukturert 90-dagersprogram
+Silex (vår) | 399 kr som engangskjøp eller 39 kr/uke, ingen prøveperiode | iPhone, Android; gratis blokkeringsutvidelse for Chrome og Edge | Blokkering sammen med et strukturert 90-dagersprogram
 Skjermtid i iOS | Gratis, finnes allerede på telefonen | iPhone, iPad | Å hindre at apper installeres på nytt, hvis noen andre har koden
 
 ## Gamban: gratis i Norge, og førstevalget for de fleste
@@ -5631,7 +5623,7 @@ To forbehold. Prisen står ikke på forsiden, og da er den vanskelig å sammenli
 Kilde: gamblock.com, sjekket 10. august 2026. Påstandene er leverandørens, ikke våre.
 
 ## Silex: vår egen, så les dette med litt skepsis
-Silex finnes på iPhone og Android. På iPhone koster appen 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. På Android er det ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode. Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone med en stor innebygd domeneliste, og hjelper deg steg for steg med lagene den ikke selv kan gi deg: utestenging, banksperre og å bli kvitt reklame-e-postene.
+Silex finnes på iPhone og Android og koster 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. Det er prisene i App Store; i Google Play kan de være litt annerledes. Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone med en stor innebygd domeneliste, og hjelper deg steg for steg med lagene den ikke selv kan gi deg: utestenging, banksperre og å bli kvitt reklame-e-postene.
 Den egentlige grunnen til at den finnes, er den andre halvdelen: et 90-dagersprogram skrevet ut fra klinisk materiale om kognitiv atferdsterapi, en pulsknapp for suget som alltid er der og aldri koster noe, og en teller for penger beholdt. En sperre gir deg nitti sekunder. Programmet handler om hva du gjør med dem.
 På pc-en finnes Silex-utvidelsen for nettleseren, gratis for Chrome og Edge. Den blokkerer den samme listen med spilldomener i akkurat den nettleseren og ingen andre steder, så en annen nettleser eller en app går rundt den.
 Her er den svakere enn appene over: Det finnes ikke noe program til pc. På datamaskinen er det bare nettleserutvidelsen. Den koster penger, mens BetBlocker er gratis og Gamban er gratis for deg i Norge. Og den er ny, uten de årene Gamban har bak seg. Vil du bare ha en blokkering og ikke noe mer, er vi ikke det beste kjøpet. Å påstå noe annet ville vært akkurat den typen løfte denne siden er til for å unngå.
@@ -5741,7 +5733,7 @@ Q: Kan jeg hindre meg selv i å slå av Privat DNS?
 A: Ikke bare med den. Det er en bryter i Innstillinger, altså en fartsdump og ikke en mur. Bruk en blokkering som er vanskeligere å fjerne i tillegg, la noen andre sette PIN-koden for appgrenser, og støtt deg på lagene du ikke kan angre i suget: utestenging og en sperre i banken som bare banken kan oppheve.
 
 Q: Virker Silex på Android?
-A: Ja, på Android 8.0 og nyere, fra Google Play. Den setter opp Privat DNS-sperren fra denne siden for deg og legger til et 90-dagersprogram for å slutte, en pulsknapp for suget og en teller for pengene du beholder. Den er et betalt abonnement. Er det bare sperren du vil ha, gjør gratisoppsettet på denne siden sammen med Gamban eller BetBlocker jobben.
+A: Ja, på Android 8.0 og nyere, fra Google Play. Den setter opp Privat DNS-sperren fra denne siden for deg og legger til et 90-dagersprogram for å slutte, en pulsknapp for suget og en teller for pengene du beholder. Appen koster penger: et engangskjøp som gjelder for alltid, eller et ukeabonnement. Er det bare sperren du vil ha, gjør gratisoppsettet på denne siden sammen med Gamban eller BetBlocker jobben.
 
 Q: Blokkerer en VPN spillsider på Android?
 A: En vanlig VPN gjør ikke det. Den flytter hvor trafikken din går ut, den filtrerer den ikke. Noen personvern-VPN-er har et DNS-valg som filtrerer innhold, og det kan stoppe pengespill. Merk at en aktiv VPN kan overstyre innstillingen Privat DNS. Det er en vanlig grunn til at sperren slutter å virke uten at du merker det.
@@ -5859,7 +5851,7 @@ Silex er en iPhone-app for deg som vil slutte å spille om penger. Den blokkerer
 - Enhet: iPhone med iOS 17.0 eller nyere, i stående format og med mørkt utseende. Silex finnes også på Android (Google Play, Android 8.0 eller nyere); disse sidene beskriver iPhone-appen.
 - Språk: 22: engelsk, dansk, finsk, forenklet kinesisk, fransk, indonesisk, italiensk, japansk, koreansk, nederlandsk, norsk, polsk, portugisisk (Brasil), russisk, spansk, svensk, thai, tradisjonell kinesisk, tyrkisk, tysk, ukrainsk og vietnamesisk.
 - Konto: ingen. Du trenger ikke registrere deg eller logge inn. Dataene dine ligger på telefonen og, hvis du bruker iCloud, i din egen private iCloud-database.
-- Pris: på iPhone 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. Se Abonnement.
+- Pris: 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. Se Abonnement.
 
 ## Hvor du begynner
 - Kom i gang: hva introduksjonen spør om, og dag 1 med de tre rådene.
@@ -6166,11 +6158,11 @@ Description: Valg og priser: engangskjøpet og ukeabonnementet, hvordan du avslu
 
 Silex selges og faktureres av Apple gjennom App Store, eller av Google gjennom Google Play. Silex ser aldri betalingsopplysningene dine.
 
-## Valgene på iPhone
+## Valgene
 - Livstid. Én betaling, ikke noe abonnement og ingenting som fornyes. Du beholder tilgangen for alltid.
 - Ukentlig. Et abonnement som fornyes hver uke til du avslutter det, og det kan du gjøre når som helst.
 
-På iPhone er det ingen gratis prøveperiode.
+Det er ingen gratis prøveperiode, verken på iPhone eller på Android.
 Land | Per uke | Livstid (engangskjøp)
 Norge | 39 kr | 399 kr
 USA | 2,99 USD | 29,99 USD
@@ -6180,13 +6172,10 @@ Danmark | 29 DKK | 249 DKK
 Finland | 2,99 € | 34,99 €
 
 App Store-priser, sjekket 25. november 2026.
-Prisene settes land for land og er lavere i mange land enn i USA; betalingsskjermen viser alltid den lokale prisen før du bekrefter. Årsabonnementet selges ikke lenger på iPhone. Har du det allerede, gjelder det fortsatt og fornyes som før til du avslutter det.
-
-## Valgene på Android
-På Google Play selges Silex som ukeabonnement, eller som årsabonnement med 7 dagers gratis prøveperiode. Ingenting blir belastet når prøveperioden starter, appen sender et varsel to dager før den slutter hvis du har tillatt varsler, og avslutter du før den er over, betaler du ingenting. Google Play viser prisen din og den nøyaktige lengden på prøveperioden før du bekrefter.
+Prisene settes land for land og er lavere i mange land enn i USA; betalingsskjermen viser alltid den lokale prisen før du bekrefter. Prisene i Google Play kan avvike litt fra App Store-prisene i tabellen. Årsabonnementet selges ikke lenger. Har du det allerede, gjelder det fortsatt og fornyes som før til du avslutter det.
 
 ## Å avslutte
-Livstidskjøpet er ikke et abonnement, så der er det ingenting å avslutte. Ukeabonnementet avslutter du på iPhone: Innstillinger › navnet ditt › Abonnementer › Silex › Avslutt abonnement. Innstillinger i Silex har snarveien Administrer abonnementer til samme sted. Å slette appen avslutter ikke et abonnement.
+Livstidskjøpet er ikke et abonnement, så der er det ingenting å avslutte. Ukeabonnementet avslutter du på iPhone: Innstillinger › navnet ditt › Abonnementer › Silex › Avslutt abonnement. Innstillinger i Silex har snarveien Administrer abonnementer til samme sted. På Android: Google Play → profilikonet → Betalinger og abonnementer → Abonnementer → Silex → Si opp abonnementet. Å slette appen avslutter ikke et abonnement.
 
 ## Å gjenopprette et kjøp
 Ny telefon, eller vises betalingsskjermen selv om du har betalt? Trykk Gjenopprett kjøp på betalingsskjermen eller i Innstillinger, mens du er logget på med Apple-kontoen du kjøpte med.
@@ -7085,9 +7074,8 @@ Skriv til support@trysilex.com. Én person leser e-posten, så svaret tar vanlig
 Er du i krise, ikke vent på svar på e-post. Mental Helse på 116 123 er gratis og åpen hele døgnet. Hjelpelinjen på 800 800 40 er gratis og anonym, hverdager 9–18. Står det om livet, ring 113. Flere numre finner du nederst på siden.
 
 ## Abonnement
-- Priser. På iPhone: 399 kr én gang, et kjøp som gjelder for alltid uten abonnement, eller 39 kr i uken. Det er ingen gratis prøveperiode. På Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode. Prisene settes land for land. Butikken viser prisen din før du betaler.
+- Priser. 399 kr én gang, et kjøp som gjelder for alltid uten abonnement, eller 39 kr i uken. Det er ingen gratis prøveperiode. Prisene settes land for land, og prisen på Google Play kan være litt annerledes. Butikken viser prisen din før du betaler.
 - Avslutte. Livstidskjøpet er ikke et abonnement, så der er det ingenting å avslutte. Ukeabonnementet: Innstillinger → navnet ditt → Abonnementer → Silex → Avslutt abonnement. På Android: Google Play → profilikonet → Betalinger og abonnementer → Abonnementer → Silex → Si opp abonnementet. Å slette appen avslutter ikke abonnementet.
-- Prøveperiode (bare på Android). På iPhone er det ingen gratis prøveperiode. På Android koster de 7 dagene i årsabonnementet ingenting på forhånd, og appen varsler deg to dager før de er over, hvis du har tillatt varsler. Avslutt når som helst før det, så betaler du ingenting.
 - Refusjon tar Apple eller Google seg av, ikke vi: reportaproblem.apple.com på iPhone, bestillingshistorikken i Google Play på Android. Vi kan ikke gi refusjon, men fortell oss likevel hva som gikk galt. Det peker som regel på noe som bør rettes.
 - Går abonnementet ut, virker sikkerhetsverktøyene fortsatt. SOS-knappen, hjelpelinjene og støtten etter en sprekk er gratis for alltid.
 
@@ -7331,7 +7319,7 @@ Language: da
 Description: Silex blokerer pengespil på hele din iPhone eller Android, følger dig gennem 90 dage og tæller de penge, du beholder. Ingen konto, ingen reklamer.
 
 Silex er en app til iPhone og Android, der blokerer pengespil på hele telefonen, følger dig gennem 90 dage, én ad gangen, og tæller de penge, du ikke har tabt. Ingen konto. Ingen reklamer. Ingen profil af dig. Aldrig.
-På iPhone: 249 kr. én gang eller 29 kr. om ugen. På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode.
+249 kr. én gang eller 29 kr. om ugen. Ingen gratis prøveperiode.
 
 ## Én blokering er ét tryk fra at være slået fra. Derfor sætter Silex fem op.
 - Et DNS-skjold for hele systemet Dækker alle apps og alle browsere.
@@ -7364,7 +7352,7 @@ Ovenfor: Kintsugi, sfæren du får, når du gennemfører en Reset-dag.
 Det gør du i timen efter, at du har spillet igen
 
 ## Hvad det koster, sagt ligeud
-Silex koster penge, og det får du at vide, før du lægger tid i den: Efter de første spørgsmål kommer abonnementsskærmen. På iPhone: 249 kr. én gang, et køb, der gælder for altid uden abonnement, eller 29 kr. om ugen, som du kan opsige når som helst i din Apple-konto. Der er ingen gratis prøveperiode. Det er priserne i App Store i Danmark, og butikken viser altid din pris, før du betaler. På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode, som du kan opsige når som helst i din Google-konto.
+Silex koster penge, og det får du at vide, før du lægger tid i den: Efter de første spørgsmål kommer abonnementsskærmen. 249 kr. én gang, et køb, der gælder for altid uden abonnement, eller 29 kr. om ugen, som du kan opsige når som helst i din Apple- eller Google-konto. Der er ingen gratis prøveperiode. Det er priserne i App Store i Danmark. På Google Play kan de afvige lidt, og butikken viser altid din pris, før du betaler.
 Hjælpelinjerne er ét tryk væk på abonnementsskærmen, uanset om du nogensinde betaler. Hvis abonnementet slutter, virker SOS-knappen, hjælpelinjerne og hjælpen efter en smutter stadig. Det er sikkerhed, og sikkerhed skal aldrig ligge bag en betalingsskærm.
 
 ## Privat, fordi der ikke er noget at genkende dig på
@@ -7404,7 +7392,7 @@ Alt herunder er gratis at læse, og du skal ikke opgive din mail.
 ## Ofte stillede spørgsmål
 
 Q: Er Silex gratis?
-A: Nej. På iPhone betaler du én gang (249 kr., gælder for altid, intet abonnement) eller 29 kr. om ugen, uden gratis prøveperiode. På Android er det et abonnement: ugentligt eller årligt med 7 dages gratis prøveperiode. Du kan altid se hjælpelinjerne på abonnementsskærmen, også uden at betale, og hvis dit abonnement slutter, virker SOS-knappen, hjælpelinjerne og hjælpen efter en smutter stadig.
+A: Nej. Du betaler én gang (249 kr., gælder for altid, intet abonnement) eller 29 kr. om ugen, uden gratis prøveperiode. Det er priserne i App Store; på Google Play kan de afvige lidt. Du kan altid se hjælpelinjerne på abonnementsskærmen, også uden at betale, og hvis dit abonnement slutter, virker SOS-knappen, hjælpelinjerne og hjælpen efter en smutter stadig.
 
 Q: Virker Silex på Android?
 A: Ja. Silex findes på Google Play til Android 8.0 og nyere med det samme 90-dages forløb, den samme SOS-knap og den samme pengetæller. På Android kører skjoldet for hele systemet gennem Privat DNS (Android 9 og nyere). iPhone-appen kræver iOS 17 eller nyere og har desuden en Safari-blokering.
@@ -7438,7 +7426,7 @@ De fleste leder efter et alternativ af en af fire grunde: de vil have det gratis
 Mulighed | Pris | Platforme | Bedre end Gamban til
 BetBlocker | Gratis, ingen reklamer | iOS, Android, Windows, Mac, Linux, Fire OS | Prisen, flere platforme, spærringer, der kan låses i op til 5 år
 GamBlock | Koster penge, prisen står ikke på forsiden | Windows, Apple, Android | At være svær at fjerne på Windows og Android
-Silex (vores) | iPhone: 249 kr. som engangskøb eller 29 kr./uge, ingen prøveperiode. Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode | iPhone, Android | Et 90-dagesprogram, værktøjer til trangen, overblik over penge i behold
+Silex (vores) | 249 kr. som engangskøb eller 29 kr./uge, ingen prøveperiode | iPhone, Android | Et 90-dagesprogram, værktøjer til trangen, overblik over penge i behold
 NextDNS eller Control D | NextDNS er gratis op til 300.000 forespørgsler om måneden, derefter 1,99 dollar/måned eller 19,90 dollar/år. Control D har gratis DNS-tjenester og betalte abonnementer | Alt, hvor du kan indstille DNS | At dække hele netværket, detaljeret kontrol
 Skærmtid i iOS + en filtrerende DNS-tjeneste | Gratis | iPhone, iPad | At koste nul kroner, hvis iPhone er din eneste risiko
 
@@ -7455,7 +7443,7 @@ Det er ikke blokeringsapps, men filtrerende DNS-tjenester med kategorier for pen
 Her vinder Gamban: du skal være tryg ved profiler og DNS-indstillinger, og intet forhindrer dig i at slå profilen fra igen. Der er slet ikke noget, der binder dig.
 
 ### Silex: noget andet, ikke en billigere Gamban
-iPhone og Android. På iPhone: 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode (priser i App Store). På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode. Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone og hjælper dig med de lag, ingen app kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
+iPhone og Android, 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode (priser i App Store, i Google Play kan de afvige lidt). Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone og hjælper dig med de lag, ingen app kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
 Grunden til at vælge den er den anden halvdel: et 90-dagesprogram skrevet ud fra klinisk materiale om kognitiv adfærdsterapi, en SOS-knap, der aldrig ligger bag betaling, og et løbende overblik over dine penge i behold.
 Her vinder Gamban klart: platformene. Gamban dækker din computer. Silex er en app til telefonen, og på computeren er der kun den gratis browserudvidelse. Gamban har også år på bagen, hvor vi har måneder. Har du brug for en blokering, er Gamban eller BetBlocker det bedste køb, og det siger vi hellere, end vi sælger dig det forkerte.
 
@@ -7512,7 +7500,7 @@ App | Pris | Platforme | Bedst til
 BetBlocker | Gratis for altid, ingen reklamer | iOS, Android, Windows, Mac, Linux, Fire OS | Det første, alle bør installere
 Gamban | 4,99 pund/måned eller 29,99 pund/år, 7 dages gratis prøveperiode | iOS, Android, Windows, Mac | Dig, der spiller på både telefon og computer
 GamBlock | Koster penge, men prisen står ikke på forsiden | Windows, Mac/iOS, Android | Dig, der vil have noget, der er så svært som muligt at fjerne på Windows eller Android
-Silex (vores) | iPhone: 249 kr. som engangskøb eller 29 kr./uge, ingen prøveperiode. Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode | iPhone, Android; gratis browserudvidelse til Chrome og Edge | Blokering plus et struktureret 90-dagesprogram
+Silex (vores) | 249 kr. som engangskøb eller 29 kr./uge, ingen prøveperiode | iPhone, Android; gratis browserudvidelse til Chrome og Edge | Blokering plus et struktureret 90-dagesprogram
 Skærmtid i iOS | Gratis, indbygget | iPhone, iPad | At stoppe geninstallation, når en anden har koden
 
 ## BetBlocker: gratis og ikke et andenrangsvalg
@@ -7535,7 +7523,7 @@ To forbehold. Prisen står ikke på forsiden, så den er besværlig at sammenlig
 Kilde: gamblock.com, tjekket 10. august 2026. Påstandene er udbyderens, ikke vores.
 
 ## Silex: vores egen, så læs med skepsis
-Silex findes til iPhone og Android. På iPhone koster appen 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Det er priserne i App Store. På Android er det ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode. Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone med en stor indbygget liste over domæner og hjælper dig trin for trin med de lag, den ikke selv kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
+Silex findes til iPhone og Android og koster 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Det er priserne i App Store; i Google Play kan de afvige lidt. Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone med en stor indbygget liste over domæner og hjælper dig trin for trin med de lag, den ikke selv kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
 Den egentlige grund til, at den findes, er den anden halvdel: et 90-dagesprogram skrevet ud fra klinisk materiale om kognitiv adfærdsterapi, en SOS-knap, der altid er klar, når trangen kommer, og aldrig ligger bag betaling, og en tæller for dine penge i behold. En spærring giver dig halvfems sekunder. Programmet handler om, hvad du bruger dem til.
 På computeren findes Silex-browserudvidelsen, som er gratis til Chrome og Edge. Den blokerer den samme liste over spildomæner i netop den browser og ingen andre steder, så en anden browser eller en app kommer uden om den.
 Her taber den til de andre: der er intet program til computeren, kun browserudvidelsen. Den koster mere end BetBlocker, som er gratis. Og den er ny og har ingen af Gambans år på bagen. Vil du have en blokering og ikke mere, er vi ikke det bedste køb. At påstå andet ville være præcis den slags løfte, siden her er lavet for at undgå.
@@ -7683,7 +7671,7 @@ Q: Kan jeg forhindre mig selv i at slå Privat DNS fra?
 A: Ikke med den alene. Den kan slås fra i Indstillinger, så den er et vejbump og ikke en mur. Family Link er ikke løsningen for en voksen: Google beskriver det til børn, og kravet om en forælders godkendelse for at stoppe ophører ved 18 år. Brug i stedet en blokering, der er svær at fjerne, og stol mest på det, der ligger uden for telefonen: ROFUS, som ikke kan annulleres, og en spærring på pengene.
 
 Q: Virker Silex på Android?
-A: Ja, på Android 8.0 og nyere, fra Google Play. Appen sætter spærringen med Privat DNS fra denne side op for dig og lægger et 90-dagesprogram, en SOS-knap til trangen og en tæller for dine penge i behold oveni. Det er et betalt abonnement. Vil du kun have spærringen, klarer den gratis opsætning her på siden plus BetBlocker eller Gamban opgaven.
+A: Ja, på Android 8.0 og nyere, fra Google Play. Appen sætter spærringen med Privat DNS fra denne side op for dig og lægger et 90-dagesprogram, en SOS-knap til trangen og en tæller for dine penge i behold oveni. Appen koster penge: et engangskøb, der gælder for altid, eller et ugeabonnement. Vil du kun have spærringen, klarer den gratis opsætning her på siden plus BetBlocker eller Gamban opgaven.
 
 Q: Blokerer en VPN spilsider på Android?
 A: En almindelig VPN gør ikke. Den flytter, hvor din trafik kommer ud på nettet, den filtrerer ikke noget. Nogle VPN-tjenester har en DNS-tilstand, der filtrerer indhold, og den kan blokere pengespil. Vær opmærksom på, at en aktiv VPN kan sætte din Privat DNS ud af kraft. Det er en almindelig grund til, at spærringen holder op med at virke, uden at du opdager det.
@@ -7800,7 +7788,7 @@ Silex er en iPhone-app til dig, der vil stoppe med at spille om penge. Den bloke
 - Enhed: iPhone med iOS 17.0 eller nyere. Appen kører i stående format og har mørkt udseende. Silex findes også til Android (Google Play, Android 8.0 eller nyere). Siderne her beskriver iPhone-appen.
 - Sprog: 22: engelsk, dansk, finsk, forenklet kinesisk, fransk, indonesisk, italiensk, japansk, koreansk, nederlandsk, norsk, polsk, portugisisk (Brasilien), russisk, spansk, svensk, thai, traditionelt kinesisk, tyrkisk, tysk, ukrainsk og vietnamesisk.
 - Konto: ingen. Du skal ikke oprette dig og ikke logge ind. Dine data ligger på din telefon og, hvis du bruger iCloud, i din egen private iCloud-database.
-- Pris: på iPhone 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Se Abonnement.
+- Pris: 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Se Abonnement.
 
 ## Her kan du begynde
 - Kom i gang: hvad introduktionen spørger om, og dag 1 med de tre råd.
@@ -8107,11 +8095,11 @@ Description: Muligheder og priser: engangskøbet og ugeabonnementet, hvordan du 
 
 Silex sælges og opkræves af Apple gennem App Store eller af Google gennem Google Play. Silex ser aldrig dine betalingsoplysninger.
 
-## Muligheder på iPhone
+## Muligheder
 - Livstid. Én betaling, intet abonnement, og intet bliver fornyet. Du beholder adgangen for altid.
 - Ugentligt. Et abonnement, der fornys hver uge, indtil du opsiger det, og det kan du gøre når som helst.
 
-På iPhone er der ingen gratis prøveperiode.
+Der er ingen gratis prøveperiode, hverken på iPhone eller på Android.
 Land | Pr. uge | Livstid (engangskøb)
 Danmark | 29 kr. | 249 kr.
 USA | 2,99 USD | 29,99 USD
@@ -8121,13 +8109,10 @@ Norge | 39 NOK | 399 NOK
 Finland | 2,99 € | 34,99 €
 
 App Store-priser, tjekket 25. november 2026.
-Priserne er fastsat land for land og er lavere i mange lande end i USA. Betalingsskærmen viser altid den lokale pris, inden du bekræfter. Årsabonnementet sælges ikke længere på iPhone. Har du det allerede, bliver det ved med at virke og fornys som før, indtil du opsiger det.
-
-## Muligheder på Android
-På Google Play sælges Silex som ugeabonnement eller som årsabonnement med 7 dages gratis prøveperiode. Der bliver ikke trukket noget, når prøveperioden begynder, appen sender en notifikation to dage, før den slutter, hvis du har tilladt notifikationer, og opsiger du inden da, betaler du ingenting. Google Play viser din pris og den præcise længde på prøveperioden, inden du bekræfter.
+Priserne er fastsat land for land og er lavere i mange lande end i USA. Betalingsskærmen viser altid den lokale pris, inden du bekræfter. Priserne på Google Play kan afvige lidt fra App Store-priserne i tabellen. Årsabonnementet sælges ikke længere. Har du det allerede, bliver det ved med at virke og fornys som før, indtil du opsiger det.
 
 ## Opsig
-Livstidskøbet er ikke et abonnement, så der er ikke noget at opsige. Ugeabonnementet opsiger du på din iPhone: Indstillinger › dit navn › Abonnementer › Silex › Annuller abonnement. I Silex' egne Indstillinger fører genvejen Administrer abonnement samme sted hen. Du opsiger ikke et abonnement ved at slette appen.
+Livstidskøbet er ikke et abonnement, så der er ikke noget at opsige. Ugeabonnementet opsiger du på din iPhone: Indstillinger › dit navn › Abonnementer › Silex › Annuller abonnement. I Silex' egne Indstillinger fører genvejen Administrer abonnement samme sted hen. På Android: Åbn dine abonnementer i Google Play, vælg Silex, og tryk på Opsig abonnement. Du opsiger ikke et abonnement ved at slette appen.
 
 ## Gendan et køb
 Ny telefon, eller ser du betalingsskærmen, selv om du har betalt? Tryk på Gendan køb på betalingsskærmen eller i Indstillinger, mens du er logget ind med den Apple-konto, du købte med.
@@ -8978,9 +8963,8 @@ Skriv til support@trysilex.com. Det er én person, der læser det, så svaret ta
 Er du i krise, så vent ikke på et svar på mail. Ring 112 ved fare for liv. Livslinien, 70 201 201, har åbent alle årets dage fra kl. 09 til 05, og du er anonym. StopSpillet, 70 22 28 25, er gratis og fortrolig og har åbent på hverdage. Alle numre står nederst på siden.
 
 ## Abonnement
-- Priser. På iPhone: 249 kr. én gang, et køb, der gælder for altid uden abonnement, eller 29 kr. om ugen. Der er ingen gratis prøveperiode (priser i App Store i Danmark). På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode. Priserne bliver sat land for land, og butikken viser din, før du betaler.
+- Priser. 249 kr. én gang, et køb, der gælder for altid uden abonnement, eller 29 kr. om ugen. Der er ingen gratis prøveperiode (App Store i Danmark; på Google Play kan prisen afvige lidt). Priserne bliver sat land for land, og butikken viser din, før du betaler.
 - Opsigelse. Livstidskøbet er ikke et abonnement, så der er ikke noget at opsige. Ugeabonnementet: Indstillinger → dit navn → Abonnementer → Silex → Annuller abonnement. På Android: Åbn dine abonnementer i Google Play, vælg Silex, og tryk på Opsig abonnement. At slette appen opsiger ikke abonnementet.
-- Prøveperiode (kun på Android). På iPhone er der ingen gratis prøveperiode. På Android koster de 7 dage på årsabonnementet ikke noget på forhånd, og appen giver dig besked to dage, før de slutter, hvis du har tilladt notifikationer. Opsiger du inden da, betaler du ingenting.
 - Refusion klares af Apple eller Google, ikke af os: reportaproblem.apple.com på iPhone og ordrehistorikken i Google Play på Android. Vi kan ikke betale pengene tilbage, men fortæl os alligevel, hvad der gik galt. Det peger som regel på noget, der er værd at rette.
 - Hvis dit abonnement udløber, virker sikkerhedsværktøjerne stadig. SOS-knappen, hjælpelinjerne og hjælpen efter en smutter er gratis for altid.
 
@@ -9226,7 +9210,7 @@ Language: fi
 Description: Silex estää rahapelit koko puhelimessa, kulkee kanssasi 90 päivän ohjelman läpi ja laskee säästetyt rahasi. Ei tiliä, ei mainoksia, ei profiilia sinusta.
 
 Silex on iPhone- ja Android-sovellus, joka estää rahapelit koko puhelimessasi, kulkee kanssasi 90 päivää yksi kerrallaan ja laskee rahat, joita et hävinnyt. Ei tiliä. Ei mainoksia. Ei profiilia sinusta. Ei koskaan.
-iPhonessa: 34,99 € kertaostona tai 2,99 € viikossa. Androidilla: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso.
+34,99 € kertaostona tai 2,99 € viikossa. Ei ilmaista kokeilujaksoa.
 
 ## Yhden eston saa pois yhdellä napautuksella. Siksi Silex rakentaa viisi.
 - Koko järjestelmän DNS-kilpi Kattaa kaikki sovellukset ja kaikki selaimet.
@@ -9259,7 +9243,7 @@ Yllä: Kintsugi, kehrä, jonka saat, kun suoritat Nollauspäivän.
 Mitä tehdä ensimmäisen tunnin aikana, kun olet taas pelannut
 
 ## Mitä se maksaa, suoraan sanottuna
-Silex on maksullinen, ja saat tietää sen ennen kuin käytät siihen aikaasi: alkukysymysten jälkeen tulee maksumuuri. iPhonessa: 34,99 € kertaostona, joka on voimassa pysyvästi ilman tilausta, tai 2,99 € viikossa, ja viikkotilauksen voit peruuttaa milloin tahansa Apple-tililläsi. Ilmaista kokeilujaksoa ei ole. Hinnat ovat Suomen App Storesta, ja kauppa näyttää oman hintasi ennen kuin maksat. Androidilla: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso, ja tilauksen voit peruuttaa milloin tahansa Google Play -tililläsi.
+Silex on maksullinen, ja saat tietää sen ennen kuin käytät siihen aikaasi: alkukysymysten jälkeen tulee maksumuuri. 34,99 € kertaostona, joka on voimassa pysyvästi ilman tilausta, tai 2,99 € viikossa, ja viikkotilauksen voit peruuttaa milloin tahansa Apple- tai Google Play -tililläsi. Ilmaista kokeilujaksoa ei ole. Hinnat ovat Suomen App Storesta. Google Playssa hinta voi poiketa hieman, ja kauppa näyttää oman hintasi ennen kuin maksat.
 Auttavat puhelimet ovat tilausnäytössä yhden napautuksen päässä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen. Ne ovat turvaa, eikä turva kuulu koskaan maksunäytön taakse.
 
 ## Yksityinen, koska sinua ei voi tunnistaa mistään
@@ -9299,7 +9283,7 @@ Kaikki alla oleva on luettavissa ilmaiseksi, eikä sähköpostia kysytä.
 ## Usein kysyttyä
 
 Q: Onko Silex ilmainen?
-A: Ei ole. iPhonessa maksat joko kerran (34,99 €, voimassa pysyvästi, ei tilausta) tai 2,99 € viikossa, eikä ilmaista kokeilujaksoa ole. Androidilla Silex on tilaus: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso. Auttavien puhelimien numerot näkyvät tilausnäytössä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen.
+A: Ei ole. Maksat joko kerran (34,99 €, voimassa pysyvästi, ei tilausta) tai 2,99 € viikossa, eikä ilmaista kokeilujaksoa ole. Hinnat ovat App Storesta, ja Google Playssa hinta voi poiketa hieman. Auttavien puhelimien numerot näkyvät tilausnäytössä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen.
 
 Q: Toimiiko Silex Androidilla?
 A: Toimii. Silex on Google Playssa, ja se vaatii Android 8.0:n tai uudemman. Ohjelma on sama 90 päivää, ja mukana ovat myös SOS-painike ja rahalaskuri. Androidilla koko järjestelmän kilpi toimii yksityisen DNS:n kautta (Android 9 tai uudempi). iPhone-versio vaatii iOS 17:n tai uudemman, ja siinä on lisäksi Safari-esto.
@@ -9399,7 +9383,7 @@ Silex on iPhone-sovellus ihmisille, jotka haluavat lopettaa rahapelaamisen. Se e
 - Laite: iPhone, jossa on iOS 17.0 tai uudempi. Pystysuunta, tumma käyttöliittymä. Silex on saatavilla myös Androidille (Google Play, Android 8.0 tai uudempi); näillä sivuilla kuvataan iPhone-sovellus.
 - Kielet: 22: englanti, tanska, hollanti, suomi, ranska, saksa, indonesia, italia, japani, korea, norja, puola, portugali (Brasilia), venäjä, yksinkertaistettu kiina, espanja, ruotsi, thai, perinteinen kiina, turkki, ukraina ja vietnam.
 - Tili: ei mitään. Ei rekisteröitymistä eikä kirjautumista. Tietosi ovat puhelimessasi ja, jos käytät iCloudia, omassa yksityisessä iCloud-tietokannassasi.
-- Hinta: iPhonessa 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, ilman ilmaista kokeilua. Katso Tilaukset.
+- Hinta: 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, ilman ilmaista kokeilua. Katso Tilaukset.
 
 ## Mistä aloittaa
 - Näin pääset alkuun: mitä käyttöönotossa kysytään ja päivä 1 kolmine neuvoineen.
@@ -9706,11 +9690,11 @@ Description: Silexin vaihtoehdot ja hinnat: elinikäinen kertaosto ja viikkotila
 
 Silexin myy ja veloittaa Apple (App Store) tai Google (Google Play). Silex ei koskaan näe maksutietojasi.
 
-## Vaihtoehdot iPhonessa
+## Vaihtoehdot
 - Elinikäinen. Yksi maksu, ei tilausta eikä mitään uusittavaa. Käyttöoikeus pysyy sinulla pysyvästi.
 - Viikkotilaus. Tilaus, joka uusiutuu viikoittain, kunnes peruutat sen. Voit peruuttaa milloin tahansa.
 
-iPhonessa ei ole ilmaista kokeilua.
+Ilmaista kokeilua ei ole iPhonessa eikä Androidilla.
 Maa | Viikko | Elinikäinen (kertaosto)
 Suomi | 2,99 € | 34,99 €
 Yhdysvallat | 2,99 USD | 29,99 USD
@@ -9720,13 +9704,10 @@ Norja | 39 NOK | 399 NOK
 Tanska | 29 DKK | 249 DKK
 
 App Store -hinnat, tarkistettu 25. marraskuuta 2026.
-Hinnat asetetaan maakohtaisesti, ja monessa maassa ne ovat alemmat kuin Yhdysvalloissa. Tilausnäyttö näyttää aina paikallisen hinnan ennen vahvistamista. Vuositilausta ei enää myydä iPhonessa. Jos sinulla on se jo, se toimii edelleen ja uusiutuu entiseen tapaan, kunnes peruutat sen.
-
-## Vaihtoehdot Androidilla
-Google Playssa Silex myydään viikkotilauksena tai vuositilauksena, joka alkaa 7 päivän ilmaisella kokeilulla. Kokeilun alkaessa mitään ei veloiteta, sovellus lähettää ilmoituksen kaksi päivää ennen sen päättymistä, jos olet sallinut ilmoitukset, ja jos peruutat ennen päättymistä, et maksa mitään. Google Play näyttää hintasi ja kokeilun tarkan pituuden ennen vahvistamista.
+Hinnat asetetaan maakohtaisesti, ja monessa maassa ne ovat alemmat kuin Yhdysvalloissa. Tilausnäyttö näyttää aina paikallisen hinnan ennen vahvistamista. Google Playn hinnat voivat poiketa hieman taulukon App Store -hinnoista. Vuositilausta ei enää myydä. Jos sinulla on se jo, se toimii edelleen ja uusiutuu entiseen tapaan, kunnes peruutat sen.
 
 ## Peruuttaminen
-Elinikäinen kertaosto ei ole tilaus, joten siinä ei ole mitään peruutettavaa. Viikkotilaus peruutetaan iPhonessa: Asetukset › [nimesi] › Tilaukset › Silex › Peruuta tilaus. Silexin omissa Asetuksissa on Hallitse tilausta -oikotie samaan paikkaan. Sovelluksen poistaminen ei peruuta tilausta.
+Elinikäinen kertaosto ei ole tilaus, joten siinä ei ole mitään peruutettavaa. Viikkotilaus peruutetaan iPhonessa: Asetukset › [nimesi] › Tilaukset › Silex › Peruuta tilaus. Silexin omissa Asetuksissa on Hallitse tilausta -oikotie samaan paikkaan. Androidilla: avaa Google Play, napauta profiilikuvaketta, avaa tilauksesi, valitse Silex ja napauta Peru tilaus. Sovelluksen poistaminen ei peruuta tilausta.
 
 ## Oston palauttaminen
 Uusi puhelin, tai tilausnäyttö tulee, vaikka maksoit? Napauta tilausnäytöllä tai Asetuksissa Palauta ostokset, kun olet kirjautuneena siihen Apple-tiliin, jolla ostit.
@@ -9923,7 +9904,7 @@ Q: Voinko estää itseäni kytkemästä Yksityistä DNS:ää pois?
 A: Et pelkästään sillä. Se on kytkin asetuksissa, siis hidaste eikä muuri. Lapsilukon PIN-koodi, jonka joku toinen valitsee (Android 17 ja uudemmat), voi estää sovelluksia ja asennuksia, mutta Google ei mainitse Yksityistä DNS:ää niiden asetusten joukossa, jotka se lukitsee. Family Link ei auta aikuista: Google kuvaa sen lapsille ja nuorille, ja vain alle 18-vuotias tarvitsee vanhemman hyväksynnän valvonnan lopettamiseen. Käytä estoa, joka vastustaa poistamista, jos tarvitset sellaisen. Ja nojaa kerroksiin, joita ei saa auki hetkessä: Veikkauksen toistaiseksi voimassa olevaan peliestoon ja siihen, että rahat ovat osittain jonkun muun hallussa.
 
 Q: Toimiiko Silex Androidissa?
-A: Toimii, Android 8.0:ssa ja uudemmissa, Google Playsta. Se asettaa tämän sivun Yksityisen DNS:n puolestasi ja tuo lisäksi 90 päivän lopetusohjelman, pulssipainikkeen ja säästettyjen rahojen laskurin. Se on maksullinen tilaus. Jos haluat vain eston, tämän sivun ilmainen asetus ja BetBlocker tai Gamban hoitavat sen.
+A: Toimii, Android 8.0:ssa ja uudemmissa, Google Playsta. Se asettaa tämän sivun Yksityisen DNS:n puolestasi ja tuo lisäksi 90 päivän lopetusohjelman, pulssipainikkeen ja säästettyjen rahojen laskurin. Sovellus on maksullinen: elinikäinen kertaosto tai viikkotilaus. Jos haluat vain eston, tämän sivun ilmainen asetus ja BetBlocker tai Gamban hoitavat sen.
 
 Q: Estääkö VPN rahapelisivustot Androidissa?
 A: Tavallinen VPN ei estä. Se siirtää paikkaa, josta liikenteesi tulee ulos, mutta ei suodata sitä. Joissakin yksityisyyteen keskittyvissä VPN:issä on DNS-suodatus, joka estää rahapelit. Muista, että päällä oleva VPN voi ohittaa Yksityisen DNS:n, ja se on tavallinen syy siihen, että esto lakkaa toimimasta huomaamatta.
@@ -10050,7 +10031,7 @@ Vaihtoehtoa etsitään yleensä neljästä syystä: halutaan ilmainen, tarvitaan
 Vaihtoehto | Hinta | Laitteet | Missä parempi kuin Gamban
 BetBlocker | Ilmainen, ei mainoksia | iOS, Android, Windows, Mac, Linux, Fire OS | Hinta, laitevalikoima, jopa 5 vuodeksi lukittava esto
 GamBlock | Maksullinen, hintaa ei kerrota etusivulla | Windows, Apple, Android | Vaikea poistaa Windowsista ja Androidista
-Silex (meidän) | iPhone: 34,99 € kertaostona tai 2,99 €/viikko, ei kokeilua. Android: viikkotilaus tai vuositilaus, jossa 7 päivän kokeilu | iPhone, Android | 90 päivän ohjelma, apu himoon, säästettyjen rahojen laskuri
+Silex (meidän) | 34,99 € kertaostona tai 2,99 €/viikko, ei kokeilua | iPhone, Android | 90 päivän ohjelma, apu himoon, säästettyjen rahojen laskuri
 NextDNS tai Control D | NextDNS ilmainen 300 000 kyselyyn asti kuussa, sitten 1,99 $/kk tai 19,90 $/vuosi; Control D:llä on ilmaisia nimipalvelimia ja maksullisia tilauksia | Kaikki, missä DNS:n voi asettaa | Koko verkon kattavuus, tarkka säätö
 iOS:n Ruutuaika ja suodattava nimipalvelin | Ilmainen | iPhone, iPad | Ei maksa mitään, jos iPhone on ainoa riskisi
 
@@ -10067,7 +10048,7 @@ Nämä eivät ole estosovelluksia vaan suodattavia DNS-palveluja, joissa rahapel
 Missä Gamban on parempi: profiilien ja DNS-asetusten kanssa pitää olla sinut, eikä mikään estä kytkemästä profiilia pois. Sitoutumiskeinoa ei ole lainkaan.
 
 ### Silex: eri tuote, ei halvempi Gamban
-iPhone ja Android. iPhonessa: 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, eikä ilmaista kokeilua ole. Androidilla: viikkotilaus tai vuositilaus, jossa on 7 päivän ilmainen kokeilu. Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet, sisältää iPhonessa Safari-eston ja opastaa niihin kerroksiin, joita ohjelma ei voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
+iPhone ja Android, 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, eikä ilmaista kokeilua ole (App Storen hinnat; Google Playssa hinta voi poiketa hieman). Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet, sisältää iPhonessa Safari-eston ja opastaa niihin kerroksiin, joita ohjelma ei voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
 Syy valita se on toinen puolisko: 90 päivän ohjelma, joka on kirjoitettu kliinisen KKT-aineiston pohjalta, pulssipainike, joka ei koskaan ole maksumuurin takana, ja juokseva summa säästetyistä rahoista.
 Missä Gamban on selvästi parempi: laitteet. Gamban kattaa läppärisi. Silex on puhelinsovellus, ja tietokoneella on vain sen ilmainen selainlaajennus. Gambanilla on myös vuosia kokemusta, meillä kuukausia. Jos tarvitset eston, Gamban tai BetBlocker on parempi ostos, ja sanomme sen mieluummin kuin myymme sinulle väärän tuotteen.
 
@@ -10516,7 +10497,7 @@ Sovellus | Hinta | Laitteet | Kenelle
 BetBlocker | Ilmainen, aina, ei mainoksia | iOS, Android, Windows, Mac, Linux, Fire OS | Kaikkien ensimmäinen asennus
 Gamban | 4,99 £/kk tai 29,99 £/vuosi, 7 päivän ilmainen kokeilu | iOS, Android, Windows, Mac | Sille, joka pelaa puhelimella ja tietokoneella
 GamBlock | Maksullinen, hintaa ei kerrota etusivulla | Windows, Mac/iOS, Android | Vaikein poistaa Windowsista ja Androidista
-Silex (meidän) | iPhone: 34,99 € kertaostona tai 2,99 €/viikko, ei kokeilua. Android: viikkotilaus tai vuositilaus, jossa 7 päivän kokeilu | iPhone, Android; ilmainen estolaajennus Chromeen ja Edgeen | Esto ja jäsennelty 90 päivän ohjelma
+Silex (meidän) | 34,99 € kertaostona tai 2,99 €/viikko, ei kokeilua | iPhone, Android; ilmainen estolaajennus Chromeen ja Edgeen | Esto ja jäsennelty 90 päivän ohjelma
 iOS:n Ruutuaika | Ilmainen, valmiina puhelimessa | iPhone, iPad | Uudelleenasennuksen esto; koodin pitää olla jollakulla muulla
 
 ## BetBlocker: ilmainen eikä silti huonompi
@@ -10540,7 +10521,7 @@ Kaksi varausta. Hintaa ei kerrota etusivulla, mikä tekee vertailusta hankalaa, 
 Lähde: gamblock.com, tarkistettu 10. elokuuta 2026. Väitteet ovat valmistajan, eivät meidän.
 
 ## Silex: meidän, joten lue epäillen
-Silex toimii iPhonessa ja Androidissa. iPhonessa se maksaa 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, eikä ilmaista kokeilua ole. Androidilla on viikkotilaus tai vuositilaus, jossa on 7 päivän ilmainen kokeilu. Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet. iPhonessa siinä on lisäksi Safari-esto, jonka pohjana on iso valmis sivustolista. Ja se opastaa sinut niiden kerrosten läpi, joita sovellus ei itse voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
+Silex toimii iPhonessa ja Androidissa ja maksaa 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, eikä ilmaista kokeilua ole. Hinnat ovat App Storesta, ja Google Playssa hinta voi poiketa hieman. Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet. iPhonessa siinä on lisäksi Safari-esto, jonka pohjana on iso valmis sivustolista. Ja se opastaa sinut niiden kerrosten läpi, joita sovellus ei itse voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
 Varsinainen syy sen olemassaoloon on toinen puolisko: 90 päivän ohjelma, joka on kirjoitettu kliinisen KKT-aineiston (kognitiivinen käyttäytymisterapia) pohjalta, pulssipainike, joka on aina käytettävissä eikä koskaan maksumuurin takana, ja laskuri säästetyille rahoille. Esto antaa sinulle yhdeksänkymmentä sekuntia. Ohjelma on sitä varten, mitä teet niillä.
 Tietokoneelle on ilmainen Silex-selainlaajennus Chromeen ja Edgeen. Se estää saman rahapelisivustojen listan juuri siinä selaimessa eikä missään muualla, joten toisella selaimella tai ohjelmalla siitä pääsee ohi.
 Missä se jää jälkeen yllä olevista: tietokoneohjelmaa ei ole, vain selainlaajennus. Se maksaa enemmän kuin BetBlocker, joka on ilmainen. Ja se on uusi, joten sillä ei ole Gambanin vuosien kokemusta. Jos haluat eston etkä muuta, me emme ole hintansa puolesta paras valinta. Muuta väittämällä tekisimme juuri sitä, mitä tämä sivu yrittää välttää.
@@ -11095,9 +11076,8 @@ Kirjoita osoitteeseen support@trysilex.com. Viestit lukee yksi ihminen, joten va
 Jos olet kriisissä, älä odota vastausta sähköpostiin. Auttavien puhelimien numerot ovat tämän sivun lopussa. MIELI Kriisipuhelin, 09 2525 0111, vastaa ympäri vuorokauden nimettömästi; puhelu maksaa oman operaattorisi hinnaston mukaan. Hätänumero on 112.
 
 ## Tilaukset
-- Hinnat. iPhonessa: 34,99 € kertaostona, joka on voimassa pysyvästi ilman tilausta, tai 2,99 € viikossa. Ilmaista kokeilujaksoa ei ole. Hinnat ovat Suomen App Storesta. Androidilla: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso. Kauppa näyttää oman hintasi ennen kuin maksat.
+- Hinnat. 34,99 € kertaostona, joka on voimassa pysyvästi ilman tilausta, tai 2,99 € viikossa. Ilmaista kokeilujaksoa ei ole. Hinnat ovat Suomen App Storesta. Google Playssa hinta voi poiketa hieman, ja kauppa näyttää oman hintasi ennen kuin maksat.
 - Peruuttaminen. Elinikäinen kertaosto ei ole tilaus, joten siinä ei ole mitään peruutettavaa. Viikkotilaus: Asetukset → [nimesi] → Tilaukset → Silex → Peruuta tilaus. Androidilla: avaa Google Play, napauta profiilikuvaketta, avaa tilauksesi, valitse Silex ja napauta Peru tilaus. Sovelluksen poistaminen ei peruuta tilausta.
-- Kokeilujakso (vain Androidilla). iPhonessa ei ole ilmaista kokeilujaksoa. Androidilla vuositilauksen 7 päivän kokeilujaksosta ei veloiteta mitään etukäteen, ja sovellus muistuttaa sinua kaksi päivää ennen sen päättymistä, jos olet sallinut ilmoitukset. Jos peruutat ennen päättymistä, et maksa mitään.
 - Hyvitykset hoitaa Apple tai Google, emme me: iPhonessa reportaproblem.apple.com, Androidissa Google Playn ostohistoria. Emme voi myöntää hyvityksiä, mutta kerro silti, mikä meni vikaan. Se osoittaa yleensä jotain, mikä kannattaa korjata.
 - Jos tilauksesi päättyy, turvatyökalut toimivat edelleen. SOS-painike, auttavien puhelimien numerot ja apu lipsahduksen jälkeen ovat käytössäsi aina, myös ilman tilausta.
 

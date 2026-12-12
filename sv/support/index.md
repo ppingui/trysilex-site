@@ -8,9 +8,8 @@ Mejla [support@trysilex.com](mailto:support@trysilex.com). Det är en person som
 
 ## Prenumeration
 
-- **Priser.** På iPhone: 399 kr en gång, ett köp som gäller för alltid utan prenumeration, eller 39 kr i veckan. Någon gratis provperiod finns inte (priser i App Store i Sverige). På Android: per vecka, eller per år med 7 dagars gratis provperiod. Priserna sätts land för land, och butiken visar ditt innan du betalar.
+- **Priser.** 399 kr en gång, ett köp som gäller för alltid utan prenumeration, eller 39 kr i veckan. Någon gratis provperiod finns inte (App Store i Sverige; på Google Play kan priset skilja sig lite). Priserna sätts land för land, och butiken visar ditt innan du betalar.
 - **Säga upp.** Livstidsköpet är ingen prenumeration, så där finns inget att säga upp. Veckoprenumerationen: Inställningar → ditt namn → Abonnemang → Silex → Avbryt abonnemang. På Android: öppna dina prenumerationer i Google Play, välj Silex och tryck på Säg upp prenumerationen. Att radera appen säger inte upp prenumerationen.
-- **Provperiod (bara på Android).** På iPhone finns ingen gratis provperiod. På Android kostar årsprenumerationens 7 dagar inget i förväg, och appen påminner dig två dagar innan de tar slut, om du har tillåtit notiser. Säger du upp innan dess betalar du ingenting.
 - **Återbetalningar** hanteras av Apple eller Google, inte av oss: [reportaproblem.apple.com](https://reportaproblem.apple.com) på iPhone, orderhistoriken i Google Play på Android. Vi kan inte betala tillbaka, men berätta ändå vad som gick fel. Det pekar oftast på något som är värt att fixa.
 - **Om prenumerationen tar slut** fortsätter säkerhetsverktygen att fungera. SOS-knappen, stödlinjerna och stödet vid snedsteg är gratis för alltid.
 

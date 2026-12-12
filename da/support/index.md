@@ -8,9 +8,8 @@ Skriv til [support@trysilex.com](mailto:support@trysilex.com). Det er én person
 
 ## Abonnement
 
-- **Priser.** På iPhone: 249 kr. én gang, et køb, der gælder for altid uden abonnement, eller 29 kr. om ugen. Der er ingen gratis prøveperiode (priser i App Store i Danmark). På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode. Priserne bliver sat land for land, og butikken viser din, før du betaler.
+- **Priser.** 249 kr. én gang, et køb, der gælder for altid uden abonnement, eller 29 kr. om ugen. Der er ingen gratis prøveperiode (App Store i Danmark; på Google Play kan prisen afvige lidt). Priserne bliver sat land for land, og butikken viser din, før du betaler.
 - **Opsigelse.** Livstidskøbet er ikke et abonnement, så der er ikke noget at opsige. Ugeabonnementet: Indstillinger → dit navn → Abonnementer → Silex → Annuller abonnement. På Android: Åbn dine abonnementer i Google Play, vælg Silex, og tryk på Opsig abonnement. At slette appen opsiger ikke abonnementet.
-- **Prøveperiode (kun på Android).** På iPhone er der ingen gratis prøveperiode. På Android koster de 7 dage på årsabonnementet ikke noget på forhånd, og appen giver dig besked to dage, før de slutter, hvis du har tilladt notifikationer. Opsiger du inden da, betaler du ingenting.
 - **Refusion** klares af Apple eller Google, ikke af os: [reportaproblem.apple.com](https://reportaproblem.apple.com) på iPhone og ordrehistorikken i Google Play på Android. Vi kan ikke betale pengene tilbage, men fortæl os alligevel, hvad der gik galt. Det peger som regel på noget, der er værd at rette.
 - **Hvis dit abonnement udløber**, virker sikkerhedsværktøjerne stadig. SOS-knappen, hjælpelinjerne og hjælpen efter en smutter er gratis for altid.
 

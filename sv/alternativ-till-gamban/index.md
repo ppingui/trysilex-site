@@ -22,7 +22,7 @@ De flesta letar efter ett alternativ av ett av fyra skäl: de vill ha det gratis
 |---|---|---|---|
 | **BetBlocker** | Gratis, inga annonser | iOS, Android, Windows, Mac, Linux, Fire OS | Pris, fler plattformar, spärrar som går att låsa i upp till 5 år |
 | **GamBlock** | Kostar pengar, priset står inte på startsidan | Windows, Apple, Android | Svårare att ta bort på Windows och Android |
-| **Silex** (vår) | iPhone: 399 kr som engångsköp eller 39 kr/vecka, ingen provperiod. Android: per vecka, eller per år med 7 dagars gratis provperiod | iPhone, Android | Ett 90-dagarsprogram, verktyg mot sug, räknare för behållna pengar |
+| **Silex** (vår) | 399 kr som engångsköp eller 39 kr/vecka, ingen provperiod | iPhone, Android | Ett 90-dagarsprogram, verktyg mot sug, räknare för behållna pengar |
 | **NextDNS eller Control D** | NextDNS är gratis upp till 300 000 förfrågningar i månaden, sedan 1,99 dollar/månad eller 19,90 dollar/år. Control D har gratis DNS-tjänster och betalda planer | Allt där du kan ställa in DNS | Täcker hela nätverket, detaljerad kontroll |
 | **Skärmtid i iOS + en filtrerande DNS-tjänst** | Gratis | iPhone, iPad | Kostar ingenting, om iPhone är din enda risk |
 
@@ -46,7 +46,7 @@ Det här är inga blockerare utan filtrerande DNS-tjänster med kategorier för 
 
 ### Silex: en annan sak, inte en billigare Gamban
 
-iPhone och Android. På iPhone: 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod (priser i App Store). På Android: per vecka, eller per år med 7 dagars gratis provperiod. Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone och hjälper dig med de lager som ingen app kan ge: självavstängning, spärr hos banken och att bli av med reklamutskicken.
+iPhone och Android, 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod (priser i App Store, i Google Play kan de skilja lite). Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone och hjälper dig med de lager som ingen app kan ge: självavstängning, spärr hos banken och att bli av med reklamutskicken.
 
 Skälet att välja den är den andra halvan: ett 90-dagarsprogram skrivet utifrån kliniskt KBT-material, en SOS-knapp mot suget som aldrig ligger bakom en betalvägg och en löpande summa av dina behållna pengar.
 

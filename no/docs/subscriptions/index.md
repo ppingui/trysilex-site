@@ -4,12 +4,12 @@
 
 Silex selges og faktureres av Apple gjennom App Store, eller av Google gjennom Google Play. Silex ser aldri betalingsopplysningene dine.
 
-## Valgene på iPhone
+## Valgene
 
 - **Livstid.** Én betaling, ikke noe abonnement og ingenting som fornyes. Du beholder tilgangen for alltid.
 - **Ukentlig.** Et abonnement som fornyes hver uke til du avslutter det, og det kan du gjøre når som helst.
 
-På iPhone er det ingen gratis prøveperiode.
+Det er ingen gratis prøveperiode, verken på iPhone eller på Android.
 
 | Land | Per uke | Livstid (engangskjøp) |
 |---|---|---|
@@ -22,15 +22,11 @@ På iPhone er det ingen gratis prøveperiode.
 
 App Store-priser, sjekket 25. november 2026.
 
-Prisene settes land for land og er lavere i mange land enn i USA; betalingsskjermen viser alltid den lokale prisen før du bekrefter. Årsabonnementet selges ikke lenger på iPhone. Har du det allerede, gjelder det fortsatt og fornyes som før til du avslutter det.
-
-## Valgene på Android
-
-På Google Play selges Silex som ukeabonnement, eller som årsabonnement med 7 dagers gratis prøveperiode. Ingenting blir belastet når prøveperioden starter, appen sender et varsel to dager før den slutter hvis du har tillatt varsler, og avslutter du før den er over, betaler du ingenting. Google Play viser prisen din og den nøyaktige lengden på prøveperioden før du bekrefter.
+Prisene settes land for land og er lavere i mange land enn i USA; betalingsskjermen viser alltid den lokale prisen før du bekrefter. Prisene i Google Play kan avvike litt fra App Store-prisene i tabellen. Årsabonnementet selges ikke lenger. Har du det allerede, gjelder det fortsatt og fornyes som før til du avslutter det.
 
 ## Å avslutte
 
-Livstidskjøpet er ikke et abonnement, så der er det ingenting å avslutte. Ukeabonnementet avslutter du på iPhone: **Innstillinger › navnet ditt › Abonnementer › Silex › Avslutt abonnement**. Innstillinger i Silex har snarveien *Administrer abonnementer* til samme sted. Å slette appen avslutter ikke et abonnement.
+Livstidskjøpet er ikke et abonnement, så der er det ingenting å avslutte. Ukeabonnementet avslutter du på iPhone: **Innstillinger › navnet ditt › Abonnementer › Silex › Avslutt abonnement**. Innstillinger i Silex har snarveien *Administrer abonnementer* til samme sted. På Android: Google Play → profilikonet → Betalinger og abonnementer → Abonnementer → Silex → Si opp abonnementet. Å slette appen avslutter ikke et abonnement.
 
 ## Å gjenopprette et kjøp
 

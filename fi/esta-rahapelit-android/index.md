@@ -88,7 +88,7 @@ Et pelkästään sillä. Se on kytkin asetuksissa, siis hidaste eikä muuri. Lap
 
 ### Toimiiko Silex Androidissa?
 
-Toimii, Android 8.0:ssa ja uudemmissa, Google Playsta. Se asettaa tämän sivun Yksityisen DNS:n puolestasi ja tuo lisäksi 90 päivän lopetusohjelman, pulssipainikkeen ja säästettyjen rahojen laskurin. Se on maksullinen tilaus. Jos haluat vain eston, tämän sivun ilmainen asetus ja BetBlocker tai Gamban hoitavat sen.
+Toimii, Android 8.0:ssa ja uudemmissa, Google Playsta. Se asettaa tämän sivun Yksityisen DNS:n puolestasi ja tuo lisäksi 90 päivän lopetusohjelman, pulssipainikkeen ja säästettyjen rahojen laskurin. Sovellus on maksullinen: elinikäinen kertaosto tai viikkotilaus. Jos haluat vain eston, tämän sivun ilmainen asetus ja BetBlocker tai Gamban hoitavat sen.
 
 ### Estääkö VPN rahapelisivustot Androidissa?
 

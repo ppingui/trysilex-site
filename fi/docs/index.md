@@ -9,7 +9,7 @@ Silex on iPhone-sovellus ihmisille, jotka haluavat lopettaa rahapelaamisen. Se e
 - **Laite:** iPhone, jossa on iOS 17.0 tai uudempi. Pystysuunta, tumma käyttöliittymä. Silex on saatavilla myös Androidille (Google Play, Android 8.0 tai uudempi); näillä sivuilla kuvataan iPhone-sovellus.
 - **Kielet:** 22: englanti, tanska, hollanti, suomi, ranska, saksa, indonesia, italia, japani, korea, norja, puola, portugali (Brasilia), venäjä, yksinkertaistettu kiina, espanja, ruotsi, thai, perinteinen kiina, turkki, ukraina ja vietnam.
 - **Tili:** ei mitään. Ei rekisteröitymistä eikä kirjautumista. Tietosi ovat puhelimessasi ja, jos käytät iCloudia, omassa yksityisessä iCloud-tietokannassasi.
-- **Hinta:** iPhonessa 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, ilman ilmaista kokeilua. Katso [Tilaukset](https://trysilex.com/fi/docs/subscriptions/).
+- **Hinta:** 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, ilman ilmaista kokeilua. Katso [Tilaukset](https://trysilex.com/fi/docs/subscriptions/).
 
 ## Mistä aloittaa
 

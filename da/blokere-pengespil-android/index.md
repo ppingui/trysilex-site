@@ -87,7 +87,7 @@ Ikke med den alene. Den kan slås fra i Indstillinger, så den er et vejbump og 
 
 ### Virker Silex på Android?
 
-Ja, på Android 8.0 og nyere, fra Google Play. Appen sætter spærringen med Privat DNS fra denne side op for dig og lægger et 90-dagesprogram, en SOS-knap til trangen og en tæller for dine penge i behold oveni. Det er et betalt abonnement. Vil du kun have spærringen, klarer den gratis opsætning her på siden plus BetBlocker eller Gamban opgaven.
+Ja, på Android 8.0 og nyere, fra Google Play. Appen sætter spærringen med Privat DNS fra denne side op for dig og lægger et 90-dagesprogram, en SOS-knap til trangen og en tæller for dine penge i behold oveni. Appen koster penge: et engangskøb, der gælder for altid, eller et ugeabonnement. Vil du kun have spærringen, klarer den gratis opsætning her på siden plus BetBlocker eller Gamban opgaven.
 
 ### Blokerer en VPN spilsider på Android?
 

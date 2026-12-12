@@ -4,12 +4,12 @@
 
 Silex säljs och debiteras av Apple genom App Store, eller av Google genom Google Play. Silex ser aldrig dina betalningsuppgifter.
 
-## Alternativ på iPhone
+## Alternativ
 
 - **Livstid.** En betalning, ingen prenumeration och inget som förnyas. Du behåller tillgången för alltid.
 - **Per vecka.** En prenumeration som förnyas varje vecka tills du säger upp den, och det kan du göra när som helst.
 
-På iPhone finns ingen gratis provperiod.
+Någon gratis provperiod finns inte, varken på iPhone eller på Android.
 
 | Land | Per vecka | Livstid (engångsköp) |
 |---|---|---|
@@ -22,15 +22,11 @@ På iPhone finns ingen gratis provperiod.
 
 App Store-priser, kontrollerade 25 november 2026.
 
-Priserna sätts land för land och är lägre i många länder än i USA. Betalväggen visar alltid priset där du är innan du bekräftar. Årsprenumerationen säljs inte längre på iPhone. Har du redan en fortsätter den att gälla och förnyas som förut tills du säger upp den.
-
-## Alternativ på Android
-
-På Google Play säljs Silex som veckoprenumeration, eller som årsprenumeration med 7 dagars gratis provperiod. Inget dras när provperioden startar, appen skickar en notis två dagar innan den slutar om du har tillåtit notiser, och säger du upp innan dess betalar du ingenting. Google Play visar ditt pris och exakt hur lång provperioden är innan du bekräftar.
+Priserna sätts land för land och är lägre i många länder än i USA. Betalväggen visar alltid priset där du är innan du bekräftar. Priserna på Google Play kan skilja sig lite från App Store-priserna i tabellen. Årsprenumerationen säljs inte längre. Har du redan en fortsätter den att gälla och förnyas som förut tills du säger upp den.
 
 ## Säga upp
 
-Livstidsköpet är ingen prenumeration, så där finns inget att säga upp. Veckoprenumerationen säger du upp på din iPhone: **Inställningar › ditt namn › Abonnemang › Silex › Avbryt abonnemang**. I Silex egna inställningar finns genvägen *Hantera prenumeration* till samma ställe. Att radera appen säger inte upp prenumerationen.
+Livstidsköpet är ingen prenumeration, så där finns inget att säga upp. Veckoprenumerationen säger du upp på din iPhone: **Inställningar › ditt namn › Abonnemang › Silex › Avbryt abonnemang**. I Silex egna inställningar finns genvägen *Hantera prenumeration* till samma ställe. På Android: öppna dina prenumerationer i Google Play, välj Silex och tryck på Säg upp prenumerationen. Att radera appen säger inte upp prenumerationen.
 
 ## Återställa ett köp
 

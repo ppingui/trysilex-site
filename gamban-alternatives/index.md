@@ -20,7 +20,7 @@ People usually look for an alternative for one of four reasons: they want it fre
 |---|---|---|---|
 | **BetBlocker** | Free, no ads | iOS, Android, Windows, Mac, Linux, Fire OS | Cost, platform breadth, lockable periods up to 5 years |
 | **GamBlock** | Paid, not published on homepage | Windows, Apple, Android | Removal resistance on Windows and Android |
-| **Silex** (ours) | iPhone: $29.99 once or $2.99/wk, no trial. Android: weekly, or yearly with a 7-day trial | iPhone, Android | A 90-day program, urge tools, money-kept tracking |
+| **Silex** (ours) | $29.99 once or $2.99/wk, no trial | iPhone, Android | A 90-day program, urge tools, money-kept tracking |
 | **NextDNS or Control D** | NextDNS free up to 300,000 queries a month, then $1.99/month or $19.90/year; Control D has free resolvers and paid plans | Anything that can set DNS | Whole-network coverage, granular control |
 | **iOS Screen Time + a filtering resolver** | Free | iPhone, iPad | Costing nothing, if iPhone is your only risk |
 
@@ -44,7 +44,7 @@ Not blocker apps but filtering DNS services with gambling categories you switch 
 
 ### Silex: different product, not a cheaper Gamban
 
-iPhone and Android. On iPhone: $29.99 once for lifetime access, or $2.99 a week, with no free trial. On Android: weekly, or yearly with a 7-day free trial. It sets up a system-wide DNS shield covering every app and browser, ships a Safari content blocker on iPhone, and guides setup of the layers software can't provide: self-exclusion, bank blocks, killing promo emails.
+iPhone and Android, $29.99 once for lifetime access or $2.99 a week, with no free trial (App Store prices; Google Play can differ a little). It sets up a system-wide DNS shield covering every app and browser, ships a Safari content blocker on iPhone, and guides setup of the layers software can't provide: self-exclusion, bank blocks, killing promo emails.
 
 The reason to choose it is the other half: a 90-day program written from clinical CBT material, an urge button that is never paywalled, and a running total of the money you kept.
 

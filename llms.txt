@@ -1,6 +1,6 @@
 # Silex — Stop Gambling
 
-> An iPhone and Android app that blocks gambling across the phone, runs a 90-day quit program built from CBT workbooks and gambling research, and tracks the money you keep. No accounts, no ads, and nothing a user writes leaves the phone. Built by Kyrylo Lozovyi. On iPhone: $29.99 once for lifetime access, or $2.99 a week, with no free trial (US prices; lower in many countries). On Android: weekly, or yearly with a 7-day free trial.
+> An iPhone and Android app that blocks gambling across the phone, runs a 90-day quit program built from CBT workbooks and gambling research, and tracks the money you keep. No accounts, no ads, and nothing a user writes leaves the phone. Built by Kyrylo Lozovyi. $29.99 once for lifetime access, or $2.99 a week, with no free trial (US prices; lower in many countries).
 
 Each link below is the Markdown version of a page; drop `index.md` for the web page.
 

@@ -6,7 +6,7 @@ Silex is an app for iPhone and Android that blocks gambling across your whole ph
 
 [Get Silex on iPhone](https://apps.apple.com/app/id6798826038?mt=8) [Get Silex on Android](https://play.google.com/store/apps/details?id=com.klozovyi.stopgamble&referrer=utm_source%3Dtrysilex%26utm_campaign%3Dhome_hero)
 
-On iPhone: $29.99 once, or $2.99 a week (US prices). On Android: weekly, or yearly with a 7-day free trial.
+$29.99 once, or $2.99 a week (US prices). No free trial.
 
 ![Silex home screen: 34 days free, a clock counting the hours, $2,670 kept, and today's pledge.](https://trysilex.com/assets/shots/dashboard.jpg)
 
@@ -60,7 +60,7 @@ Above: Kintsugi, the piece you earn by finishing a Reset day.
 
 ## What it costs, plainly
 
-Silex is a paid app and it tells you so before you invest any time: after the intake questions you reach a paywall. On iPhone: **$29.99 once** for lifetime access with no subscription, or **$2.99 per week**, cancelled any time in your Apple account; there is no free trial (US prices; £29.99 and £2.99 in the UK, and less in many countries: the store shows yours before you pay). On Android: a weekly plan, or a yearly plan with a 7-day free trial, cancelled any time in your Google Play account.
+Silex is a paid app and it tells you so before you invest any time: after the intake questions you reach a paywall. **$29.99 once** for lifetime access with no subscription, or **$2.99 per week**, cancelled any time in your Apple or Google Play account; there is no free trial (US App Store prices; £29.99 and £2.99 in the UK, and less in many countries. Google Play prices can differ a little, and the store shows yours before you pay).
 
 The crisis helplines are one tap away on the subscribe screen, free, whether or not you ever pay. If a subscription ends, the urge button, the helplines and lapse support keep working. Those are safety features, and safety features should never sit behind a payment screen.
 
@@ -120,7 +120,7 @@ Silex blocks gambling across your phone and walks you through 90 days, one at a 
 
 ### Is Silex free?
 
-No. On iPhone you pay once ($29.99, lifetime access, no subscription) or $2.99 a week, with no free trial (US prices). On Android it is a subscription: weekly, or yearly with a 7-day free trial. The crisis helplines are free on the subscribe screen whether or not you ever pay, and if a subscription ends, the urge button, the helplines and lapse support keep working.
+No. Silex is a paid app: you pay once ($29.99, lifetime access, no subscription) or $2.99 a week, with no free trial (US App Store prices; Google Play can differ a little). The crisis helplines are free on the subscribe screen whether or not you ever pay, and if a subscription ends, the urge button, the helplines and lapse support keep working.
 
 ### Does Silex work on Android?
 

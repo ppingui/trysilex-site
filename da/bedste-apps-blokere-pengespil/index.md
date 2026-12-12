@@ -24,7 +24,7 @@ Af [Kyrylo Lozovyi](https://trysilex.com/da/om-silex/) · 25. november 2026
 | **BetBlocker** | Gratis for altid, ingen reklamer | iOS, Android, Windows, Mac, Linux, Fire OS | Det første, alle bør installere |
 | **Gamban** | 4,99 pund/måned eller 29,99 pund/år, 7 dages gratis prøveperiode | iOS, Android, Windows, Mac | Dig, der spiller på både telefon *og* computer |
 | **GamBlock** | Koster penge, men prisen står ikke på forsiden | Windows, Mac/iOS, Android | Dig, der vil have noget, der er så svært som muligt at fjerne på Windows eller Android |
-| **Silex** (vores) | iPhone: 249 kr. som engangskøb eller 29 kr./uge, ingen prøveperiode. Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode | iPhone, Android; gratis browserudvidelse til Chrome og Edge | Blokering plus et struktureret 90-dagesprogram |
+| **Silex** (vores) | 249 kr. som engangskøb eller 29 kr./uge, ingen prøveperiode | iPhone, Android; gratis browserudvidelse til Chrome og Edge | Blokering plus et struktureret 90-dagesprogram |
 | **Skærmtid i iOS** | Gratis, indbygget | iPhone, iPad | At stoppe geninstallation, når en anden har koden |
 
 ## BetBlocker: gratis og ikke et andenrangsvalg
@@ -61,7 +61,7 @@ Kilde: [gamblock.com](https://www.gamblock.com/), tjekket 10. august 2026. Påst
 
 ## Silex: vores egen, så læs med skepsis
 
-Silex findes til iPhone og Android. På iPhone koster appen 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Det er priserne i App Store. På Android er det ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode. Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone med en stor indbygget liste over domæner og hjælper dig trin for trin med de lag, den ikke selv kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
+Silex findes til iPhone og Android og koster 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Det er priserne i App Store; i Google Play kan de afvige lidt. Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone med en stor indbygget liste over domæner og hjælper dig trin for trin med de lag, den ikke selv kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
 
 Den egentlige grund til, at den findes, er den anden halvdel: et **90-dagesprogram** skrevet ud fra klinisk materiale om kognitiv adfærdsterapi, en SOS-knap, der altid er klar, når trangen kommer, og aldrig ligger bag betaling, og en tæller for dine penge i behold. En spærring giver dig halvfems sekunder. Programmet handler om, hvad du bruger dem til.
 

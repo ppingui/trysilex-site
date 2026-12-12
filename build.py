@@ -285,7 +285,7 @@ def langs_html(meta: dict, groups: dict) -> str:
 
 
 def offers_for(country: str, week_name: str, lifetime_name: str) -> list[dict]:
-    """The two things the iPhone app sells: the weekly subscription and the lifetime purchase."""
+    """The two things the app sells: the weekly subscription and the lifetime purchase."""
     currency, week, lifetime = PRICES[country]
     return [{"@type": "Offer", "price": week, "priceCurrency": currency, "name": week_name},
             {"@type": "Offer", "price": lifetime, "priceCurrency": currency, "name": lifetime_name}]
@@ -559,9 +559,9 @@ def main() -> None:
                "quit program built from CBT workbooks and gambling research, and tracks the money "
                "you keep. "
                "No accounts, no ads, and nothing a user writes leaves the phone. Built by "
-               f"{AUTHOR}. On iPhone: {price('US', 'lifetime', 'en')} once for lifetime access, or "
+               f"{AUTHOR}. {price('US', 'lifetime', 'en')} once for lifetime access, or "
                f"{price('US', 'week', 'en')} a week, with no free trial (US prices; lower in many "
-               "countries). On Android: weekly, or yearly with a 7-day free trial.")
+               "countries).")
     lines = [f"# {BRAND_FULL}", "", f"> {summary}",
              "", "Each link below is the Markdown version of a page; drop `index.md` for the "
              "web page.",

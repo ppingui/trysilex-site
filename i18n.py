@@ -36,16 +36,15 @@ MONTHS = {
 
 
 # --- prices ------------------------------------------------------------------
-# App Store (iPhone) prices per country: country -> (currency, weekly, lifetime).
-# From app version 1.8.3 the iPhone app sells two things: the weekly subscription, and a
-# lifetime purchase (one payment, no subscription) priced in every country at what the
-# annual plan used to cost. There is no free trial on iPhone and the annual plan is no
-# longer sold there; existing annual subscribers keep it. The figures were read from App
+# App Store prices per country: country -> (currency, weekly, lifetime).
+# Both apps (iPhone from 1.8.3, Android from 1.4.0) sell two things: the weekly
+# subscription, and a lifetime purchase (one payment, no subscription) priced in every
+# country at what the annual plan used to cost. There is no free trial and the annual plan
+# is no longer sold; existing annual subscribers keep it. The figures were read from App
 # Store Connect on PRICES_CHECKED as the weekly and annual prices; the third one is now
 # the lifetime price.
-# Google Play (Android) is unchanged: weekly, or yearly with a 7-day free trial, at prices
-# that differ a little (SE 37/369, NO 35/355, FI 3.39/33.99, GB 2.69/26.99). Pages do not
-# print Android prices; they say Google Play shows them.
+# Google Play prices differ a little (weekly/lifetime: SE 37/369, NO 35/355, FI 3.39/33.99,
+# GB 2.69/26.99). Pages print the App Store prices and say the store shows the exact one.
 # This is the only place Silex's prices live: pages use {{price_week}}, {{price_lifetime}}
 # and {{price_table}}. {{price_year}} still works as an old name for {{price_lifetime}}.
 PRICES_CHECKED = "2026-11-25"

@@ -4,12 +4,12 @@
 
 Silexin myy ja veloittaa Apple (App Store) tai Google (Google Play). Silex ei koskaan näe maksutietojasi.
 
-## Vaihtoehdot iPhonessa
+## Vaihtoehdot
 
 - **Elinikäinen.** Yksi maksu, ei tilausta eikä mitään uusittavaa. Käyttöoikeus pysyy sinulla pysyvästi.
 - **Viikkotilaus.** Tilaus, joka uusiutuu viikoittain, kunnes peruutat sen. Voit peruuttaa milloin tahansa.
 
-iPhonessa ei ole ilmaista kokeilua.
+Ilmaista kokeilua ei ole iPhonessa eikä Androidilla.
 
 | Maa | Viikko | Elinikäinen (kertaosto) |
 |---|---|---|
@@ -22,15 +22,11 @@ iPhonessa ei ole ilmaista kokeilua.
 
 App Store -hinnat, tarkistettu 25. marraskuuta 2026.
 
-Hinnat asetetaan maakohtaisesti, ja monessa maassa ne ovat alemmat kuin Yhdysvalloissa. Tilausnäyttö näyttää aina paikallisen hinnan ennen vahvistamista. Vuositilausta ei enää myydä iPhonessa. Jos sinulla on se jo, se toimii edelleen ja uusiutuu entiseen tapaan, kunnes peruutat sen.
-
-## Vaihtoehdot Androidilla
-
-Google Playssa Silex myydään viikkotilauksena tai vuositilauksena, joka alkaa 7 päivän ilmaisella kokeilulla. Kokeilun alkaessa mitään ei veloiteta, sovellus lähettää ilmoituksen kaksi päivää ennen sen päättymistä, jos olet sallinut ilmoitukset, ja jos peruutat ennen päättymistä, et maksa mitään. Google Play näyttää hintasi ja kokeilun tarkan pituuden ennen vahvistamista.
+Hinnat asetetaan maakohtaisesti, ja monessa maassa ne ovat alemmat kuin Yhdysvalloissa. Tilausnäyttö näyttää aina paikallisen hinnan ennen vahvistamista. Google Playn hinnat voivat poiketa hieman taulukon App Store -hinnoista. Vuositilausta ei enää myydä. Jos sinulla on se jo, se toimii edelleen ja uusiutuu entiseen tapaan, kunnes peruutat sen.
 
 ## Peruuttaminen
 
-Elinikäinen kertaosto ei ole tilaus, joten siinä ei ole mitään peruutettavaa. Viikkotilaus peruutetaan iPhonessa: **Asetukset › [nimesi] › Tilaukset › Silex › Peruuta tilaus**. Silexin omissa Asetuksissa on *Hallitse tilausta* -oikotie samaan paikkaan. Sovelluksen poistaminen ei peruuta tilausta.
+Elinikäinen kertaosto ei ole tilaus, joten siinä ei ole mitään peruutettavaa. Viikkotilaus peruutetaan iPhonessa: **Asetukset › [nimesi] › Tilaukset › Silex › Peruuta tilaus**. Silexin omissa Asetuksissa on *Hallitse tilausta* -oikotie samaan paikkaan. Androidilla: avaa Google Play, napauta profiilikuvaketta, avaa tilauksesi, valitse Silex ja napauta Peru tilaus. Sovelluksen poistaminen ei peruuta tilausta.
 
 ## Oston palauttaminen
 

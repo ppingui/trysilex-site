@@ -9,7 +9,7 @@ Silex is an iPhone app for people who want to stop gambling. It blocks gambling 
 - **Device:** iPhone with iOS 17.0 or later, in portrait, with a dark interface. Silex is also on Android (Google Play, Android 8.0 or later); these pages describe the iPhone app.
 - **Languages:** 22: English, Danish, Dutch, Finnish, French, German, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Simplified Chinese, Spanish, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
 - **Account:** none. There is no sign-up and no login. Your data lives on your phone and, if you use iCloud, in your own private iCloud database.
-- **Price:** on iPhone, $29.99 once for lifetime access or $2.99 a week, with no free trial (US prices). See [Subscriptions](https://trysilex.com/docs/subscriptions/).
+- **Price:** $29.99 once for lifetime access or $2.99 a week, with no free trial (US prices). See [Subscriptions](https://trysilex.com/docs/subscriptions/).
 
 ## Where to start
 

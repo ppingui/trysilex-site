@@ -24,7 +24,7 @@ By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated N
 | **BetBlocker** | Free, forever, no ads | iOS, Android, Windows, Mac, Linux, Fire OS | The first thing anyone should install |
 | **Gamban** | £4.99/month or £29.99/year, 7-day free trial | iOS, Android, Windows, Mac | Gambling across phone *and* computer |
 | **GamBlock** | Paid; not published on the homepage | Windows, Mac/iOS, Android | Maximum removal resistance on Windows/Android |
-| **Silex** (ours) | iPhone: $29.99 once or $2.99/week, no trial. Android: weekly, or yearly with a 7-day trial | iPhone, Android; free blocker extension for Chrome and Edge | Blocking plus a structured 90-day program |
+| **Silex** (ours) | $29.99 once or $2.99/week, no trial | iPhone, Android; free blocker extension for Chrome and Edge | Blocking plus a structured 90-day program |
 | **iOS Screen Time** | Free, built in | iPhone, iPad | Stopping reinstalls; needs someone else to hold the passcode |
 
 ## BetBlocker: free, and not a lesser option
@@ -61,7 +61,7 @@ Source: [gamblock.com](https://www.gamblock.com/), checked 10 August 2026. Claim
 
 ## Silex: ours, so read this sceptically
 
-Silex is on iPhone and Android. On iPhone: $29.99 once for lifetime access, or $2.99 a week, with no free trial. On Android: weekly, or yearly with a 7-day free trial. It sets up a system-wide DNS shield that covers every app and browser, ships a Safari content blocker on iPhone built on a large bundled domain list, and walks you through setting up the layers it can't provide itself: self-exclusion, a bank block, killing promo emails.
+Silex is on iPhone and Android: $29.99 once for lifetime access, or $2.99 a week, with no free trial (App Store prices; Google Play can differ a little). It sets up a system-wide DNS shield that covers every app and browser, ships a Safari content blocker on iPhone built on a large bundled domain list, and walks you through setting up the layers it can't provide itself: self-exclusion, a bank block, killing promo emails.
 
 The actual reason it exists is the other half: a **90-day program** written from clinical CBT material, an always-available urge button that is never paywalled, and a counter for the money you kept. Blocking buys ninety seconds; the program is about what you do with them.
 

@@ -87,7 +87,7 @@ Inte med bara den inställningen. Den går att stänga av i Inställningar, så 
 
 ### Fungerar Silex på Android?
 
-Ja, på Android 8.0 och senare, från Google Play. Appen ställer in Privat DNS-spärren från den här sidan åt dig och lägger till ett 90-dagarsprogram, en SOS-knapp mot suget och en räknare för dina behållna pengar. Det är en betald prenumeration. Om du bara vill ha spärren klarar gratisinställningen på den här sidan plus BetBlocker eller Gamban det jobbet.
+Ja, på Android 8.0 och senare, från Google Play. Appen ställer in Privat DNS-spärren från den här sidan åt dig och lägger till ett 90-dagarsprogram, en SOS-knapp mot suget och en räknare för dina behållna pengar. Appen kostar pengar: ett engångsköp som gäller för alltid, eller en veckoprenumeration. Om du bara vill ha spärren klarar gratisinställningen på den här sidan plus BetBlocker eller Gamban det jobbet.
 
 ### Blockerar en VPN spelsajter på Android?
 

@@ -4,12 +4,12 @@
 
 Silex is sold and billed by Apple through the App Store, or by Google through Google Play. Silex never sees your payment details.
 
-## Plans on iPhone
+## Plans
 
 - **Lifetime.** One payment, no subscription, nothing renews. Access stays for good.
 - **Weekly.** A subscription that renews every week until you cancel, which you can do any time.
 
-There is no free trial on iPhone.
+There is no free trial, on iPhone or on Android.
 
 | Country | Weekly | Lifetime (one payment) |
 |---|---|---|
@@ -22,15 +22,11 @@ There is no free trial on iPhone.
 
 App Store prices, checked November 25, 2026.
 
-Prices are set country by country and are lower in many countries than in the US; the paywall always shows your local price before you confirm. The yearly plan is no longer sold on iPhone. If you already subscribe to it, it keeps working and renews as before until you cancel.
-
-## Plans on Android
-
-On Google Play, Silex is sold as a weekly subscription, or a yearly subscription that starts with a 7-day free trial. Nothing is charged when the trial starts, the app sends a notification two days before it ends if you've allowed notifications, and if you cancel before it ends you pay nothing. Google Play shows your price and the exact trial length before you confirm.
+Prices are set country by country and are lower in many countries than in the US; the paywall always shows your local price before you confirm. Google Play prices can differ a little from the App Store prices in the table. The yearly plan is no longer sold. If you already subscribe to it, it keeps working and renews as before until you cancel.
 
 ## Cancelling
 
-The lifetime purchase is not a subscription, so there is nothing to cancel. For the weekly plan, on your iPhone: **Settings › your name › Subscriptions › Silex › Cancel Subscription**. Silex's own Settings has a *Manage subscription* shortcut to the same place. Deleting the app does not cancel a subscription.
+The lifetime purchase is not a subscription, so there is nothing to cancel. For the weekly plan, on your iPhone: **Settings › your name › Subscriptions › Silex › Cancel Subscription**. Silex's own Settings has a *Manage subscription* shortcut to the same place. On Android: **Google Play › your profile › Payments & subscriptions › Subscriptions › Silex › Cancel**. Deleting the app does not cancel a subscription.
 
 ## Restoring a purchase
 

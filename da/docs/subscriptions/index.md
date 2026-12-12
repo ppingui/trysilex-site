@@ -4,12 +4,12 @@
 
 Silex sælges og opkræves af Apple gennem App Store eller af Google gennem Google Play. Silex ser aldrig dine betalingsoplysninger.
 
-## Muligheder på iPhone
+## Muligheder
 
 - **Livstid.** Én betaling, intet abonnement, og intet bliver fornyet. Du beholder adgangen for altid.
 - **Ugentligt.** Et abonnement, der fornys hver uge, indtil du opsiger det, og det kan du gøre når som helst.
 
-På iPhone er der ingen gratis prøveperiode.
+Der er ingen gratis prøveperiode, hverken på iPhone eller på Android.
 
 | Land | Pr. uge | Livstid (engangskøb) |
 |---|---|---|
@@ -22,15 +22,11 @@ På iPhone er der ingen gratis prøveperiode.
 
 App Store-priser, tjekket 25. november 2026.
 
-Priserne er fastsat land for land og er lavere i mange lande end i USA. Betalingsskærmen viser altid den lokale pris, inden du bekræfter. Årsabonnementet sælges ikke længere på iPhone. Har du det allerede, bliver det ved med at virke og fornys som før, indtil du opsiger det.
-
-## Muligheder på Android
-
-På Google Play sælges Silex som ugeabonnement eller som årsabonnement med 7 dages gratis prøveperiode. Der bliver ikke trukket noget, når prøveperioden begynder, appen sender en notifikation to dage, før den slutter, hvis du har tilladt notifikationer, og opsiger du inden da, betaler du ingenting. Google Play viser din pris og den præcise længde på prøveperioden, inden du bekræfter.
+Priserne er fastsat land for land og er lavere i mange lande end i USA. Betalingsskærmen viser altid den lokale pris, inden du bekræfter. Priserne på Google Play kan afvige lidt fra App Store-priserne i tabellen. Årsabonnementet sælges ikke længere. Har du det allerede, bliver det ved med at virke og fornys som før, indtil du opsiger det.
 
 ## Opsig
 
-Livstidskøbet er ikke et abonnement, så der er ikke noget at opsige. Ugeabonnementet opsiger du på din iPhone: **Indstillinger › dit navn › Abonnementer › Silex › Annuller abonnement**. I Silex' egne Indstillinger fører genvejen *Administrer abonnement* samme sted hen. Du opsiger ikke et abonnement ved at slette appen.
+Livstidskøbet er ikke et abonnement, så der er ikke noget at opsige. Ugeabonnementet opsiger du på din iPhone: **Indstillinger › dit navn › Abonnementer › Silex › Annuller abonnement**. I Silex' egne Indstillinger fører genvejen *Administrer abonnement* samme sted hen. På Android: Åbn dine abonnementer i Google Play, vælg Silex, og tryk på Opsig abonnement. Du opsiger ikke et abonnement ved at slette appen.
 
 ## Gendan et køb
 

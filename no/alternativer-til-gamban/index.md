@@ -27,7 +27,7 @@ Er prisen grunnen til at du ser etter et alternativ, er du altså ferdig her. El
 |---|---|---|---|
 | **BetBlocker** | Gratis, uten reklame | iOS, Android, Windows, Mac, Linux, Fire OS | Ingen registrering, flere plattformer, perioder du kan låse i inntil 5 år |
 | **GamBlock** | Koster penger, prisen står ikke på forsiden | Windows, Apple, Android | Hvor vanskelig den er å fjerne på Windows og Android |
-| **Silex** (vår) | iPhone: 399 kr som engangskjøp eller 39 kr/uke, ingen prøveperiode. Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode | iPhone, Android | Et 90-dagersprogram, verktøy mot sug og en teller for penger beholdt |
+| **Silex** (vår) | 399 kr som engangskjøp eller 39 kr/uke, ingen prøveperiode | iPhone, Android | Et 90-dagersprogram, verktøy mot sug og en teller for penger beholdt |
 | **NextDNS eller Control D** | NextDNS er gratis opp til 300 000 oppslag i måneden, deretter 1,99 dollar/måned eller 19,90 dollar/år. Control D har gratis tjenester og betalte abonnementer | Alt der du kan velge DNS | Hele hjemmenettet, finere kontroll |
 | **Skjermtid i iOS + en filtrerende DNS-tjeneste** | Gratis | iPhone, iPad | At du ikke trenger noen lisens, hvis iPhone er den eneste risikoen |
 
@@ -51,7 +51,7 @@ Dette er ikke blokkeringsapper, men filtrerende DNS-tjenester der du slår på e
 
 ### Silex: et annet produkt, ikke en billigere Gamban
 
-iPhone og Android. På iPhone: 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. På Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode. Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone og hjelper deg med lagene programvare ikke kan gi: utestenging, banksperre og å bli kvitt reklame-e-postene.
+iPhone og Android, 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode (prisene i App Store; i Google Play kan de være litt annerledes). Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone og hjelper deg med lagene programvare ikke kan gi: utestenging, banksperre og å bli kvitt reklame-e-postene.
 
 Grunnen til å velge den er den andre halvdelen: et 90-dagersprogram skrevet ut fra klinisk materiale om kognitiv atferdsterapi, en pulsknapp for suget som aldri koster noe, og en løpende oversikt over penger beholdt.
 

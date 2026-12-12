@@ -86,7 +86,7 @@ Not by itself. It's a Settings toggle, so it's a speed bump rather than a wall. 
 
 ### Does Silex work on Android?
 
-Yes, on Android 8.0 and later, from Google Play. It sets up the Private DNS block from this page for you and adds a 90-day quit program, an urge button and a count of the money you keep; it is a paid subscription. If all you want is the block, the free setup on this page plus BetBlocker or Gamban does that job.
+Yes, on Android 8.0 and later, from Google Play. It sets up the Private DNS block from this page for you and adds a 90-day quit program, an urge button and a count of the money you keep; it is a paid app, bought once for lifetime access or by the week. If all you want is the block, the free setup on this page plus BetBlocker or Gamban does that job.
 
 ### Will a VPN block gambling sites on Android?
 
