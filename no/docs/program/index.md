@@ -38,7 +38,7 @@ Dette endrer seg etterpå:
 - En **omstartsdag** blir lagt inn før den neste planlagte dagen din. Den bruker ikke opp en kalenderdag, og fullfører du den, får du orben *Kintsugi*.
 - Påminnelsene dine blir lagt om etter sprekken.
 
-Programmet og leksjonene krever et aktivt abonnement. Det gjør ikke hjelpen etter en sprekk, SOS og kriselinjene; se [hva som fortsatt er gratis](https://trysilex.com/no/docs/subscriptions/).
+Programmet og leksjonene krever et livstidskjøp eller et aktivt abonnement. Det gjør ikke hjelpen etter en sprekk, SOS og kriselinjene; se [hva som fortsatt er gratis](https://trysilex.com/no/docs/subscriptions/).
 
 ## Silex-dokumentasjon
 

@@ -38,7 +38,7 @@ Det her ændrer sig bagefter:
 - Der bliver lagt en **Reset-dag** ind før din næste planlagte dag. Den bruger ikke en kalenderdag, og når du gennemfører den, får du sfæren *Kintsugi*.
 - Dine påmindelser bliver planlagt på ny efter smutteren.
 
-Programmet og lektionerne kræver et aktivt abonnement. Det gør selve forløbet efter en smutter, SOS og hjælpelinjerne ikke. Se [hvad der bliver ved med at være gratis](https://trysilex.com/da/docs/subscriptions/).
+Programmet og lektionerne kræver et livstidskøb eller et aktivt abonnement. Det gør selve forløbet efter en smutter, SOS og hjælpelinjerne ikke. Se [hvad der bliver ved med at være gratis](https://trysilex.com/da/docs/subscriptions/).
 
 ## Silex-dokumentation
 

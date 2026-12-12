@@ -2,13 +2,16 @@
 
 # Abonnement
 
-Abonnementer sælges og opkræves af Apple gennem App Store eller af Google gennem Google Play. Silex ser aldrig dine betalingsoplysninger.
+Silex sælges og opkræves af Apple gennem App Store eller af Google gennem Google Play. Silex ser aldrig dine betalingsoplysninger.
 
-## Muligheder
+## Muligheder på iPhone
 
-Årsabonnementet begynder med 7 dages gratis prøveperiode. Ugeabonnementet har ingen prøveperiode, og du kan opsige det når som helst.
+- **Livstid.** Én betaling, intet abonnement, og intet bliver fornyet. Du beholder adgangen for altid.
+- **Ugentligt.** Et abonnement, der fornys hver uge, indtil du opsiger det, og det kan du gøre når som helst.
 
-| Land | Pr. uge | Pr. år |
+På iPhone er der ingen gratis prøveperiode.
+
+| Land | Pr. uge | Livstid (engangskøb) |
 |---|---|---|
 | Danmark | 29 kr. | 249 kr. |
 | USA | 2,99 USD | 29,99 USD |
@@ -19,17 +22,15 @@ Abonnementer sælges og opkræves af Apple gennem App Store eller af Google genn
 
 App Store-priser, tjekket 25. november 2026.
 
-Priserne er fastsat land for land og er lavere i mange lande end i USA. Betalingsskærmen viser altid den lokale pris og den præcise længde på prøveperioden, inden du bekræfter. Priserne på Google Play kan afvige lidt fra App Store-priserne i tabellen. Lukker du betalingsvinduet for årsabonnementet, kan Silex tilbyde det med rabat. Har du købt den tidligere livstidsadgang, bliver den ved med at virke.
+Priserne er fastsat land for land og er lavere i mange lande end i USA. Betalingsskærmen viser altid den lokale pris, inden du bekræfter. Årsabonnementet sælges ikke længere på iPhone. Har du det allerede, bliver det ved med at virke og fornys som før, indtil du opsiger det.
 
-## Den gratis prøveperiode
+## Muligheder på Android
 
-- Der bliver ikke trukket noget, når prøveperioden begynder.
-- Silex sender en notifikation to dage, før den slutter, hvis du har tilladt notifikationer. Spørgsmålet kommer lige før betalingsskærmen og igen hen mod slutningen af dag 1.
-- Opsiger du, inden den slutter, betaler du ingenting.
+På Google Play sælges Silex som ugeabonnement eller som årsabonnement med 7 dages gratis prøveperiode. Der bliver ikke trukket noget, når prøveperioden begynder, appen sender en notifikation to dage, før den slutter, hvis du har tilladt notifikationer, og opsiger du inden da, betaler du ingenting. Google Play viser din pris og den præcise længde på prøveperioden, inden du bekræfter.
 
 ## Opsig
 
-På din iPhone: **Indstillinger › dit navn › Abonnementer › Silex › Annuller abonnement**. I Silex' egne Indstillinger fører genvejen *Administrer abonnement* samme sted hen. Du opsiger ikke et abonnement ved at slette appen.
+Livstidskøbet er ikke et abonnement, så der er ikke noget at opsige. Ugeabonnementet opsiger du på din iPhone: **Indstillinger › dit navn › Abonnementer › Silex › Annuller abonnement**. I Silex' egne Indstillinger fører genvejen *Administrer abonnement* samme sted hen. Du opsiger ikke et abonnement ved at slette appen.
 
 ## Gendan et køb
 
@@ -41,14 +42,14 @@ Apple står for refusioner, ikke os: [reportaproblem.apple.com](https://reportap
 
 ## Hvis dit abonnement slutter
 
-Du skal have et abonnement for at komme i gang med Silex. Hvis det senere slutter, bliver det her ved med at virke, gratis:
+Du skal købe en af mulighederne for at komme i gang med Silex. Et livstidskøb slutter aldrig. Hvis et abonnement slutter, bliver det her ved med at virke, gratis:
 
 - **SOS**-forløbet mod trangen og hjælpelinjerne.
 - Forløbet efter en **smutter** (*Jeg spillede — reset med mig*).
 - Fanerne **I dag** og **Fremskridt** og Indstillinger.
 - Blokering, du allerede har slået til. DNS-skjoldet og Safari-blokeringen er slået til, indtil du slår dem fra i iPhonens Indstillinger.
 
-Fanerne **Program** og **Beskyt** kræver et aktivt abonnement.
+Fanerne **Program** og **Beskyt** kræver et livstidskøb eller et aktivt abonnement.
 
 ## Silex-dokumentation
 

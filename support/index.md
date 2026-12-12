@@ -8,9 +8,9 @@ Email [support@trysilex.com](mailto:support@trysilex.com). One person reads it, 
 
 ## Subscriptions
 
-- **Prices.** $2.99 per week, or $29.99 per year with a 7-day free trial (US prices). Prices are set country by country and are lower in many of them; the store shows yours before you pay.
-- **Cancelling.** Settings → your name → Subscriptions → Silex → Cancel Subscription. On Android: Google Play → your profile → Payments & subscriptions → Subscriptions → Silex → Cancel. Deleting the app does not cancel the subscription.
-- **Trial.** The annual plan's 7-day trial charges nothing up front, and the app notifies you two days before it ends, if you've allowed notifications. Cancel any time before it ends and you pay nothing.
+- **Prices.** On iPhone: $29.99 once for lifetime access with no subscription, or $2.99 per week; there is no free trial (US prices). On Android: weekly, or yearly with a 7-day free trial. Prices are set country by country and are lower in many of them; the store shows yours before you pay.
+- **Cancelling.** The lifetime purchase is not a subscription, so there is nothing to cancel. For the weekly plan: Settings → your name → Subscriptions → Silex → Cancel Subscription. On Android: Google Play → your profile → Payments & subscriptions → Subscriptions → Silex → Cancel. Deleting the app does not cancel the subscription.
+- **Trial (Android only).** There is no free trial on iPhone. On Android, the yearly plan's 7-day trial charges nothing up front, and the app notifies you two days before it ends, if you've allowed notifications. Cancel any time before it ends and you pay nothing.
 - **Refunds** are handled by Apple or Google, not by us: [reportaproblem.apple.com](https://reportaproblem.apple.com) on iPhone, Google Play's order history on Android. We can't issue them, but tell us what went wrong anyway — it usually points at something worth fixing.
 - **If your subscription lapses**, the safety tools keep working. The urge button, the helplines and lapse support are free forever.
 

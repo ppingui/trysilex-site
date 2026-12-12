@@ -13,7 +13,6 @@ Alle notifikationer fra Silex planlægges på din telefon. Ingen af dem kommer f
 | Varsel før din svære time | 30 minutter før den time, din log over trang peger på, eller, indtil den kan sige noget, det tidspunkt, hvor du har sagt, at trangen rammer hårdest. Aftenerne tager løftepåmindelsen sig af |
 | Milepæle | I det øjeblik du når 3, 7, 14, 21, 30 og 90 dage fri, eller kl. 10.00, hvis det falder uden for kl. 9-21 |
 | Stadig på din side | Efter tre dage, hvor du ikke har åbnet appen |
-| Påmindelse om prøveperioden | To dage før en gratis prøveperiode slutter |
 | Når du har gennemført | Et kort tjek hver søndag og et check-in 30 dage efter, at du er færdig (dag 120) |
 
 Efter en smutter bliver påmindelserne planlagt på ny.

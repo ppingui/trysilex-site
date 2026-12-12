@@ -38,7 +38,7 @@ Mikä tämän jälkeen muuttuu:
 - **Nollauspäivä** lisätään ennen seuraavaa ohjelmapäivääsi. Se ei kuluta kalenteripäivää, ja sen suorittaminen tuo *Kintsugi*-kehrän.
 - Muistutuksesi ajastetaan lipsahduksen mukaan uudelleen.
 
-Ohjelma ja oppitunnit vaativat voimassa olevan tilauksen. Lipsahduksen läpikäynti, SOS ja auttavat puhelimet eivät; katso [mikä pysyy ilmaisena](https://trysilex.com/fi/docs/subscriptions/).
+Ohjelma ja oppitunnit vaativat elinikäisen kertaoston tai voimassa olevan tilauksen. Lipsahduksen läpikäynti, SOS ja auttavat puhelimet eivät; katso [mikä pysyy ilmaisena](https://trysilex.com/fi/docs/subscriptions/).
 
 ## Silexin ohjeet
 

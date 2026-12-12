@@ -36,12 +36,18 @@ MONTHS = {
 
 
 # --- prices ------------------------------------------------------------------
-# App Store prices, read live from App Store Connect (asc subscriptions pricing
-# summary) on PRICES_CHECKED: country -> (currency, weekly, annual). The annual plan has
-# a 7-day free trial, the weekly plan none. Google Play prices differ a little (SE 37/369,
-# NO 35/355, FI 3.39/33.99, GB 2.69/26.99), so pages say the store shows the exact price.
-# This is the only place Silex's prices live: pages use {{price_week}}, {{price_year}} and
-# {{price_table}}.
+# App Store (iPhone) prices per country: country -> (currency, weekly, lifetime).
+# From app version 1.8.3 the iPhone app sells two things: the weekly subscription, and a
+# lifetime purchase (one payment, no subscription) priced in every country at what the
+# annual plan used to cost. There is no free trial on iPhone and the annual plan is no
+# longer sold there; existing annual subscribers keep it. The figures were read from App
+# Store Connect on PRICES_CHECKED as the weekly and annual prices; the third one is now
+# the lifetime price.
+# Google Play (Android) is unchanged: weekly, or yearly with a 7-day free trial, at prices
+# that differ a little (SE 37/369, NO 35/355, FI 3.39/33.99, GB 2.69/26.99). Pages do not
+# print Android prices; they say Google Play shows them.
+# This is the only place Silex's prices live: pages use {{price_week}}, {{price_lifetime}}
+# and {{price_table}}. {{price_year}} still works as an old name for {{price_lifetime}}.
 PRICES_CHECKED = "2026-11-25"
 PRICES = {
     "US": ("USD", "2.99", "29.99"),
@@ -65,10 +71,10 @@ COUNTRIES = {
 }
 # Offer names for the schema on translated homepages that have their own market.
 SCHEMA_OFFERS = {
-    "sv": ("Veckovis", "\u00c5rsvis, 7 dagars gratis provperiod"),
-    "no": ("Ukentlig", "\u00c5rlig, 7 dagers gratis pr\u00f8veperiode"),
-    "da": ("Ugentligt", "\u00c5rligt, 7 dages gratis pr\u00f8veperiode"),
-    "fi": ("Viikkotilaus", "Vuositilaus, 7 p\u00e4iv\u00e4n ilmainen kokeilu"),
+    "sv": ("Veckovis", "Livstid, eng\u00e5ngsk\u00f6p"),
+    "no": ("Ukentlig", "Livstid, engangskj\u00f8p"),
+    "da": ("Ugentligt", "Livstid, engangsk\u00f8b"),
+    "fi": ("Viikkotilaus", "Elinik\u00e4inen, kertaosto"),
 }
 NBSP = "\u00a0"
 
@@ -78,9 +84,10 @@ def country_name(country: str, loc: str) -> str:
 
 
 def price(country: str, plan: str, loc: str) -> str:
-    """One price the way this language writes it."""
-    currency, week, year = PRICES[country]
-    amount = week if plan == "week" else year
+    """One price the way this language writes it. `plan` is "week" or "lifetime";
+    "year" is the old name for the lifetime price and still accepted."""
+    currency, week, lifetime = PRICES[country]
+    amount = week if plan == "week" else lifetime
     if loc == "en":
         return {"USD": f"${amount}", "GBP": f"\u00a3{amount}", "EUR": f"\u20ac{amount}"}.get(
             currency, f"{amount}{NBSP}{currency}")
@@ -123,7 +130,7 @@ LOCALES = {
         cta_p="Silex blocks gambling across your phone and walks you through 90 days, one at a time.",
         cta_btn="Get Silex on iPhone",
         cta_btn_android="Get Silex on Android",
-        price_head=("Country", "Weekly", "Annual", "App Store prices, checked"),
+        price_head=("Country", "Weekly", "Lifetime (one payment)", "App Store prices, checked"),
         nav=[("/how-to-stop-gambling/", "How to stop"),
              ("/best-gambling-blocker-apps/", "Blockers"),
              ("/gambling-self-check/", "Self-check"),
@@ -350,7 +357,7 @@ LOCALES = {
         cta_btn="Hämta Silex till iPhone",
         cta_btn_android="Hämta Silex till Android",
         price_country="SE",
-        price_head=("Land", "Per vecka", "Per år", "App Store-priser, kontrollerade"),
+        price_head=("Land", "Per vecka", "Livstid (engångsköp)", "App Store-priser, kontrollerade"),
         ext=["Lägg till i Chrome", "Lägg till i Edge"],
         docs_h="Silex dokumentation", about="/sv/om-silex/",
         aria_main="Huvudmeny", aria_footer="Sidfot", aria_lang="Språk",
@@ -395,7 +402,7 @@ LOCALES = {
         cta_btn="Last ned Silex til iPhone",
         cta_btn_android="Last ned Silex til Android",
         price_country="NO",
-        price_head=("Land", "Per uke", "Per år", "App Store-priser, sjekket"),
+        price_head=("Land", "Per uke", "Livstid (engangskjøp)", "App Store-priser, sjekket"),
         ext=["Legg til i Chrome", "Legg til i Edge"],
         docs_h="Silex-dokumentasjon", about="/no/om-silex/",
         aria_main="Hovedmeny", aria_footer="Bunntekst", aria_lang="Språk",
@@ -434,7 +441,7 @@ LOCALES = {
         cta_btn="Hent Silex til iPhone",
         cta_btn_android="Hent Silex til Android",
         price_country="DK",
-        price_head=("Land", "Pr. uge", "Pr. år", "App Store-priser, tjekket"),
+        price_head=("Land", "Pr. uge", "Livstid (engangskøb)", "App Store-priser, tjekket"),
         ext=["Føj til Chrome", "Føj til Edge"],
         docs_h="Silex-dokumentation", about="/da/om-silex/",
         aria_main="Hovedmenu", aria_footer="Sidefod", aria_lang="Sprog",
@@ -473,7 +480,7 @@ LOCALES = {
         cta_btn="Lataa Silex iPhoneen",
         cta_btn_android="Lataa Silex Androidiin",
         price_country="FI",
-        price_head=("Maa", "Viikko", "Vuosi", "App Store -hinnat, tarkistettu"),
+        price_head=("Maa", "Viikko", "Elinikäinen (kertaosto)", "App Store -hinnat, tarkistettu"),
         ext=["Lisää Chromeen", "Lisää Edgeen"],
         docs_h="Silexin ohjeet", about="/fi/tietoa-silexista/",
         aria_main="Päävalikko", aria_footer="Alatunniste", aria_lang="Kieli",

@@ -2,13 +2,16 @@
 
 # Subscriptions
 
-Subscriptions are sold and billed by Apple through the App Store, or by Google through Google Play. Silex never sees your payment details.
+Silex is sold and billed by Apple through the App Store, or by Google through Google Play. Silex never sees your payment details.
 
-## Plans
+## Plans on iPhone
 
-The annual plan starts with a 7-day free trial. The weekly plan has no trial, and you can cancel any time.
+- **Lifetime.** One payment, no subscription, nothing renews. Access stays for good.
+- **Weekly.** A subscription that renews every week until you cancel, which you can do any time.
 
-| Country | Weekly | Annual |
+There is no free trial on iPhone.
+
+| Country | Weekly | Lifetime (one payment) |
 |---|---|---|
 | United States | $2.99 | $29.99 |
 | United Kingdom | £2.99 | £29.99 |
@@ -19,17 +22,15 @@ The annual plan starts with a 7-day free trial. The weekly plan has no trial, an
 
 App Store prices, checked November 25, 2026.
 
-Prices are set country by country and are lower in many countries than in the US; the paywall always shows your local price and the exact trial length before you confirm. Google Play prices can differ a little from the App Store prices in the table. If you close the annual payment sheet, Silex may offer the annual plan at a discount. If you bought the earlier lifetime plan, it keeps working.
+Prices are set country by country and are lower in many countries than in the US; the paywall always shows your local price before you confirm. The yearly plan is no longer sold on iPhone. If you already subscribe to it, it keeps working and renews as before until you cancel.
 
-## The free trial
+## Plans on Android
 
-- Nothing is charged when the trial starts.
-- Silex sends a notification two days before it ends, if you've allowed notifications. It asks just before the paywall, and again near the end of Day 1.
-- Cancel any time before it ends and you pay nothing.
+On Google Play, Silex is sold as a weekly subscription, or a yearly subscription that starts with a 7-day free trial. Nothing is charged when the trial starts, the app sends a notification two days before it ends if you've allowed notifications, and if you cancel before it ends you pay nothing. Google Play shows your price and the exact trial length before you confirm.
 
 ## Cancelling
 
-On your iPhone: **Settings › your name › Subscriptions › Silex › Cancel Subscription**. Silex's own Settings has a *Manage subscription* shortcut to the same place. Deleting the app does not cancel a subscription.
+The lifetime purchase is not a subscription, so there is nothing to cancel. For the weekly plan, on your iPhone: **Settings › your name › Subscriptions › Silex › Cancel Subscription**. Silex's own Settings has a *Manage subscription* shortcut to the same place. Deleting the app does not cancel a subscription.
 
 ## Restoring a purchase
 
@@ -41,14 +42,14 @@ Apple handles refunds, not us: [reportaproblem.apple.com](https://reportaproblem
 
 ## If your subscription ends
 
-You need a subscription to start Silex. If it later ends, these keep working, free:
+You need to buy a plan to start Silex. A lifetime purchase never ends. If a subscription ends, these keep working, free:
 
 - The **SOS** urge flow and the crisis lines.
 - The **lapse** flow (*I gambled — reset with me*).
 - The **Today** and **Progress** tabs, and Settings.
 - Blocking you've already switched on. The DNS shield and Safari blocker stay on until you turn them off in iOS Settings.
 
-The **Program** and **Protect** tabs need an active subscription.
+The **Program** and **Protect** tabs need a lifetime purchase or an active subscription.
 
 ## Silex documentation
 

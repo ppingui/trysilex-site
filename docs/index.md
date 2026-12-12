@@ -9,7 +9,7 @@ Silex is an iPhone app for people who want to stop gambling. It blocks gambling 
 - **Device:** iPhone with iOS 17.0 or later, in portrait, with a dark interface. Silex is also on Android (Google Play, Android 8.0 or later); these pages describe the iPhone app.
 - **Languages:** 22: English, Danish, Dutch, Finnish, French, German, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Simplified Chinese, Spanish, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
 - **Account:** none. There is no sign-up and no login. Your data lives on your phone and, if you use iCloud, in your own private iCloud database.
-- **Price:** a subscription, $2.99 a week or $29.99 a year with a 7-day free trial (US prices). See [Subscriptions](https://trysilex.com/docs/subscriptions/).
+- **Price:** on iPhone, $29.99 once for lifetime access or $2.99 a week, with no free trial (US prices). See [Subscriptions](https://trysilex.com/docs/subscriptions/).
 
 ## Where to start
 
@@ -19,7 +19,7 @@ Silex is an iPhone app for people who want to stop gambling. It blocks gambling 
 - [The 90-day program](https://trysilex.com/docs/program/): phases, how days unlock, and what happens after a lapse.
 - [Progress, money kept and orbs](https://trysilex.com/docs/progress/): how each number is calculated.
 - [Notifications and widgets](https://trysilex.com/docs/notifications/): what Silex sends, when, and the discreet wording.
-- [Subscriptions](https://trysilex.com/docs/subscriptions/): plans, the trial, cancelling, restoring, and what stays free.
+- [Subscriptions](https://trysilex.com/docs/subscriptions/): plans, prices, cancelling, restoring, and what stays free.
 - [Privacy and your data](https://trysilex.com/docs/privacy-and-data/): what is stored where, analytics, and deleting everything.
 - [Settings reference](https://trysilex.com/docs/settings/): every option in Settings.
 - [Troubleshooting](https://trysilex.com/docs/troubleshooting/): fixes for the common problems and how to reach a person.

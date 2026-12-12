@@ -24,7 +24,7 @@ Av [Kyrylo Lozovyi](https://trysilex.com/sv/om-silex/) · 25 november 2026
 | **BetBlocker** | Gratis, för alltid, inga annonser | iOS, Android, Windows, Mac, Linux, Fire OS | Det första alla bör installera |
 | **Gamban** | 4,99 pund/månad eller 29,99 pund/år, 7 dagars gratis provperiod | iOS, Android, Windows, Mac | Den som spelar på både mobil *och* dator |
 | **GamBlock** | Kostar pengar, men priset står inte på startsidan | Windows, Mac/iOS, Android | Den som vill ha något som är så svårt som möjligt att ta bort på Windows eller Android |
-| **Silex** (vår) | 39 kr/vecka eller 399 kr/år med 7 dagars gratis provperiod | iPhone, Android; gratis blockerande tillägg för Chrome och Edge | Blockering plus ett strukturerat 90-dagarsprogram |
+| **Silex** (vår) | iPhone: 399 kr som engångsköp eller 39 kr/vecka, ingen provperiod. Android: per vecka, eller per år med 7 dagars gratis provperiod | iPhone, Android; gratis blockerande tillägg för Chrome och Edge | Blockering plus ett strukturerat 90-dagarsprogram |
 | **Skärmtid i iOS** | Gratis, finns redan i telefonen | iPhone, iPad | Att hindra ominstallation, om någon annan har lösenkoden |
 
 ## BetBlocker: gratis, och inget andrahandsval
@@ -61,7 +61,7 @@ Källa: [gamblock.com](https://www.gamblock.com/), kollad 10 augusti 2026. Påst
 
 ## Silex: vår egen, så läs med lite skepsis
 
-Silex finns på iPhone och Android och kostar 39 kr i veckan eller 399 kr om året, med 7 dagars gratis provperiod på årsplanen. Det är priserna i App Store; i Google Play kan de skilja lite. Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone med en stor inbyggd domänlista och hjälper dig steg för steg med de lager den inte själv kan ge dig: självavstängning, spärr hos banken och att bli av med reklamutskicken.
+Silex finns på iPhone och Android. På iPhone kostar appen 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod. Det är priserna i App Store. På Android betalar du per vecka, eller per år med 7 dagars gratis provperiod. Appen ställer in en DNS-sköld för hela systemet som täcker alla appar och webbläsare, har en Safari-blockerare på iPhone med en stor inbyggd domänlista och hjälper dig steg för steg med de lager den inte själv kan ge dig: självavstängning, spärr hos banken och att bli av med reklamutskicken.
 
 Den egentliga anledningen till att appen finns är den andra halvan: ett **90-dagarsprogram** skrivet utifrån kliniskt KBT-material, en SOS-knapp mot suget som alltid finns där och aldrig ligger bakom en betalvägg, och en räknare för dina behållna pengar. En spärr ger dig nittio sekunder. Programmet handlar om vad du gör med dem.
 

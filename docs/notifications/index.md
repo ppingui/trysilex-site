@@ -13,7 +13,6 @@ All Silex notifications are scheduled on your phone; none come from a server. Tu
 | Risky-hour heads-up | 30 minutes before the hour your urge log points to, or until it can tell, the time you said urges hit hardest. Evenings are left to the pledge reminder |
 | Milestones | The moment you reach 3, 7, 14, 21, 30 and 90 days free, or 10:00 if that falls outside 9:00 to 21:00 |
 | Still in your corner | After three days without opening the app |
-| Trial reminder | Two days before a free trial ends |
 | After graduation | A weekly Sunday check, and a check-in 30 days after you finish (day 120) |
 
 After a lapse, reminders are rescheduled.

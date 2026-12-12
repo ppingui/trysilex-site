@@ -9,7 +9,7 @@ Silex er en iPhone-app til dig, der vil stoppe med at spille om penge. Den bloke
 - **Enhed:** iPhone med iOS 17.0 eller nyere. Appen kører i stående format og har mørkt udseende. Silex findes også til Android (Google Play, Android 8.0 eller nyere). Siderne her beskriver iPhone-appen.
 - **Sprog:** 22: engelsk, dansk, finsk, forenklet kinesisk, fransk, indonesisk, italiensk, japansk, koreansk, nederlandsk, norsk, polsk, portugisisk (Brasilien), russisk, spansk, svensk, thai, traditionelt kinesisk, tyrkisk, tysk, ukrainsk og vietnamesisk.
 - **Konto:** ingen. Du skal ikke oprette dig og ikke logge ind. Dine data ligger på din telefon og, hvis du bruger iCloud, i din egen private iCloud-database.
-- **Pris:** et abonnement, 29 kr. om ugen eller 249 kr. om året med 7 dages gratis prøveperiode. Se [Abonnement](https://trysilex.com/da/docs/subscriptions/).
+- **Pris:** på iPhone 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode. Se [Abonnement](https://trysilex.com/da/docs/subscriptions/).
 
 ## Her kan du begynde
 
@@ -19,7 +19,7 @@ Silex er en iPhone-app til dig, der vil stoppe med at spille om penge. Den bloke
 - [90-dagesprogrammet](https://trysilex.com/da/docs/program/): faserne, hvordan dagene låses op, og hvad der sker efter en smutter.
 - [Fremskridt, penge i behold og sfærer](https://trysilex.com/da/docs/progress/): hvordan hvert tal bliver regnet ud.
 - [Notifikationer og widgets](https://trysilex.com/da/docs/notifications/): hvad Silex sender, hvornår, og de diskrete formuleringer.
-- [Abonnement](https://trysilex.com/da/docs/subscriptions/): muligheder, prøveperiode, opsigelse, gendannelse, og hvad der bliver ved med at være gratis.
+- [Abonnement](https://trysilex.com/da/docs/subscriptions/): muligheder, priser, opsigelse, gendannelse, og hvad der bliver ved med at være gratis.
 - [Privatliv og dine data](https://trysilex.com/da/docs/privacy-and-data/): hvad der gemmes hvor, analyse, og hvordan du sletter det hele.
 - [Indstillinger, punkt for punkt](https://trysilex.com/da/docs/settings/): alt, du kan vælge i Indstillinger.
 - [Fejlfinding](https://trysilex.com/da/docs/troubleshooting/): løsninger på de almindelige problemer, og hvordan du får fat i et menneske.

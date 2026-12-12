@@ -9,7 +9,7 @@
   "description": "Silex estää rahapelit koko puhelimessa, kulkee kanssasi 90 päivän ohjelman läpi ja laskee säästetyt rahasi. Ei tiliä, ei mainoksia, ei profiilia sinusta.",
   "h1": "Lopeta rahapelaaminen. Pidä rahasi.",
   "faq": [
-    ["Onko Silex ilmainen?", "Ei ole. Silex on tilaus: {{price_week}} viikossa tai {{price_year}} vuodessa, ja vuositilaukseen kuuluu 7 päivän ilmainen kokeilujakso. Auttavien puhelimien numerot näkyvät tilausnäytössä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen."],
+    ["Onko Silex ilmainen?", "Ei ole. iPhonessa maksat joko kerran ({{price_lifetime}}, voimassa pysyvästi, ei tilausta) tai {{price_week}} viikossa, eikä ilmaista kokeilujaksoa ole. Androidilla Silex on tilaus: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso. Auttavien puhelimien numerot näkyvät tilausnäytössä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen."],
     ["Toimiiko Silex Androidilla?", "Toimii. Silex on Google Playssa, ja se vaatii Android 8.0:n tai uudemman. Ohjelma on sama 90 päivää, ja mukana ovat myös SOS-painike ja rahalaskuri. Androidilla koko järjestelmän kilpi toimii yksityisen DNS:n kautta (Android 9 tai uudempi). iPhone-versio vaatii iOS 17:n tai uudemman, ja siinä on lisäksi Safari-esto."],
     ["Voinko purkaa eston, kun himo iskee?", "Voit, ja Silex sanoo sen suoraan: mikään sovellus ei pysty iPhonessa tekemään itsestään oikeasti mahdotonta poistaa. Juuri siksi Silex ei luota yhteen suojaan vaan rakentaa viisi päällekkäin. Vahvin kerros, johon se sinut ohjaa, on pelikielto, eikä sitä pureta hetken mielijohteesta."],
     ["Lähettääkö Silex tietojani jonnekin?", "Ei juuri mitään. Tilejä ei ole, ja kaikki mitä kirjoitat pysyy puhelimessasi. Halutessasi käytössä on yksityinen iCloud-varmuuskopio, jota vain sinä voit lukea. Sovellus lähettää nimettömän laskurin siitä, mitkä käyttöönoton vaiheet tehdään loppuun, jotta kohdat, joihin ihmiset jäävät jumiin, voidaan korjata. Yksi kytkin Asetuksissa sammuttaa senkin."],
@@ -25,7 +25,7 @@
         kulkee kanssasi 90 päivää yksi kerrallaan ja laskee rahat, joita et hävinnyt.
         Ei tiliä. Ei mainoksia. Ei profiilia sinusta. Ei koskaan.</p>
 {{cta:fi_home_hero}}
-      <p class="hero-note">{{price_week}} viikossa tai {{price_year}} vuodessa. Vuositilaukseen kuuluu 7 päivän ilmainen kokeilujakso.</p>
+      <p class="hero-note">iPhonessa: {{price_lifetime}} kertaostona tai {{price_week}} viikossa. Androidilla: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso.</p>
     </div>
     <div class="hero-shot">
       <img class="phone" src="/assets/shots/fi/dashboard.jpg" width="720" height="1565" fetchpriority="high"
@@ -128,11 +128,12 @@
     <div>
       <h2>Mitä se maksaa, suoraan sanottuna</h2>
       <p>Silex on maksullinen, ja saat tietää sen ennen kuin käytät siihen aikaasi: alkukysymysten
-        jälkeen tulee maksumuuri. <strong>{{price_week}} viikossa</strong> tai
-        <strong>{{price_year}} vuodessa, ja vuositilaukseen kuuluu 7 päivän ilmainen
-        kokeilujakso</strong>. Hinnat ovat Suomen App Storesta. Google Playssa hinta voi poiketa
-        hieman, ja kauppa näyttää oman hintasi ennen kuin maksat. Voit peruuttaa milloin tahansa
-        Apple- tai Google Play -tililläsi.</p>
+        jälkeen tulee maksumuuri. iPhonessa: <strong>{{price_lifetime}} kertaostona</strong>, joka on
+        voimassa pysyvästi ilman tilausta, tai <strong>{{price_week}} viikossa</strong>, ja
+        viikkotilauksen voit peruuttaa milloin tahansa Apple-tililläsi. Ilmaista kokeilujaksoa ei ole.
+        Hinnat ovat Suomen App Storesta, ja kauppa näyttää oman hintasi ennen kuin maksat. Androidilla:
+        viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso, ja tilauksen voit
+        peruuttaa milloin tahansa Google Play -tililläsi.</p>
       <p>Auttavat puhelimet ovat tilausnäytössä yhden napautuksen päässä, maksoit tai et. Jos tilaus
         päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen. Ne
         ovat turvaa, eikä turva kuulu koskaan maksunäytön taakse.</p>

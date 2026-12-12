@@ -22,7 +22,7 @@ De fleste leder efter et alternativ af en af fire grunde: de vil have det gratis
 |---|---|---|---|
 | **BetBlocker** | Gratis, ingen reklamer | iOS, Android, Windows, Mac, Linux, Fire OS | Prisen, flere platforme, spærringer, der kan låses i op til 5 år |
 | **GamBlock** | Koster penge, prisen står ikke på forsiden | Windows, Apple, Android | At være svær at fjerne på Windows og Android |
-| **Silex** (vores) | 29 kr./uge eller 249 kr./år med 7 dages gratis prøveperiode | iPhone, Android | Et 90-dagesprogram, værktøjer til trangen, overblik over penge i behold |
+| **Silex** (vores) | iPhone: 249 kr. som engangskøb eller 29 kr./uge, ingen prøveperiode. Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode | iPhone, Android | Et 90-dagesprogram, værktøjer til trangen, overblik over penge i behold |
 | **NextDNS eller Control D** | NextDNS er gratis op til 300.000 forespørgsler om måneden, derefter 1,99 dollar/måned eller 19,90 dollar/år. Control D har gratis DNS-tjenester og betalte abonnementer | Alt, hvor du kan indstille DNS | At dække hele netværket, detaljeret kontrol |
 | **Skærmtid i iOS + en filtrerende DNS-tjeneste** | Gratis | iPhone, iPad | At koste nul kroner, hvis iPhone er din eneste risiko |
 
@@ -46,7 +46,7 @@ Det er ikke blokeringsapps, men filtrerende DNS-tjenester med kategorier for pen
 
 ### Silex: noget andet, ikke en billigere Gamban
 
-iPhone og Android, 29 kr. om ugen eller 249 kr. om året med 7 dages gratis prøveperiode på årsabonnementet (priser i App Store, i Google Play kan de afvige lidt). Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone og hjælper dig med de lag, ingen app kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
+iPhone og Android. På iPhone: 249 kr. én gang, et køb, der gælder for altid, eller 29 kr. om ugen, uden gratis prøveperiode (priser i App Store). På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode. Appen sætter et DNS-skjold op for hele systemet, som dækker alle apps og browsere, har en Safari-blokering på iPhone og hjælper dig med de lag, ingen app kan levere: selvudelukkelse, en spærring i banken og at slippe af med reklamerne.
 
 Grunden til at vælge den er den anden halvdel: et 90-dagesprogram skrevet ud fra klinisk materiale om kognitiv adfærdsterapi, en SOS-knap, der aldrig ligger bag betaling, og et løbende overblik over dine penge i behold.
 

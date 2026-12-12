@@ -130,17 +130,18 @@ def extension_block(L: dict) -> str:
 
 # --- template plumbing --------------------------------------------------------
 
-PRICE_RE = re.compile(r"\{\{price_(week|year)\}\}")
+# {{price_year}} is the old name for {{price_lifetime}}: the one-payment iPhone price.
+PRICE_RE = re.compile(r"\{\{price_(week|lifetime|year)\}\}")
 PRICE_TABLE_TAG = "{{price_table}}"
 
 
 def price_table(L: dict, loc: str) -> str:
-    """App Store prices per country, the visitor's own market first."""
+    """App Store prices per country (weekly, lifetime), the visitor's own market first."""
     home = L.get("price_country", "US")
     order = [home] + [c for c in PRICES if c != home]
     rows = "\n".join(
         f'    <tr><td>{country_name(c, loc)}</td><td>{price(c, "week", loc)}</td>'
-        f'<td>{price(c, "year", loc)}</td></tr>' for c in order)
+        f'<td>{price(c, "lifetime", loc)}</td></tr>' for c in order)
     h = L.get("price_head", LOCALES["en"]["price_head"])
     return ('<div class="table-scroll">\n<table class="fit">\n'
             f'  <thead><tr><th>{h[0]}</th><th>{h[1]}</th><th>{h[2]}</th></tr></thead>\n'
@@ -283,10 +284,11 @@ def langs_html(meta: dict, groups: dict) -> str:
             f'<nav aria-label="{LOCALES[meta["loc"]].get("aria_lang", "Language")}">{"".join(links)}</nav></details>')
 
 
-def offers_for(country: str, week_name: str, year_name: str) -> list[dict]:
-    currency, week, year = PRICES[country]
+def offers_for(country: str, week_name: str, lifetime_name: str) -> list[dict]:
+    """The two things the iPhone app sells: the weekly subscription and the lifetime purchase."""
+    currency, week, lifetime = PRICES[country]
     return [{"@type": "Offer", "price": week, "priceCurrency": currency, "name": week_name},
-            {"@type": "Offer", "price": year, "priceCurrency": currency, "name": year_name}]
+            {"@type": "Offer", "price": lifetime, "priceCurrency": currency, "name": lifetime_name}]
 
 
 def jsonld_for(meta: dict, L: dict) -> str:
@@ -327,7 +329,7 @@ def jsonld_for(meta: dict, L: dict) -> str:
                 "applicationCategory": "HealthApplication",
                 "url": app_store_url("schema"),
                 "author": {"@id": f"{SITE}/#org"},
-                "offers": offers_for("US", "Weekly", "Annual, 7-day free trial"),
+                "offers": offers_for("US", "Weekly", "Lifetime, one-time purchase"),
             },
         ]
     elif meta["group"] == "" and "price_country" in L:
@@ -557,8 +559,9 @@ def main() -> None:
                "quit program built from CBT workbooks and gambling research, and tracks the money "
                "you keep. "
                "No accounts, no ads, and nothing a user writes leaves the phone. Built by "
-               f"{AUTHOR}. Weekly {price('US', 'week', 'en')} or annual {price('US', 'year', 'en')} "
-               "with a 7-day free trial (US prices; lower in many countries).")
+               f"{AUTHOR}. On iPhone: {price('US', 'lifetime', 'en')} once for lifetime access, or "
+               f"{price('US', 'week', 'en')} a week, with no free trial (US prices; lower in many "
+               "countries). On Android: weekly, or yearly with a 7-day free trial.")
     lines = [f"# {BRAND_FULL}", "", f"> {summary}",
              "", "Each link below is the Markdown version of a page; drop `index.md` for the "
              "web page.",

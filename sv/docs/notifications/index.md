@@ -13,7 +13,6 @@ Alla notiser från Silex schemaläggs på din telefon, ingen kommer från en ser
 | Förvarning inför din tuffa timme | 30 minuter före den timme som din logg för sug pekar på eller, tills den kan avgöra det, den tid då du sagt att suget slår som hårdast. Kvällarna sköter löftesnotisen |
 | Milstolpar | I samma stund som du når 3, 7, 14, 21, 30 och 90 spelfria dagar, eller kl. 10.00 om det infaller utanför kl. 9–21 |
 | Fortfarande i ditt hörn | Efter tre dagar utan att du har öppnat appen |
-| Påminnelse om provperioden | Två dagar innan en gratis provperiod slutar |
 | Efter examen | En koll varje söndag, och en avstämning 30 dagar efter att du blivit klar (dag 120) |
 
 Efter ett snedsteg schemaläggs påminnelserna om.

@@ -22,7 +22,7 @@ Vaihtoehtoa etsitään yleensä neljästä syystä: halutaan ilmainen, tarvitaan
 |---|---|---|---|
 | **BetBlocker** | Ilmainen, ei mainoksia | iOS, Android, Windows, Mac, Linux, Fire OS | Hinta, laitevalikoima, jopa 5 vuodeksi lukittava esto |
 | **GamBlock** | Maksullinen, hintaa ei kerrota etusivulla | Windows, Apple, Android | Vaikea poistaa Windowsista ja Androidista |
-| **Silex** (meidän) | 2,99 €/viikko tai 34,99 €/vuosi, vuositilauksessa 7 päivän kokeilu | iPhone, Android | 90 päivän ohjelma, apu himoon, säästettyjen rahojen laskuri |
+| **Silex** (meidän) | iPhone: 34,99 € kertaostona tai 2,99 €/viikko, ei kokeilua. Android: viikkotilaus tai vuositilaus, jossa 7 päivän kokeilu | iPhone, Android | 90 päivän ohjelma, apu himoon, säästettyjen rahojen laskuri |
 | **NextDNS tai Control D** | NextDNS ilmainen 300 000 kyselyyn asti kuussa, sitten 1,99 $/kk tai 19,90 $/vuosi; Control D:llä on ilmaisia nimipalvelimia ja maksullisia tilauksia | Kaikki, missä DNS:n voi asettaa | Koko verkon kattavuus, tarkka säätö |
 | **iOS:n Ruutuaika ja suodattava nimipalvelin** | Ilmainen | iPhone, iPad | Ei maksa mitään, jos iPhone on ainoa riskisi |
 
@@ -46,7 +46,7 @@ Nämä eivät ole estosovelluksia vaan suodattavia DNS-palveluja, joissa rahapel
 
 ### Silex: eri tuote, ei halvempi Gamban
 
-iPhone ja Android, 2,99 € viikossa tai 34,99 € vuodessa, ja vuositilauksessa 7 päivän ilmainen kokeilu. Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet, sisältää iPhonessa Safari-eston ja opastaa niihin kerroksiin, joita ohjelma ei voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
+iPhone ja Android. iPhonessa: 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, eikä ilmaista kokeilua ole. Androidilla: viikkotilaus tai vuositilaus, jossa on 7 päivän ilmainen kokeilu. Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet, sisältää iPhonessa Safari-eston ja opastaa niihin kerroksiin, joita ohjelma ei voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
 
 Syy valita se on toinen puolisko: 90 päivän ohjelma, joka on kirjoitettu kliinisen KKT-aineiston pohjalta, pulssipainike, joka ei koskaan ole maksumuurin takana, ja juokseva summa säästetyistä rahoista.
 

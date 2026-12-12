@@ -2,13 +2,16 @@
 
 # Tilaukset
 
-Tilaukset myy ja veloittaa Apple (App Store) tai Google (Google Play). Silex ei koskaan näe maksutietojasi.
+Silexin myy ja veloittaa Apple (App Store) tai Google (Google Play). Silex ei koskaan näe maksutietojasi.
 
-## Tilausvaihtoehdot
+## Vaihtoehdot iPhonessa
 
-Vuositilaus alkaa 7 päivän ilmaisella kokeilulla. Viikkotilauksessa ei ole kokeilua, ja voit peruuttaa milloin tahansa.
+- **Elinikäinen.** Yksi maksu, ei tilausta eikä mitään uusittavaa. Käyttöoikeus pysyy sinulla pysyvästi.
+- **Viikkotilaus.** Tilaus, joka uusiutuu viikoittain, kunnes peruutat sen. Voit peruuttaa milloin tahansa.
 
-| Maa | Viikko | Vuosi |
+iPhonessa ei ole ilmaista kokeilua.
+
+| Maa | Viikko | Elinikäinen (kertaosto) |
 |---|---|---|
 | Suomi | 2,99 € | 34,99 € |
 | Yhdysvallat | 2,99 USD | 29,99 USD |
@@ -19,17 +22,15 @@ Vuositilaus alkaa 7 päivän ilmaisella kokeilulla. Viikkotilauksessa ei ole kok
 
 App Store -hinnat, tarkistettu 25. marraskuuta 2026.
 
-Hinnat asetetaan maakohtaisesti, ja monessa maassa ne ovat alemmat kuin Yhdysvalloissa. Tilausnäyttö näyttää aina paikallisen hinnan ja kokeilun tarkan pituuden ennen vahvistamista. Google Playn hinnat voivat poiketa hieman taulukon App Store -hinnoista. Jos suljet vuositilauksen maksuikkunan, Silex voi tarjota vuositilausta alennuksella. Jos ostit aiemman elinikäisen tilauksen, se toimii edelleen.
+Hinnat asetetaan maakohtaisesti, ja monessa maassa ne ovat alemmat kuin Yhdysvalloissa. Tilausnäyttö näyttää aina paikallisen hinnan ennen vahvistamista. Vuositilausta ei enää myydä iPhonessa. Jos sinulla on se jo, se toimii edelleen ja uusiutuu entiseen tapaan, kunnes peruutat sen.
 
-## Ilmainen kokeilu
+## Vaihtoehdot Androidilla
 
-- Kokeilun alkaessa mitään ei veloiteta.
-- Silex lähettää ilmoituksen kaksi päivää ennen sen päättymistä, jos olet sallinut ilmoitukset. Lupaa kysytään juuri ennen tilausnäyttöä ja uudelleen päivän 1 loppupuolella.
-- Peruuta milloin tahansa ennen sen päättymistä, niin et maksa mitään.
+Google Playssa Silex myydään viikkotilauksena tai vuositilauksena, joka alkaa 7 päivän ilmaisella kokeilulla. Kokeilun alkaessa mitään ei veloiteta, sovellus lähettää ilmoituksen kaksi päivää ennen sen päättymistä, jos olet sallinut ilmoitukset, ja jos peruutat ennen päättymistä, et maksa mitään. Google Play näyttää hintasi ja kokeilun tarkan pituuden ennen vahvistamista.
 
 ## Peruuttaminen
 
-iPhonessa: **Asetukset › [nimesi] › Tilaukset › Silex › Peruuta tilaus**. Silexin omissa Asetuksissa on *Hallitse tilausta* -oikotie samaan paikkaan. Sovelluksen poistaminen ei peruuta tilausta.
+Elinikäinen kertaosto ei ole tilaus, joten siinä ei ole mitään peruutettavaa. Viikkotilaus peruutetaan iPhonessa: **Asetukset › [nimesi] › Tilaukset › Silex › Peruuta tilaus**. Silexin omissa Asetuksissa on *Hallitse tilausta* -oikotie samaan paikkaan. Sovelluksen poistaminen ei peruuta tilausta.
 
 ## Oston palauttaminen
 
@@ -41,14 +42,14 @@ Hyvitykset käsittelee Apple, emme me: [reportaproblem.apple.com](https://report
 
 ## Jos tilauksesi päättyy
 
-Tarvitset tilauksen aloittaaksesi Silexin. Jos se myöhemmin päättyy, nämä toimivat yhä ilmaiseksi:
+Tarvitset jommankumman vaihtoehdon aloittaaksesi Silexin. Elinikäinen kertaosto ei pääty. Jos tilaus päättyy, nämä toimivat yhä ilmaiseksi:
 
 - **SOS**-polku himon yli ja auttavat puhelimet.
 - **Lipsahduksen** läpikäynti (*Pelasin rahapelejä — nollataan*).
 - **Tänään**- ja **Edistys**-välilehdet sekä Asetukset.
 - Jo käyttöön ottamasi estot. DNS-kilpi ja Safari-esto pysyvät päällä, kunnes kytket ne pois iOS:n Asetuksissa.
 
-**Ohjelma**- ja **Suoja**-välilehdet vaativat voimassa olevan tilauksen.
+**Ohjelma**- ja **Suoja**-välilehdet vaativat elinikäisen kertaoston tai voimassa olevan tilauksen.
 
 ## Silexin ohjeet
 

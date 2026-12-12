@@ -13,7 +13,6 @@ Alle varslene fra Silex er planlagt på telefonen din; ingen kommer fra en serve
 | Varsel før en tung time | 30 minutter før timen sugloggen din peker på eller, til den kan si noe, tidspunktet du sa at suget er sterkest. Kveldene tar løftevarselet seg av |
 | Milepæler | I det øyeblikket du når 3, 7, 14, 21, 30 og 90 dager fri, eller kl. 10.00 hvis det er utenom kl. 9–21 |
 | Fortsatt på laget ditt | Etter tre dager uten at du har åpnet appen |
-| Påminnelse om prøveperioden | To dager før en gratis prøveperiode slutter |
 | Etter uteksamineringen | En ukentlig innsjekk på søndager, og en innsjekk 30 dager etter at du er ferdig (dag 120) |
 
 Etter en sprekk blir påminnelsene lagt om.

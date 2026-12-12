@@ -22,7 +22,7 @@ Ingen blockerare fångar varje spelsajt eller spelapp, och varje blockerare kan 
 
 ## 4. Appen och prenumerationer
 
-Appen distribueras genom Apples App Store. Prenumerationer säljs, debiteras, förnyas och återbetalas av Apple, enligt Apples villkor, och sägs upp i inställningarna för ditt Apple-konto. Att radera appen säger inte upp en prenumeration. Priserna och den kostnadsfria provperioden visas i appen innan du köper, och på [supportsidan](https://trysilex.com/sv/support/). Om appens sida i App Store inte anger en annan licens får du licens att använda appen enligt Apples [standardlicensavtal för slutanvändare](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+Appen distribueras genom Apples App Store. Prenumerationer säljs, debiteras, förnyas och återbetalas av Apple, enligt Apples villkor, och sägs upp i inställningarna för ditt Apple-konto. Att radera appen säger inte upp en prenumeration. Livstidsköpet är en engångsbetalning och förnyas inte. Priserna visas i appen innan du köper, och på [supportsidan](https://trysilex.com/sv/support/). Om appens sida i App Store inte anger en annan licens får du licens att använda appen enligt Apples [standardlicensavtal för slutanvändare](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## 5. De kostnadsfria verktygen
 

@@ -31,8 +31,10 @@ Page sources live in `src/pages/*.html`. Each one starts with a metadata block:
 The campaign name becomes the `ct=` attribution token once `PROVIDER_TOKEN` is set.
 
 Silex's own prices live in one place, `PRICES` in `i18n.py` (App Store prices per country,
-read from App Store Connect). Pages use `{{price_week}}`, `{{price_year}}` and, in the docs,
-`{{price_table}}`; each language shows its own market. After a price change, edit `PRICES` and
+read from App Store Connect): the weekly subscription and the lifetime purchase, which is what
+the iPhone app sells. Pages use `{{price_week}}`, `{{price_lifetime}}` and, in the docs,
+`{{price_table}}`; each language shows its own market. Android (Google Play) still sells weekly
+or yearly with a 7-day free trial; pages say so in words and print no Android prices. After a price change, edit `PRICES` and
 `PRICES_CHECKED` and rebuild.
 
 Translations live in `src/pages/<locale>/`. `sv`, `no` (Norwegian Bokmål), `da` and `fi` cover

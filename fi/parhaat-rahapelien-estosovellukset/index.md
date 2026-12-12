@@ -24,7 +24,7 @@ Kirjoittanut [Kyrylo Lozovyi](https://trysilex.com/fi/tietoa-silexista/) · 25. 
 | **BetBlocker** | Ilmainen, aina, ei mainoksia | iOS, Android, Windows, Mac, Linux, Fire OS | Kaikkien ensimmäinen asennus |
 | **Gamban** | 4,99 £/kk tai 29,99 £/vuosi, 7 päivän ilmainen kokeilu | iOS, Android, Windows, Mac | Sille, joka pelaa puhelimella *ja* tietokoneella |
 | **GamBlock** | Maksullinen, hintaa ei kerrota etusivulla | Windows, Mac/iOS, Android | Vaikein poistaa Windowsista ja Androidista |
-| **Silex** (meidän) | 2,99 €/viikko tai 34,99 €/vuosi, vuositilauksessa 7 päivän kokeilu | iPhone, Android; ilmainen estolaajennus Chromeen ja Edgeen | Esto ja jäsennelty 90 päivän ohjelma |
+| **Silex** (meidän) | iPhone: 34,99 € kertaostona tai 2,99 €/viikko, ei kokeilua. Android: viikkotilaus tai vuositilaus, jossa 7 päivän kokeilu | iPhone, Android; ilmainen estolaajennus Chromeen ja Edgeen | Esto ja jäsennelty 90 päivän ohjelma |
 | **iOS:n Ruutuaika** | Ilmainen, valmiina puhelimessa | iPhone, iPad | Uudelleenasennuksen esto; koodin pitää olla jollakulla muulla |
 
 ## BetBlocker: ilmainen eikä silti huonompi
@@ -63,7 +63,7 @@ Lähde: [gamblock.com](https://www.gamblock.com/), tarkistettu 10. elokuuta 2026
 
 ## Silex: meidän, joten lue epäillen
 
-Silex toimii iPhonessa ja Androidissa ja maksaa 2,99 € viikossa tai 34,99 € vuodessa. Vuositilauksessa on 7 päivän ilmainen kokeilu. Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet. iPhonessa siinä on lisäksi Safari-esto, jonka pohjana on iso valmis sivustolista. Ja se opastaa sinut niiden kerrosten läpi, joita sovellus ei itse voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
+Silex toimii iPhonessa ja Androidissa. iPhonessa se maksaa 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, eikä ilmaista kokeilua ole. Androidilla on viikkotilaus tai vuositilaus, jossa on 7 päivän ilmainen kokeilu. Se ottaa käyttöön koko järjestelmän DNS-kilven, joka kattaa kaikki sovellukset ja selaimet. iPhonessa siinä on lisäksi Safari-esto, jonka pohjana on iso valmis sivustolista. Ja se opastaa sinut niiden kerrosten läpi, joita sovellus ei itse voi tarjota: pelikielto, maksujen esto ja mainosviestien peruminen.
 
 Varsinainen syy sen olemassaoloon on toinen puolisko: **90 päivän ohjelma**, joka on kirjoitettu kliinisen KKT-aineiston (kognitiivinen käyttäytymisterapia) pohjalta, pulssipainike, joka on aina käytettävissä eikä koskaan maksumuurin takana, ja laskuri säästetyille rahoille. Esto antaa sinulle yhdeksänkymmentä sekuntia. Ohjelma on sitä varten, mitä teet niillä.
 

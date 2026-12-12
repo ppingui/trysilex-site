@@ -2,13 +2,16 @@
 
 # Prenumerationer
 
-Prenumerationer säljs och debiteras av Apple genom App Store, eller av Google genom Google Play. Silex ser aldrig dina betalningsuppgifter.
+Silex säljs och debiteras av Apple genom App Store, eller av Google genom Google Play. Silex ser aldrig dina betalningsuppgifter.
 
-## Alternativ
+## Alternativ på iPhone
 
-Årsprenumerationen börjar med 7 dagars gratis provperiod. Veckoprenumerationen har ingen provperiod, och du kan säga upp den när som helst.
+- **Livstid.** En betalning, ingen prenumeration och inget som förnyas. Du behåller tillgången för alltid.
+- **Per vecka.** En prenumeration som förnyas varje vecka tills du säger upp den, och det kan du göra när som helst.
 
-| Land | Per vecka | Per år |
+På iPhone finns ingen gratis provperiod.
+
+| Land | Per vecka | Livstid (engångsköp) |
 |---|---|---|
 | Sverige | 39 kr | 399 kr |
 | USA | 2,99 USD | 29,99 USD |
@@ -19,17 +22,15 @@ Prenumerationer säljs och debiteras av Apple genom App Store, eller av Google g
 
 App Store-priser, kontrollerade 25 november 2026.
 
-Priserna sätts land för land och är lägre i många länder än i USA. Betalväggen visar alltid priset där du är och exakt hur lång provperioden är innan du bekräftar. Priserna på Google Play kan skilja sig lite från App Store-priserna i tabellen. Om du stänger betalningsrutan för årsprenumerationen kan Silex erbjuda den till ett lägre pris. Har du köpt det tidigare livstidsalternativet fortsätter det att fungera.
+Priserna sätts land för land och är lägre i många länder än i USA. Betalväggen visar alltid priset där du är innan du bekräftar. Årsprenumerationen säljs inte längre på iPhone. Har du redan en fortsätter den att gälla och förnyas som förut tills du säger upp den.
 
-## Den gratis provperioden
+## Alternativ på Android
 
-- Inget dras när provperioden startar.
-- Silex skickar en notis två dagar innan den slutar, om du har tillåtit notiser. Frågan kommer strax före betalväggen och igen mot slutet av dag 1.
-- Säger du upp innan den slutar betalar du ingenting.
+På Google Play säljs Silex som veckoprenumeration, eller som årsprenumeration med 7 dagars gratis provperiod. Inget dras när provperioden startar, appen skickar en notis två dagar innan den slutar om du har tillåtit notiser, och säger du upp innan dess betalar du ingenting. Google Play visar ditt pris och exakt hur lång provperioden är innan du bekräftar.
 
 ## Säga upp
 
-På din iPhone: **Inställningar › ditt namn › Abonnemang › Silex › Avbryt abonnemang**. I Silex egna inställningar finns genvägen *Hantera prenumeration* till samma ställe. Att radera appen säger inte upp prenumerationen.
+Livstidsköpet är ingen prenumeration, så där finns inget att säga upp. Veckoprenumerationen säger du upp på din iPhone: **Inställningar › ditt namn › Abonnemang › Silex › Avbryt abonnemang**. I Silex egna inställningar finns genvägen *Hantera prenumeration* till samma ställe. Att radera appen säger inte upp prenumerationen.
 
 ## Återställa ett köp
 
@@ -41,14 +42,14 @@ Apple hanterar återbetalningar, inte vi: [reportaproblem.apple.com](https://rep
 
 ## Om din prenumeration tar slut
 
-Du behöver en prenumeration för att börja med Silex. Om den senare tar slut fortsätter det här att fungera, gratis:
+Du behöver köpa något av alternativen för att börja med Silex. Ett livstidsköp tar aldrig slut. Om en prenumeration tar slut fortsätter det här att fungera, gratis:
 
 - **SOS**-flödet när suget slår till, och stödlinjerna.
 - Flödet efter ett **snedsteg** (*Jag spelade — starta om med mig*).
 - Flikarna **I dag** och **Framsteg**, och Inställningar.
 - Blockering som du redan har slagit på. DNS-skölden och Safari-blockeraren är på tills du stänger av dem i iPhonens inställningar.
 
-Flikarna **Program** och **Skydd** kräver en aktiv prenumeration.
+Flikarna **Program** och **Skydd** kräver ett livstidsköp eller en aktiv prenumeration.
 
 ## Silex dokumentation
 

@@ -6,7 +6,7 @@ Silex on iPhone- ja Android-sovellus, joka estää rahapelit koko puhelimessasi,
 
 [Lataa Silex iPhoneen](https://apps.apple.com/app/id6798826038?mt=8) [Lataa Silex Androidiin](https://play.google.com/store/apps/details?id=com.klozovyi.stopgamble&referrer=utm_source%3Dtrysilex%26utm_campaign%3Dfi_home_hero)
 
-2,99 € viikossa tai 34,99 € vuodessa. Vuositilaukseen kuuluu 7 päivän ilmainen kokeilujakso.
+iPhonessa: 34,99 € kertaostona tai 2,99 € viikossa. Androidilla: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso.
 
 ![Silexin Tänään-näyttö: 34 vapaata päivää, päivän lupaus ”En pelaa rahapelejä tänään” ja ohjelman päivä 43.](https://trysilex.com/assets/shots/fi/dashboard.jpg)
 
@@ -60,7 +60,7 @@ Yllä: Kintsugi, kehrä, jonka saat, kun suoritat Nollauspäivän.
 
 ## Mitä se maksaa, suoraan sanottuna
 
-Silex on maksullinen, ja saat tietää sen ennen kuin käytät siihen aikaasi: alkukysymysten jälkeen tulee maksumuuri. **2,99 € viikossa** tai **34,99 € vuodessa, ja vuositilaukseen kuuluu 7 päivän ilmainen kokeilujakso**. Hinnat ovat Suomen App Storesta. Google Playssa hinta voi poiketa hieman, ja kauppa näyttää oman hintasi ennen kuin maksat. Voit peruuttaa milloin tahansa Apple- tai Google Play -tililläsi.
+Silex on maksullinen, ja saat tietää sen ennen kuin käytät siihen aikaasi: alkukysymysten jälkeen tulee maksumuuri. iPhonessa: **34,99 € kertaostona**, joka on voimassa pysyvästi ilman tilausta, tai **2,99 € viikossa**, ja viikkotilauksen voit peruuttaa milloin tahansa Apple-tililläsi. Ilmaista kokeilujaksoa ei ole. Hinnat ovat Suomen App Storesta, ja kauppa näyttää oman hintasi ennen kuin maksat. Androidilla: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso, ja tilauksen voit peruuttaa milloin tahansa Google Play -tililläsi.
 
 Auttavat puhelimet ovat tilausnäytössä yhden napautuksen päässä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen. Ne ovat turvaa, eikä turva kuulu koskaan maksunäytön taakse.
 
@@ -120,7 +120,7 @@ Silex estää rahapelit koko puhelimessa ja kulkee kanssasi 90 päivää, yhden 
 
 ### Onko Silex ilmainen?
 
-Ei ole. Silex on tilaus: 2,99 € viikossa tai 34,99 € vuodessa, ja vuositilaukseen kuuluu 7 päivän ilmainen kokeilujakso. Auttavien puhelimien numerot näkyvät tilausnäytössä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen.
+Ei ole. iPhonessa maksat joko kerran (34,99 €, voimassa pysyvästi, ei tilausta) tai 2,99 € viikossa, eikä ilmaista kokeilujaksoa ole. Androidilla Silex on tilaus: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso. Auttavien puhelimien numerot näkyvät tilausnäytössä, maksoit tai et. Jos tilaus päättyy, SOS-painike, auttavat puhelimet ja apu lipsahduksen jälkeen toimivat edelleen.
 
 ### Toimiiko Silex Androidilla?
 

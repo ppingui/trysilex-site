@@ -38,7 +38,7 @@ Det här ändras efteråt:
 - En **omstartsdag** läggs in före nästa dag på schemat. Den förbrukar ingen kalenderdag, och när du gör klart den får du klotet *Kintsugi*.
 - Dina påminnelser schemaläggs om efter snedsteget.
 
-Programmet och lektionerna kräver en aktiv prenumeration. Själva flödet efter ett snedsteg, SOS och stödlinjerna gör det inte; se [vad som förblir gratis](https://trysilex.com/sv/docs/subscriptions/).
+Programmet och lektionerna kräver ett livstidsköp eller en aktiv prenumeration. Själva flödet efter ett snedsteg, SOS och stödlinjerna gör det inte; se [vad som förblir gratis](https://trysilex.com/sv/docs/subscriptions/).
 
 ## Silex dokumentation
 

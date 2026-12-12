@@ -24,13 +24,13 @@ Deretter viser Silex hva den ukentlige innsatsen din blir til på fem år, ved s
 
 Går du ut av introduksjonen midtveis, fortsetter Silex der du slapp neste gang du åpner appen.
 
-## 3. Abonner
+## 3. Kjøp
 
-Programmet og verneverktøyene krever et abonnement. Får du en gratis prøveperiode, tilbyr en skjerm før betalingsskjermen å minne deg på den to dager før den slutter, og ber om lov til å sende varsler. *Ikke nå* går fint. Abonnementstyper og priser står på betalingsskjermen og i [Abonnement](https://trysilex.com/no/docs/subscriptions/).
+Programmet og verneverktøyene krever at du betaler: et engangskjøp som gjelder for alltid, eller et ukeabonnement. Det er ingen gratis prøveperiode. Valg og priser står på betalingsskjermen og i [Abonnement](https://trysilex.com/no/docs/subscriptions/).
 
 ## 4. Dag 1
 
-Dag 1 i programmet åpnes rett etter at du har abonnert. Den tar rundt fire minutter, og når du fullfører den, tennes den andre orben din, *Første lys*. Mot slutten kommer **Tre råd for den første uken din**:
+Dag 1 i programmet åpnes rett etter kjøpet. Den tar rundt fire minutter, og når du fullfører den, tennes den andre orben din, *Første lys*. Mot slutten kommer **Tre råd for den første uken din**:
 
 1. **Slå på skjoldet ditt.** Installerer DNS-skjoldet for hele systemet. Du godkjenner én dialog fra iOS og slår det på i Innstillinger; detaljene står i [Beskyttelseslag](https://trysilex.com/no/docs/protection/).
 2. **Tillat varsler**, hvis du hoppet over det tidligere.

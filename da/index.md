@@ -6,7 +6,7 @@ Silex er en app til iPhone og Android, der blokerer pengespil på hele telefonen
 
 [Hent Silex til iPhone](https://apps.apple.com/app/id6798826038?mt=8) [Hent Silex til Android](https://play.google.com/store/apps/details?id=com.klozovyi.stopgamble&referrer=utm_source%3Dtrysilex%26utm_campaign%3Dda_home_hero)
 
-29 kr. om ugen eller 249 kr. om året med 7 dages gratis prøveperiode.
+På iPhone: 249 kr. én gang eller 29 kr. om ugen. På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode.
 
 ![Fanen I dag i Silex: 34 dage fri, et ur, der tæller timer, minutter og sekunder, og dagens løfte med knappen Jeg spiller ikke i dag.](https://trysilex.com/assets/shots/da/dashboard.jpg)
 
@@ -60,7 +60,7 @@ Ovenfor: Kintsugi, sfæren du får, når du gennemfører en Reset-dag.
 
 ## Hvad det koster, sagt ligeud
 
-Silex koster penge, og det får du at vide, før du lægger tid i den: Efter de første spørgsmål kommer abonnementsskærmen. **29 kr. om ugen** eller **249 kr. om året med 7 dages gratis prøveperiode**. Det er priserne i App Store i Danmark. På Google Play kan de afvige lidt, og butikken viser altid din pris, før du betaler. Du kan opsige når som helst i din Apple- eller Google-konto.
+Silex koster penge, og det får du at vide, før du lægger tid i den: Efter de første spørgsmål kommer abonnementsskærmen. På iPhone: **249 kr. én gang**, et køb, der gælder for altid uden abonnement, eller **29 kr. om ugen**, som du kan opsige når som helst i din Apple-konto. Der er ingen gratis prøveperiode. Det er priserne i App Store i Danmark, og butikken viser altid din pris, før du betaler. På Android: ugeabonnement eller årsabonnement med 7 dages gratis prøveperiode, som du kan opsige når som helst i din Google-konto.
 
 Hjælpelinjerne er ét tryk væk på abonnementsskærmen, uanset om du nogensinde betaler. Hvis abonnementet slutter, virker SOS-knappen, hjælpelinjerne og hjælpen efter en smutter stadig. Det er sikkerhed, og sikkerhed skal aldrig ligge bag en betalingsskærm.
 
@@ -120,7 +120,7 @@ Silex blokerer pengespil på hele din telefon og følger dig gennem 90 dage, én
 
 ### Er Silex gratis?
 
-Nej. Silex er et abonnement: 29 kr. om ugen eller 249 kr. om året med 7 dages gratis prøveperiode. Du kan altid se hjælpelinjerne på abonnementsskærmen, også uden at betale, og hvis dit abonnement slutter, virker SOS-knappen, hjælpelinjerne og hjælpen efter en smutter stadig.
+Nej. På iPhone betaler du én gang (249 kr., gælder for altid, intet abonnement) eller 29 kr. om ugen, uden gratis prøveperiode. På Android er det et abonnement: ugentligt eller årligt med 7 dages gratis prøveperiode. Du kan altid se hjælpelinjerne på abonnementsskærmen, også uden at betale, og hvis dit abonnement slutter, virker SOS-knappen, hjælpelinjerne og hjælpen efter en smutter stadig.
 
 ### Virker Silex på Android?
 

@@ -24,7 +24,7 @@ Av [Kyrylo Lozovyi](https://trysilex.com/no/om-silex/) · 25. november 2026
 | **Gamban** | **Gratis i Norge** via Hjelpelinjen, Norsk Tipping, Spillavhengighet Norge og Rikstoto. Kjøpt selv: 4,99 pund/måned eller 29,99 pund/år, 7 dagers gratis prøveperiode | iOS, Android, Windows, Mac | Nesten alle i Norge, særlig deg som spiller på både mobil *og* pc |
 | **BetBlocker** | Gratis, for alltid, uten reklame | iOS, Android, Windows, Mac, Linux, Fire OS | Deg som vil ha noe på plass nå, uten å kontakte noen |
 | **GamBlock** | Koster penger, men prisen står ikke på forsiden | Windows, Mac/iOS, Android | Deg som vil ha noe som er så vanskelig som mulig å fjerne på Windows eller Android |
-| **Silex** (vår) | 39 kr/uke eller 399 kr/år med 7 dagers gratis prøveperiode | iPhone, Android; gratis blokkeringsutvidelse for Chrome og Edge | Blokkering sammen med et strukturert 90-dagersprogram |
+| **Silex** (vår) | iPhone: 399 kr som engangskjøp eller 39 kr/uke, ingen prøveperiode. Android: ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode | iPhone, Android; gratis blokkeringsutvidelse for Chrome og Edge | Blokkering sammen med et strukturert 90-dagersprogram |
 | **Skjermtid i iOS** | Gratis, finnes allerede på telefonen | iPhone, iPad | Å hindre at apper installeres på nytt, hvis noen andre har koden |
 
 ## Gamban: gratis i Norge, og førstevalget for de fleste
@@ -70,7 +70,7 @@ Kilde: [gamblock.com](https://www.gamblock.com/), sjekket 10. august 2026. Påst
 
 ## Silex: vår egen, så les dette med litt skepsis
 
-Silex finnes på iPhone og Android og koster 39 kr i uken eller 399 kr i året, med 7 dagers gratis prøveperiode på årsabonnementet. Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone med en stor innebygd domeneliste, og hjelper deg steg for steg med lagene den ikke selv kan gi deg: utestenging, banksperre og å bli kvitt reklame-e-postene.
+Silex finnes på iPhone og Android. På iPhone koster appen 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. På Android er det ukeabonnement, eller årsabonnement med 7 dagers gratis prøveperiode. Appen setter opp et DNS-skjold for hele systemet som dekker alle apper og nettlesere, har en Safari-blokkering på iPhone med en stor innebygd domeneliste, og hjelper deg steg for steg med lagene den ikke selv kan gi deg: utestenging, banksperre og å bli kvitt reklame-e-postene.
 
 Den egentlige grunnen til at den finnes, er den andre halvdelen: et **90-dagersprogram** skrevet ut fra klinisk materiale om kognitiv atferdsterapi, en pulsknapp for suget som alltid er der og aldri koster noe, og en teller for penger beholdt. En sperre gir deg nitti sekunder. Programmet handler om hva du gjør med dem.
 

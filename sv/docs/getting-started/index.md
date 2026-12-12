@@ -24,13 +24,13 @@ Sedan visar Silex vad det du lägger per vecka blir på fem år, bredvid vad sam
 
 Om du lämnar introduktionen halvvägs fortsätter Silex där du slutade nästa gång du öppnar appen.
 
-## 3. Prenumerera
+## 3. Köp
 
-Programmet och skyddsverktygen kräver en prenumeration. Om en gratis provperiod finns att få erbjuder en skärm före betalväggen att påminna dig två dagar innan den slutar, och ber om lov att skicka notiser. *Inte nu* går bra. Alternativ och priser finns på betalväggen och under [Prenumerationer](https://trysilex.com/sv/docs/subscriptions/).
+Programmet och skyddsverktygen kräver att du betalar: ett engångsköp som gäller för alltid, eller en veckoprenumeration. Någon gratis provperiod finns inte. Alternativ och priser finns på betalväggen och under [Prenumerationer](https://trysilex.com/sv/docs/subscriptions/).
 
 ## 4. Dag 1
 
-Dag 1 i programmet öppnas direkt efter att du har prenumererat. Den tar ungefär fyra minuter, och när du gör klart den tänds ditt andra klot, *Första Ljuset*. Mot slutet kommer **Tre förslag för din första vecka**:
+Dag 1 i programmet öppnas direkt efter köpet. Den tar ungefär fyra minuter, och när du gör klart den tänds ditt andra klot, *Första Ljuset*. Mot slutet kommer **Tre förslag för din första vecka**:
 
 1. **Slå på din sköld.** Installerar DNS-skölden för hela systemet. Du godkänner en fråga från iOS och slår på skölden i Inställningar; detaljer finns under [Skyddslager](https://trysilex.com/sv/docs/protection/).
 2. **Tillåt notiser**, om du hoppade över dem tidigare.

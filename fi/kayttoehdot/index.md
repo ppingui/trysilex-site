@@ -22,7 +22,7 @@ Mikään esto ei tunnista jokaista rahapelisivustoa tai -sovellusta, ja minkä t
 
 ## 4. Sovellus ja tilaukset
 
-Sovellusta jaetaan Applen App Storen kautta. Apple myy, veloittaa, uusii ja hyvittää tilaukset omien ehtojensa mukaisesti, ja ne peruutetaan Apple-tilisi asetuksissa. Sovelluksen poistaminen ei peruuta tilausta. Hinnat ja ilmainen kokeilujakso näkyvät sovelluksessa ennen ostoa sekä [tukisivulla](https://trysilex.com/fi/tuki/). Ellei App Storen tuotesivulla ole muuta lisenssiä, sovellus on lisensoitu sinulle Applen [vakiomuotoisen loppukäyttäjän käyttöoikeussopimuksen](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) mukaisesti.
+Sovellusta jaetaan Applen App Storen kautta. Apple myy, veloittaa, uusii ja hyvittää tilaukset omien ehtojensa mukaisesti, ja ne peruutetaan Apple-tilisi asetuksissa. Sovelluksen poistaminen ei peruuta tilausta. Elinikäinen kertaosto on yksi maksu, eikä se uusiudu. Hinnat näkyvät sovelluksessa ennen ostoa sekä [tukisivulla](https://trysilex.com/fi/tuki/). Ellei App Storen tuotesivulla ole muuta lisenssiä, sovellus on lisensoitu sinulle Applen [vakiomuotoisen loppukäyttäjän käyttöoikeussopimuksen](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) mukaisesti.
 
 ## 5. Ilmaiset työkalut
 

@@ -24,13 +24,13 @@ Derefter viser Silex, hvad dit ugentlige beløb løber op i på fem år, ved sid
 
 Stopper du midt i introduktionen, fortsætter Silex, hvor du slap, næste gang du åbner appen.
 
-## 3. Tegn abonnement
+## 3. Køb
 
-Programmet og beskyttelsen kræver et abonnement. Kan du få en gratis prøveperiode, tilbyder en skærm før betalingsskærmen at minde dig om den to dage, før den slutter, og beder om lov til at sende notifikationer. *Ikke nu* er også fint. Muligheder og priser står på betalingsskærmen og under [Abonnement](https://trysilex.com/da/docs/subscriptions/).
+Programmet og beskyttelsen kræver, at du betaler: et engangskøb, der gælder for altid, eller et ugeabonnement. Der er ingen gratis prøveperiode. Muligheder og priser står på betalingsskærmen og under [Abonnement](https://trysilex.com/da/docs/subscriptions/).
 
 ## 4. Dag 1
 
-Dag 1 i programmet åbner, lige når du har tegnet abonnement. Den tager omkring fire minutter, og når du gennemfører den, tændes din anden sfære, *Første Lys*. Hen mod slutningen kommer **Tre råd til din første uge**:
+Dag 1 i programmet åbner lige efter købet. Den tager omkring fire minutter, og når du gennemfører den, tændes din anden sfære, *Første Lys*. Hen mod slutningen kommer **Tre råd til din første uge**:
 
 1. **Slå dit skjold til.** Installerer DNS-skjoldet for hele systemet. Du godkender én dialogboks fra iOS og slår skjoldet til i Indstillinger. Detaljerne står under [Beskyttelseslag](https://trysilex.com/da/docs/protection/).
 2. **Tillad notifikationer**, hvis du sprang dem over tidligere.

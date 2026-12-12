@@ -24,13 +24,13 @@ Silex then shows what your weekly stake adds up to over five years, beside what 
 
 If you leave onboarding half way, Silex picks up where you stopped next time you open it.
 
-## 3. Subscribe
+## 3. Buy a plan
 
-The program and the protection tools need a subscription. If a free trial is on offer, a screen before the paywall offers to remind you two days before it ends and asks for permission to send notifications. *Not now* works. Plans and prices are on the paywall and in [Subscriptions](https://trysilex.com/docs/subscriptions/).
+The program and the protection tools need a paid plan: a one-time lifetime purchase, or a weekly subscription. There is no free trial. Plans and prices are on the paywall and in [Subscriptions](https://trysilex.com/docs/subscriptions/).
 
 ## 4. Day 1
 
-Day 1 of the program opens right after you subscribe. It takes about four minutes, and finishing it lights your second orb, *First Light*. Near the end come **Three tips for your first week**:
+Day 1 of the program opens right after you buy. It takes about four minutes, and finishing it lights your second orb, *First Light*. Near the end come **Three tips for your first week**:
 
 1. **Turn on your shield.** Installs the system-wide DNS shield. You approve one iOS dialog and switch it on in Settings; details in [Protection layers](https://trysilex.com/docs/protection/).
 2. **Allow notifications**, if you skipped them earlier.

@@ -9,7 +9,7 @@ Silex är en iPhone-app för dig som vill sluta spela om pengar. Den blockerar s
 - **Enhet:** iPhone med iOS 17.0 eller senare, i stående läge, med mörkt gränssnitt. Silex finns också för Android (Google Play, Android 8.0 eller senare). De här sidorna beskriver iPhone-appen.
 - **Språk:** 22: engelska, danska, finska, franska, förenklad kinesiska, indonesiska, italienska, japanska, koreanska, nederländska, norska, polska, portugisiska (Brasilien), ryska, spanska, svenska, thailändska, traditionell kinesiska, turkiska, tyska, ukrainska och vietnamesiska.
 - **Konto:** inget. Det finns ingen registrering och ingen inloggning. Dina data finns på din telefon och, om du använder iCloud, i din egen privata iCloud-databas.
-- **Pris:** en prenumeration, 39 kr i veckan eller 399 kr om året med 7 dagars gratis provperiod. Se [Prenumerationer](https://trysilex.com/sv/docs/subscriptions/).
+- **Pris:** på iPhone 399 kr en gång, ett köp som gäller för alltid, eller 39 kr i veckan, utan gratis provperiod. Se [Prenumerationer](https://trysilex.com/sv/docs/subscriptions/).
 
 ## Var du börjar
 
@@ -19,7 +19,7 @@ Silex är en iPhone-app för dig som vill sluta spela om pengar. Den blockerar s
 - [90-dagarsprogrammet](https://trysilex.com/sv/docs/program/): faserna, hur dagarna låses upp och vad som händer efter ett snedsteg.
 - [Framsteg, behållna pengar och klot](https://trysilex.com/sv/docs/progress/): hur varje siffra räknas ut.
 - [Notiser och widgetar](https://trysilex.com/sv/docs/notifications/): vad Silex skickar, när, och de diskreta formuleringarna.
-- [Prenumerationer](https://trysilex.com/sv/docs/subscriptions/): alternativen, provperioden, att säga upp, att återställa och vad som förblir gratis.
+- [Prenumerationer](https://trysilex.com/sv/docs/subscriptions/): alternativen, priserna, att säga upp, att återställa och vad som förblir gratis.
 - [Integritet och dina data](https://trysilex.com/sv/docs/privacy-and-data/): vad som lagras var, analys och att radera allt.
 - [Inställningarna i detalj](https://trysilex.com/sv/docs/settings/): varje val i Inställningar.
 - [Felsökning](https://trysilex.com/sv/docs/troubleshooting/): lösningar på de vanliga problemen och hur du når en människa.

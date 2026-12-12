@@ -22,7 +22,7 @@ Ingen blokering fanger alle spilsider og spilapps, og enhver blokering kan fjern
 
 ## 4. Appen og abonnementer
 
-Appen distribueres gennem Apples App Store. Abonnementer sælges, opkræves, fornys og refunderes af Apple på Apples vilkår og opsiges i indstillingerne for din Apple-konto. Du opsiger ikke et abonnement ved at slette appen. Priser og den gratis prøveperiode bliver vist i appen, før du køber, og på [supportsiden](https://trysilex.com/da/support/). Medmindre appens side i App Store viser en anden licens, får du appen i licens efter Apples [standardlicensaftale for slutbrugere](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+Appen distribueres gennem Apples App Store. Abonnementer sælges, opkræves, fornys og refunderes af Apple på Apples vilkår og opsiges i indstillingerne for din Apple-konto. Du opsiger ikke et abonnement ved at slette appen. Livstidskøbet er en engangsbetaling og bliver ikke fornyet. Priserne bliver vist i appen, før du køber, og på [supportsiden](https://trysilex.com/da/support/). Medmindre appens side i App Store viser en anden licens, får du appen i licens efter Apples [standardlicensaftale for slutbrugere](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## 5. De gratis værktøjer
 

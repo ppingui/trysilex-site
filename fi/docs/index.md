@@ -9,7 +9,7 @@ Silex on iPhone-sovellus ihmisille, jotka haluavat lopettaa rahapelaamisen. Se e
 - **Laite:** iPhone, jossa on iOS 17.0 tai uudempi. Pystysuunta, tumma käyttöliittymä. Silex on saatavilla myös Androidille (Google Play, Android 8.0 tai uudempi); näillä sivuilla kuvataan iPhone-sovellus.
 - **Kielet:** 22: englanti, tanska, hollanti, suomi, ranska, saksa, indonesia, italia, japani, korea, norja, puola, portugali (Brasilia), venäjä, yksinkertaistettu kiina, espanja, ruotsi, thai, perinteinen kiina, turkki, ukraina ja vietnam.
 - **Tili:** ei mitään. Ei rekisteröitymistä eikä kirjautumista. Tietosi ovat puhelimessasi ja, jos käytät iCloudia, omassa yksityisessä iCloud-tietokannassasi.
-- **Hinta:** tilaus, 2,99 € viikossa tai 34,99 € vuodessa, vuositilauksessa 7 päivän ilmainen kokeilu. Katso [Tilaukset](https://trysilex.com/fi/docs/subscriptions/).
+- **Hinta:** iPhonessa 34,99 € kertaostona, joka on voimassa pysyvästi, tai 2,99 € viikossa, ilman ilmaista kokeilua. Katso [Tilaukset](https://trysilex.com/fi/docs/subscriptions/).
 
 ## Mistä aloittaa
 
@@ -19,7 +19,7 @@ Silex on iPhone-sovellus ihmisille, jotka haluavat lopettaa rahapelaamisen. Se e
 - [90 päivän ohjelma](https://trysilex.com/fi/docs/program/): vaiheet, miten päivät aukeavat ja mitä tapahtuu lipsahduksen jälkeen.
 - [Edistys, säästetyt rahat ja kehrät](https://trysilex.com/fi/docs/progress/): miten kukin luku lasketaan.
 - [Ilmoitukset ja widgetit](https://trysilex.com/fi/docs/notifications/): mitä Silex lähettää, milloin, ja huomaamaton sanamuoto.
-- [Tilaukset](https://trysilex.com/fi/docs/subscriptions/): tilausvaihtoehdot, kokeilu, peruuttaminen, palauttaminen ja mikä pysyy ilmaisena.
+- [Tilaukset](https://trysilex.com/fi/docs/subscriptions/): vaihtoehdot, hinnat, peruuttaminen, palauttaminen ja mikä pysyy ilmaisena.
 - [Tietosuoja ja tietosi](https://trysilex.com/fi/docs/privacy-and-data/): mitä tallennetaan missäkin, analytiikka ja kaiken poistaminen.
 - [Asetukset-opas](https://trysilex.com/fi/docs/settings/): Asetusten jokainen kohta.
 - [Vianmääritys](https://trysilex.com/fi/docs/troubleshooting/): ratkaisut yleisimpiin ongelmiin ja miten tavoitat ihmisen.

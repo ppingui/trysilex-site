@@ -8,9 +8,9 @@ Kirjoita osoitteeseen [support@trysilex.com](mailto:support@trysilex.com). Viest
 
 ## Tilaukset
 
-- **Hinnat.** 2,99 € viikossa tai 34,99 € vuodessa. Vuositilaukseen kuuluu 7 päivän ilmainen kokeilujakso. Hinnat ovat Suomen App Storesta. Google Playssa hinta voi poiketa hieman, ja kauppa näyttää oman hintasi ennen kuin maksat.
-- **Peruuttaminen.** Asetukset → [nimesi] → Tilaukset → Silex → Peruuta tilaus. Androidilla: avaa Google Play, napauta profiilikuvaketta, avaa tilauksesi, valitse Silex ja napauta Peru tilaus. Sovelluksen poistaminen ei peruuta tilausta.
-- **Kokeilujakso.** Vuositilauksen 7 päivän kokeilujaksosta ei veloiteta mitään etukäteen, ja sovellus muistuttaa sinua kaksi päivää ennen sen päättymistä, jos olet sallinut ilmoitukset. Jos peruutat ennen päättymistä, et maksa mitään.
+- **Hinnat.** iPhonessa: 34,99 € kertaostona, joka on voimassa pysyvästi ilman tilausta, tai 2,99 € viikossa. Ilmaista kokeilujaksoa ei ole. Hinnat ovat Suomen App Storesta. Androidilla: viikkotilaus tai vuositilaus, johon kuuluu 7 päivän ilmainen kokeilujakso. Kauppa näyttää oman hintasi ennen kuin maksat.
+- **Peruuttaminen.** Elinikäinen kertaosto ei ole tilaus, joten siinä ei ole mitään peruutettavaa. Viikkotilaus: Asetukset → [nimesi] → Tilaukset → Silex → Peruuta tilaus. Androidilla: avaa Google Play, napauta profiilikuvaketta, avaa tilauksesi, valitse Silex ja napauta Peru tilaus. Sovelluksen poistaminen ei peruuta tilausta.
+- **Kokeilujakso (vain Androidilla).** iPhonessa ei ole ilmaista kokeilujaksoa. Androidilla vuositilauksen 7 päivän kokeilujaksosta ei veloiteta mitään etukäteen, ja sovellus muistuttaa sinua kaksi päivää ennen sen päättymistä, jos olet sallinut ilmoitukset. Jos peruutat ennen päättymistä, et maksa mitään.
 - **Hyvitykset** hoitaa Apple tai Google, emme me: iPhonessa [reportaproblem.apple.com](https://reportaproblem.apple.com), Androidissa Google Playn ostohistoria. Emme voi myöntää hyvityksiä, mutta kerro silti, mikä meni vikaan. Se osoittaa yleensä jotain, mikä kannattaa korjata.
 - **Jos tilauksesi päättyy**, turvatyökalut toimivat edelleen. SOS-painike, auttavien puhelimien numerot ja apu lipsahduksen jälkeen ovat käytössäsi aina, myös ilman tilausta.
 

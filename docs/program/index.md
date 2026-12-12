@@ -38,7 +38,7 @@ What changes afterwards:
 - A **Reset day** is added before your next scheduled day. It doesn't use up a calendar day, and finishing it earns the *Kintsugi* orb.
 - Your reminders are rescheduled around the lapse.
 
-The program and lessons need an active subscription. The lapse flow itself, SOS and the crisis lines don't; see [what stays free](https://trysilex.com/docs/subscriptions/).
+The program and lessons need a lifetime purchase or an active subscription. The lapse flow itself, SOS and the crisis lines don't; see [what stays free](https://trysilex.com/docs/subscriptions/).
 
 ## Silex documentation
 

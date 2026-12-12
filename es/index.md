@@ -6,7 +6,7 @@ Silex es una app para iPhone y Android que bloquea el juego en todo tu teléfono
 
 [Descargar Silex para iPhone](https://apps.apple.com/app/id6798826038?mt=8) [Descargar Silex para Android](https://play.google.com/store/apps/details?id=com.klozovyi.stopgamble&referrer=utm_source%3Dtrysilex%26utm_campaign%3Des_home_hero)
 
-Plan semanal, o anual con 7 días de prueba gratis. El precio en tu moneda aparece en la tienda antes de pagar.
+En iPhone: pago único o plan semanal. En Android: plan semanal, o anual con 7 días de prueba gratis. El precio en tu moneda aparece en la tienda antes de pagar.
 
 ![Pantalla de inicio de Silex: 34 días libres, un reloj que cuenta las horas, el dinero conservado y el compromiso de hoy.](https://trysilex.com/assets/shots/es/dashboard.jpg)
 
@@ -58,7 +58,7 @@ Arriba: Kintsugi, la pieza que ganas al completar un día de reinicio.
 
 ## Lo que cuesta, sin rodeos
 
-Silex es una app de pago y te lo dice antes de que inviertas tiempo: después de las preguntas iniciales llegas a la pantalla de suscripción. Hay un plan **semanal** y uno **anual con 7 días de prueba gratis**; el precio exacto en tu moneda aparece en la tienda antes de pagar. Puedes cancelar cuando quieras desde tu cuenta de Apple o de Google Play.
+Silex es una app de pago y te lo dice antes de que inviertas tiempo: después de las preguntas iniciales llegas a la pantalla de suscripción. En iPhone hay un **pago único**, con acceso para siempre y sin suscripción, y un plan **semanal**; no hay prueba gratis. En Android hay un plan semanal y uno anual con 7 días de prueba gratis. El precio exacto en tu moneda aparece en la tienda antes de pagar. Los planes semanal y anual se cancelan cuando quieras desde tu cuenta de Apple o de Google Play.
 
 Las líneas de crisis están a un toque en la pantalla de suscripción, gratis, pagues o no. Si la suscripción termina, el botón de ayuda para los impulsos, las líneas de crisis y el apoyo tras una recaída siguen funcionando. Son funciones de seguridad, y la seguridad nunca debería estar detrás de un pago.
 
@@ -96,7 +96,7 @@ Silex bloquea el juego en todo tu teléfono y te acompaña durante 90 días, uno
 
 ### ¿Silex es gratis?
 
-No. Silex es una suscripción: semanal, o anual con 7 días de prueba gratis. El precio exacto en tu moneda aparece en la tienda antes de pagar. Las líneas de crisis son gratis en la pantalla de suscripción, pagues o no, y si la suscripción termina, el botón de ayuda para los impulsos, las líneas de crisis y el apoyo tras una recaída siguen funcionando.
+No. En iPhone pagas una sola vez (acceso para siempre, sin suscripción) o por semana, y no hay prueba gratis. En Android es una suscripción: semanal, o anual con 7 días de prueba gratis. El precio exacto en tu moneda aparece en la tienda antes de pagar. Las líneas de crisis son gratis en la pantalla de suscripción, pagues o no, y si la suscripción termina, el botón de ayuda para los impulsos, las líneas de crisis y el apoyo tras una recaída siguen funcionando.
 
 ### ¿Silex funciona en Android?
 

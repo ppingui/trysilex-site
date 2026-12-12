@@ -9,7 +9,7 @@ Silex er en iPhone-app for deg som vil slutte å spille om penger. Den blokkerer
 - **Enhet:** iPhone med iOS 17.0 eller nyere, i stående format og med mørkt utseende. Silex finnes også på Android (Google Play, Android 8.0 eller nyere); disse sidene beskriver iPhone-appen.
 - **Språk:** 22: engelsk, dansk, finsk, forenklet kinesisk, fransk, indonesisk, italiensk, japansk, koreansk, nederlandsk, norsk, polsk, portugisisk (Brasil), russisk, spansk, svensk, thai, tradisjonell kinesisk, tyrkisk, tysk, ukrainsk og vietnamesisk.
 - **Konto:** ingen. Du trenger ikke registrere deg eller logge inn. Dataene dine ligger på telefonen og, hvis du bruker iCloud, i din egen private iCloud-database.
-- **Pris:** et abonnement, 39 kr i uken eller 399 kr i året med 7 dagers gratis prøveperiode. Se [Abonnement](https://trysilex.com/no/docs/subscriptions/).
+- **Pris:** på iPhone 399 kr én gang, et kjøp som gjelder for alltid, eller 39 kr i uken, uten gratis prøveperiode. Se [Abonnement](https://trysilex.com/no/docs/subscriptions/).
 
 ## Hvor du begynner
 
@@ -19,7 +19,7 @@ Silex er en iPhone-app for deg som vil slutte å spille om penger. Den blokkerer
 - [90-dagersprogrammet](https://trysilex.com/no/docs/program/): fasene, hvordan dagene låses opp, og hva som skjer etter en sprekk.
 - [Fremgang, penger beholdt og orber](https://trysilex.com/no/docs/progress/): hvordan hvert tall blir regnet ut.
 - [Varsler og widgeter](https://trysilex.com/no/docs/notifications/): hva Silex sender, når, og den diskrete ordlyden.
-- [Abonnement](https://trysilex.com/no/docs/subscriptions/): abonnementstypene, prøveperioden, å avslutte, å gjenopprette, og hva som fortsatt er gratis.
+- [Abonnement](https://trysilex.com/no/docs/subscriptions/): valgene, prisene, å avslutte, å gjenopprette, og hva som fortsatt er gratis.
 - [Personvern og dataene dine](https://trysilex.com/no/docs/privacy-and-data/): hva som lagres hvor, analyse, og hvordan du sletter alt.
 - [Oversikt over innstillingene](https://trysilex.com/no/docs/settings/): alle valg i Innstillinger.
 - [Feilsøking](https://trysilex.com/no/docs/troubleshooting/): løsninger på vanlige problemer, og hvordan du når et menneske.

@@ -24,13 +24,13 @@ Sitten Silex näyttää, mihin viikkopanoksesi yltää viidessä vuodessa ja mit
 
 Jos lähdet käyttöönotosta kesken, Silex jatkaa siitä, mihin jäit, kun avaat sen seuraavan kerran.
 
-## 3. Tilaa
+## 3. Osta
 
-Ohjelma ja suojaustyökalut vaativat tilauksen. Jos ilmainen kokeilu on tarjolla, tilausnäyttöä edeltävä näyttö tarjoaa muistutusta kaksi päivää ennen sen päättymistä ja kysyy lupaa lähettää ilmoituksia. *Ei nyt* käy. Tilausvaihtoehdot ja hinnat näkyvät tilausnäytöllä ja [Tilaukset](https://trysilex.com/fi/docs/subscriptions/)-sivulla.
+Ohjelma ja suojaustyökalut ovat maksullisia: valitse elinikäinen kertaosto tai viikkotilaus. Ilmaista kokeilua ei ole. Vaihtoehdot ja hinnat näkyvät tilausnäytöllä ja [Tilaukset](https://trysilex.com/fi/docs/subscriptions/)-sivulla.
 
 ## 4. Päivä 1
 
-Ohjelman päivä 1 avautuu heti tilauksen jälkeen. Se vie noin neljä minuuttia, ja sen suorittaminen sytyttää toisen kehräsi, *Ensivalon*. Loppupuolella on **Kolme neuvoa ensimmäiselle viikollesi**:
+Ohjelman päivä 1 avautuu heti oston jälkeen. Se vie noin neljä minuuttia, ja sen suorittaminen sytyttää toisen kehräsi, *Ensivalon*. Loppupuolella on **Kolme neuvoa ensimmäiselle viikollesi**:
 
 1. **Ota kilpesi käyttöön.** Asentaa koko järjestelmän DNS-kilven. Hyväksyt yhden iOS:n kysymyksen ja otat sen käyttöön Asetuksissa; tarkemmin kohdassa [Suojakerrokset](https://trysilex.com/fi/docs/protection/).
 2. **Salli ilmoitukset**, jos ohitit ne aiemmin.

@@ -22,7 +22,7 @@ Ingen blokkering fanger opp alle spillnettsteder og spillapper, og enhver blokke
 
 ## 4. Appen og abonnementer
 
-Appen distribueres gjennom Apples App Store. Abonnementer selges, faktureres, fornyes og refunderes av Apple, etter Apples vilkår, og avsluttes i innstillingene for Apple-kontoen din. Å slette appen avslutter ikke et abonnement. Priser og gratis prøveperiode vises i appen før du kjøper, og på [supportsiden](https://trysilex.com/no/support/). Med mindre oppføringen i App Store viser en annen lisens, er appen lisensiert til deg under Apples [standard lisensavtale for sluttbrukere](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+Appen distribueres gjennom Apples App Store. Abonnementer selges, faktureres, fornyes og refunderes av Apple, etter Apples vilkår, og avsluttes i innstillingene for Apple-kontoen din. Å slette appen avslutter ikke et abonnement. Livstidskjøpet er en engangsbetaling og fornyes ikke. Prisene vises i appen før du kjøper, og på [supportsiden](https://trysilex.com/no/support/). Med mindre oppføringen i App Store viser en annen lisens, er appen lisensiert til deg under Apples [standard lisensavtale for sluttbrukere](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## 5. Gratisverktøyene
 

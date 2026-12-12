@@ -13,7 +13,6 @@ Kaikki Silexin ilmoitukset ajastetaan puhelimessasi; yksikään ei tule palvelim
 | Ennakkovaroitus vaikeasta hetkestä | 30 minuuttia ennen tuntia, johon himokirjauksesi viittaavat, tai kunnes niistä näkee sen, aikaa, jolloin kerroit himojen iskevän kovimmin. Illat hoitaa lupausmuistutus |
 | Virstanpylväät | Sillä hetkellä, kun saavutat 3, 7, 14, 21, 30 ja 90 vapaata päivää, tai klo 10.00, jos se osuu klo 9–21 ulkopuolelle |
 | Yhä sinun puolellasi | Kun olet ollut kolme päivää avaamatta sovellusta |
-| Muistutus kokeilusta | Kaksi päivää ennen ilmaisen kokeilun päättymistä |
 | Valmistumisen jälkeen | Viikoittainen sunnuntaikatsaus ja kirjaus 30 päivää valmistumisen jälkeen (päivä 120) |
 
 Lipsahduksen jälkeen muistutukset ajastetaan uudelleen.

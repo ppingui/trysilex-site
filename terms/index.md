@@ -20,7 +20,7 @@ No blocker catches every gambling site or app, and any blocker can be removed by
 
 ## 4. The app and subscriptions
 
-The app is distributed through Apple's App Store. Subscriptions are sold, billed, renewed and refunded by Apple, under Apple's terms, and are cancelled in your Apple Account settings. Deleting the app doesn't cancel a subscription. Prices and the free trial are shown in the app before you buy, and on the [support page](https://trysilex.com/support/). Unless the App Store listing shows a different licence, the app is licensed to you under Apple's [standard end user licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+The app is distributed through Apple's App Store. Subscriptions are sold, billed, renewed and refunded by Apple, under Apple's terms, and are cancelled in your Apple Account settings. Deleting the app doesn't cancel a subscription. The lifetime plan is a single payment and does not renew. Prices are shown in the app before you buy, and on the [support page](https://trysilex.com/support/). Unless the App Store listing shows a different licence, the app is licensed to you under Apple's [standard end user licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## 5. The free tools
 
