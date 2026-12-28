@@ -2,15 +2,17 @@
 
 # Gamban alternatives
 
-By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated November 25, 2026
+By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated December 29, 2026
 
-**Short answer:** Gamban is **£4.99/month or £29.99/year** with a 7-day free trial, covering iOS, Android, Windows and Mac. If you want free, **BetBlocker** (run by a non-profit) does the core job on more platforms than Gamban. If you want the strongest removal resistance on Windows or Android, look at **GamBlock**. If you want a quit program rather than just a wall, **Silex** (which we make) runs on iPhone and Android, with no desktop app. And if you only gamble on an iPhone, iOS's own DNS and Screen Time settings plus a free filtering resolver cost nothing at all.
+**Short answer:** Gamban is **£4.99/month or £29.99/year** with a 7-day free trial, covering iOS, Android, Windows and Mac. **If you live in England or Wales it is free**, so check that before you switch. If you want free, **BetBlocker** (run by a non-profit) does the core job on more platforms than Gamban. If you want the strongest removal resistance on Windows or Android, look at **GamBlock**. If you want a quit program rather than just a wall, **Silex** (which we make) runs on iPhone and Android, with no desktop app. And if you only gamble on an iPhone, iOS's own DNS and Screen Time settings plus a free filtering resolver cost nothing at all.
 
-**Disclosure:** we make Silex, one of the options below. So this page verifies every price against the vendor's own site rather than repeating other comparisons, and it says where Gamban beats us. Prices checked 25 November 2026.
+**Disclosure:** we make Silex, one of the options below. So this page verifies every price against the vendor's own site rather than repeating other comparisons, and it says where Gamban beats us. Prices checked 29 December 2026.
 
 ## What you're actually replacing
 
 Gamban's pricing page lists **£4.99 billed monthly** or **£29.99 billed annually** (advertised as saving 49%), with a **7-day free trial** and no payment required up front. One subscription covers iOS, Android, Windows and Mac, and the plans include blocking, progress monitoring, layered self-exclusion and on-demand technical support.
+
+**In England or Wales, check first whether you can get it free.** Gamban has been free for everyone living in England since November 2026, and it was already free in Wales, according to the [Gambling Lived Experience Network](https://glenetwork.org/2026/11/16/gamban-free-to-use-for-english-residents-after-ohid-u-turn/). Gamban's pricing page doesn't mention it, so ask Gamban before you pay or switch.
 
 People usually look for an alternative for one of four reasons: they want it free, they only need one platform, they want something harder to remove, or blocking alone hasn't been enough.
 
@@ -21,12 +23,14 @@ People usually look for an alternative for one of four reasons: they want it fre
 | **BetBlocker** | Free, no ads | iOS, Android, Windows, Mac, Linux, Fire OS | Cost, platform breadth, lockable periods up to 5 years |
 | **GamBlock** | Paid, not published on homepage | Windows, Apple, Android | Removal resistance on Windows and Android |
 | **Silex** (ours) | $29.99 once or $2.99/wk, no trial | iPhone, Android | A 90-day program, urge tools, money-kept tracking |
+| **QuitBet** | Free to start, then $8.99 a week, $14.99 a month or $19.99 to $49.99 a year (US App Store) | iPhone, Android | A 30-step program, an AI chat, a community |
+| **Evive** | Free, no paid plan | iPhone, Android | Free daily support. Not a blocker, so use it next to one |
 | **NextDNS or Control D** | NextDNS free up to 300,000 queries a month, then $1.99/month or $19.90/year; Control D has free resolvers and paid plans | Anything that can set DNS | Whole-network coverage, granular control |
 | **iOS Screen Time + a filtering resolver** | Free | iPhone, iPad | Costing nothing, if iPhone is your only risk |
 
 ### BetBlocker: the free one that isn't a downgrade
 
-Started by ThePOGG in 2017 and its own organisation since 2019. It calls itself a 501(c)(3) non-profit registered in Delaware, US, and says it is funded by donations from gambling businesses. Free "absolutely nothing. Ever.", ad-free, and it states coverage of **1.5 million+ websites and 3,100+ apps** with 149,000+ active users. Its standout feature is a restriction period you set from **one day to five years** and cannot shorten once running.
+Started by ThePOGG in 2017 and its own organisation since 2019. It calls itself a 501(c)(3) non-profit registered in Delaware, US, and says it is funded by donations from gambling businesses. Free "absolutely nothing. Ever.", ad-free, and it states coverage of **1.7 million+ websites and 3,200+ apps** with 169,000+ active users. Its standout feature is a restriction period you set from **one day to five years** and cannot shorten once running.
 
 **Where Gamban wins:** polish, support, and heuristic detection of sites that aren't on a list yet. BetBlocker's setup is more manual. [betblocker.org](https://betblocker.org/)
 
@@ -49,6 +53,12 @@ iPhone and Android, $29.99 once for lifetime access or $2.99 a week, with no fre
 The reason to choose it is the other half: a 90-day program written from clinical CBT material, an urge button that is never paywalled, and a running total of the money you kept.
 
 **Where Gamban wins, clearly:** platforms. Gamban covers your laptop; Silex is a phone app, and on a computer there is only its free browser extension. Gamban also has years of operating history where we have months. If what you need is a blocker, Gamban or BetBlocker is the better buy and we'd rather say so than sell you the wrong thing.
+
+### Evive or QuitBet: when blocking wasn't enough
+
+Evive is free, with daily check-ins, urge tools, lessons and a community. It doesn't list a blocker, so pair it with BetBlocker. QuitBet, the one from [quitbet.co](https://quitbet.co/), blocks sites and apps on a phone and adds a 30-step program, an AI chat and a community. It asked to be included, and we wrote this entry ourselves.
+
+**Where Gamban wins:** neither of them covers a computer. [All the quit apps compared →](https://trysilex.com/best-gambling-blocker-apps/#quit-apps)
 
 ## When you should just keep Gamban
 
@@ -73,13 +83,21 @@ Silex blocks gambling across your phone and walks you through 90 days, one at a 
 
 ## Common questions
 
+### What are the best alternatives to Gamban?
+
+BetBlocker if you want a free blocker: it covers more kinds of device than Gamban. GamBlock if you need the hardest one to remove on Windows or Android. If blocking alone wasn't enough, look at an app that also helps you quit: Evive is free, and QuitBet and Silex (ours) combine blocking with a program. If you live in England or Wales, Gamban itself is free.
+
+### Is Gamban free in the UK?
+
+In England and Wales, yes. The Gambling Lived Experience Network reported on 16 November 2026 that it is free for everyone living in England, and that it was already free in Wales. The same report suggests it isn't free yet in Scotland or Northern Ireland, so ask Gamban if you live there. BetBlocker is free everywhere.
+
 ### How much does Gamban cost?
 
-£4.99 billed monthly, or £29.99 billed annually, with a 7-day free trial and no payment up front. Checked against gamban.com/pricing on 25 November 2026. Older roundups still quoting £24.99 a year are out of date.
+£4.99 billed monthly, or £29.99 billed annually, with a 7-day free trial and no payment up front. It is free for people living in England and Wales. Prices checked against gamban.com/pricing on 29 December 2026. Older roundups still quoting £24.99 a year are out of date.
 
 ### Is there a free alternative to Gamban?
 
-Yes: BetBlocker, run by a non-profit that says it is registered in Delaware, US. It is free with no ads, states it blocks 1.5 million+ gambling sites and 3,100+ apps, and supports Windows, Mac, Linux, Android, iOS and Fire OS. It also lets you lock a restriction period of up to five years.
+Yes: BetBlocker, run by a non-profit that says it is registered in Delaware, US. It is free with no ads, states it blocks 1.7 million+ gambling sites and 3,200+ apps, and supports Windows, Mac, Linux, Android, iOS and Fire OS. It also lets you lock a restriction period of up to five years.
 
 ### Can I cancel Gamban if it stops working for me?
 

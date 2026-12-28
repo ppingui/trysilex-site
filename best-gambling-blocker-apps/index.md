@@ -1,12 +1,14 @@
 > For the complete index of this site, see [llms.txt](https://trysilex.com/llms.txt). This page on the web: https://trysilex.com/best-gambling-blocker-apps/
 
-# The best gambling blocker apps, compared honestly
+# The best gambling blocker and quit-gambling apps, compared honestly
 
-By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated November 25, 2026
+By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated December 29, 2026
 
-**Short answer:** **BetBlocker** is free, run by a non-profit, and the right first install for almost everyone. **Gamban** (£4.99/month or £29.99/year) is the strongest cross-platform blocker if you gamble on more than a phone. **Silex** (which we make, so weigh that) is for people who want the 90-day quit program alongside the blocking. Whichever you choose, a blocker on its own is the weakest of the three layers that matter; the other two are self-exclusion and a bank block, and both are free.
+**Short answer:** To block gambling, start with **BetBlocker**: it is free and run by a non-profit. **Gamban** (£4.99/month or £29.99/year, free if you live in England or Wales) is the better pick if you also gamble on a computer. For help with the quitting itself, **Evive** is free and **RecoverMe** has a short CBT course. **Silex** (which we make, so weigh that) puts blocking and a 90-day program in one phone app. Whichever you choose, add self-exclusion and a bank block. Both are free, and both hold better than any app.
 
-**Disclosure first, because it changes how you should read this:** we make Silex, one of the apps below. So this page does two things to stay useful: it names what each competitor does better, and it verifies every price against the vendor's own website rather than repeating other roundups. Prices below were checked on 25 November 2026.
+**Disclosure first, because it changes how you should read this:** we make Silex, one of the apps below. So this page does two things to stay useful: it names what each competitor does better, and it verifies every price against the vendor's own website rather than repeating other roundups. Prices below were checked on 29 December 2026.
+
+There are two lists here. Blockers keep you away from gambling sites and apps. Quit apps help with the urges and the days after that. Many people use one of each.
 
 ## How these were assessed
 
@@ -17,37 +19,58 @@ By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated N
 - **Honesty of claims:** does the marketing promise things iOS cannot do?
 - **What happens after the block:** does anything help you actually stop, or does the product end at the wall?
 
-## The comparison
+## Blockers compared
 
 | App | Price | Platforms | Best for |
 |---|---|---|---|
 | **BetBlocker** | Free, forever, no ads | iOS, Android, Windows, Mac, Linux, Fire OS | The first thing anyone should install |
-| **Gamban** | £4.99/month or £29.99/year, 7-day free trial | iOS, Android, Windows, Mac | Gambling across phone *and* computer |
+| **Gamban** | £4.99/month or £29.99/year, 7-day free trial; free in England and Wales | iOS, Android, Windows, Mac | Gambling across phone *and* computer |
 | **GamBlock** | Paid; not published on the homepage | Windows, Mac/iOS, Android | Maximum removal resistance on Windows/Android |
 | **Silex** (ours) | $29.99 once or $2.99/week, no trial | iPhone, Android; free blocker extension for Chrome and Edge | Blocking plus a structured 90-day program |
 | **iOS Screen Time** | Free, built in | iPhone, iPad | Stopping reinstalls; needs someone else to hold the passcode |
 
+## Apps that help you quit, not only block
+
+A blocker closes the door. These apps help with the rest of the day: the urge, the bad evening, the reason you wanted to stop. We read each app's own website and App Store page on 29 December 2026. We haven't tested the others, so this table says what each one offers, not how well it works.
+
+| App | Price (US App Store) | Phones | Blocks gambling? | What it offers |
+|---|---|---|---|---|
+| **[Evive](https://apps.apple.com/us/app/evive-gambling-support/id6450926060)** | Free, no paid plan | iPhone, Android | Not listed | Daily check-ins, urge tools, lessons, a community. Also for people who want to cut down, not stop |
+| **[RecoverMe](https://www.recovermeapp.co.uk/)** | Free to start, then $4.49 to $13.99 a month | iPhone, Android | No, use it with a blocker | Six CBT sessions, a diary, mindfulness, an SOS tool. Says it was built by NHS doctors |
+| **[QuitBet](https://quitbet.co/)** | Free to start, then $8.99 a week, $14.99 a month or $19.99 to $49.99 a year | iPhone, Android | Yes, sites and apps | A 30-step program, urge exercises, an AI chat, a group chat and forum |
+| **[Bet Breaker](https://betbreaker.app/)** | Free to download, paid features from $5.99 | iPhone | Yes, sites | A panic button, an AI assistant, and a mode where someone you trust helps keep you accountable |
+| **[I Am Sober](https://iamsober.com/)** | Free, with a paid plan at $9.99 a month | iPhone, Android | No | A day counter, a daily pledge and a large community. For any habit, not gambling in particular |
+| **Silex** (ours) | $29.99 once or $2.99/week, no trial | iPhone, Android | Yes, sites | A 90-day program, an urge button, and a count of the days and money you've kept |
+
+**If money is tight, start with Evive.** It has no paid plan, and you can put BetBlocker next to it for free. That pair covers a lot of what the paid apps here do, ours included.
+
+**If you want a structured course,** compare RecoverMe, QuitBet and Silex. RecoverMe is the shortest, with six sessions. QuitBet has 30 steps and people to talk to, which Silex doesn't have. Silex is the longest, at 90 days, and the only one of the three you can buy once instead of subscribing.
+
+How apps get on this list: QuitBet and Bet Breaker asked to be added. QuitBet also offered to list Silex in its own guide in return. Nobody pays to be here, and we write every entry ourselves. Two other apps are also called QuitBet. We mean the one from quitbet.co.
+
 ## BetBlocker: free, and not a lesser option
 
-BetBlocker began in 2017 as a project of the dispute-resolution service ThePOGG and became its own organisation in 2019. It now describes itself as a 501(c)(3) non-profit registered in Delaware, US, and says its funding comes from donations by businesses in the gambling industry. It costs "absolutely nothing. Ever.", carries no ads, and states it blocks **1.5 million+ gambling websites and 3,100+ apps** for more than 149,000 active users.
+BetBlocker began in 2017 as a project of the dispute-resolution service ThePOGG and became its own organisation in 2019. It now describes itself as a 501(c)(3) non-profit registered in Delaware, US, and says its funding comes from donations by businesses in the gambling industry. It costs "absolutely nothing. Ever.", carries no ads, and states it blocks **1.7 million+ gambling websites and 3,200+ apps** for more than 169,000 active users.
 
 **Its best feature is the one paid apps often lack:** you can set a restriction period from **one day up to five years** and you cannot shorten it once it starts. That's a real commitment device, given away.
 
 **Where it's weaker:** it is a blocker and nothing else. No program, no urge tools, no money tracking. Setup is more manual than a polished commercial app. But if you install exactly one thing today, install this, and only pay for something else if you find a gap it leaves.
 
-Source: [betblocker.org](https://betblocker.org/), checked 25 November 2026.
+Source: [betblocker.org](https://betblocker.org/), checked 29 December 2026.
 
 ## Gamban: the cross-platform choice
 
 Gamban charges **£4.99 billed monthly or £29.99 billed annually**, with a **7-day free trial** and no payment up front. One subscription covers iOS, Android, Windows and Mac. It advertises blocking, progress monitoring, layered self-exclusion and on-demand technical support.
 
+**In England or Wales? Don't pay yet.** Gamban has been free for everyone living in England since November 2026, and it was already free in Wales, according to the [Gambling Lived Experience Network](https://glenetwork.org/2026/11/16/gamban-free-to-use-for-english-residents-after-ohid-u-turn/). Gamban's pricing page doesn't mention it, so ask Gamban before you enter any card details.
+
 **Why it's worth the money for some people:** gambling rarely stays on one device. If your pattern includes a laptop at night, Gamban covers both under one licence, and it detects new gambling sites rather than relying purely on a static list.
 
-**Where it's weaker:** like every blocker, it can't defeat iOS's own rules. Removal on an iPhone is a Settings trip. And there's no recovery content: it walls the door, then hands the rest back to you.
+**Where it's weaker:** like every blocker, it can't defeat iOS's own rules. Removal on an iPhone is a Settings trip. It now counts your gambling-free time and the money you've saved, but it has no program for the days after the block.
 
 **A note on other roundups:** several currently list Gamban at £24.99/year. That figure is out of date; the pricing page says £29.99. It's a small thing that tells you how much of this niche's content is copied rather than checked.
 
-Source: [gamban.com/pricing](https://gamban.com/pricing), checked 25 November 2026. [Full Gamban alternatives comparison →](https://trysilex.com/gamban-alternatives/)
+Source: [gamban.com/pricing](https://gamban.com/pricing), checked 29 December 2026. [Full Gamban alternatives comparison →](https://trysilex.com/gamban-alternatives/)
 
 ## GamBlock: the heaviest lock, on the right platforms
 
@@ -73,7 +96,7 @@ On a computer there is a free **Silex browser extension** for Chrome and Edge. I
 
 ## Not included, and why
 
-Betfilter, Bet Breaker, Screen Stoic and Freedom all appear in other roundups. We have not verified their current pricing or tested them, so they are listed here rather than ranked. Assigning them a place we hadn't checked is exactly the practice that makes these pages useless. If you have used one, [tell us what it actually did](mailto:support@trysilex.com).
+Betfilter, Screen Stoic and Freedom all appear in other roundups. We have not verified their current pricing or tested them, so they are listed here rather than ranked. Assigning them a place we hadn't checked is exactly the practice that makes these pages useless. If you have used one, [tell us what it actually did](mailto:support@trysilex.com).
 
 ## Platform-specific setup
 
@@ -97,13 +120,21 @@ Silex blocks gambling across your phone and walks you through 90 days, one at a 
 
 ## Common questions
 
+### What is the best app to help me quit gambling?
+
+It depends on what you need first. To block gambling sites and apps, BetBlocker is free. For free daily support, try Evive. For a short CBT course, RecoverMe. If you want blocking and a day-by-day program in one phone app, that is what we built Silex for. No app replaces self-exclusion, a bank block or talking to someone.
+
+### Is there an app that counts gambling-free days and helps when an urge hits?
+
+Yes, several. Evive tracks progress and has urge tools, with no paid plan. QuitBet and Silex both combine a day counter, help during an urge and blocking. I Am Sober counts days for any habit, but it isn't made for gambling and doesn't block anything.
+
 ### What is the best free gambling blocker?
 
 BetBlocker. It is genuinely free with no ads and no upsell, run by a non-profit that says it is registered in Delaware, US, covers Windows, Mac, Linux, Android, iOS and Fire OS, and lets you lock a self-exclusion period from one day up to five years.
 
 ### Is Gamban worth paying for?
 
-If you gamble across a phone and a computer, yes. Cross-platform coverage under one licence is what you are paying for, along with heuristic detection of new sites rather than a fixed list. If your gambling happens entirely on an iPhone, free options cover you nearly as well.
+Check first whether you have to. It is free for people living in England and Wales. Elsewhere, if you gamble across a phone and a computer, yes. Cross-platform coverage under one licence is what you are paying for, along with heuristic detection of new sites rather than a fixed list. If your gambling happens entirely on an iPhone, free options cover you nearly as well.
 
 ### Can any blocker be truly unremovable?
 
