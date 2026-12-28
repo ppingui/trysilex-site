@@ -55,7 +55,7 @@ iOS lader en app eller en konfigurationsprofil installere en indstilling for kry
 
 Gratis og betalte muligheder, der filtrerer pengespil:
 
-- **DNS4EU's udgave med børnebeskyttelse**: gratis, lavet til folk i EU. Den blokerer pengespil sammen med voksenindhold, vold og stoffer.
+- **DNS4EU's udgave med børnebeskyttelse**: gratis, lavet til folk i EU. Den blokerer pengespil sammen med voksenindhold, vold og stoffer, men også mange hjælpesider, for eksempel ludomani.dk.
 - **NextDNS**: gratis niveau, der rækker til almindeligt brug, med en blokeringsliste for pengespil, som du slår til, og et stort katalog af lister fra andre brugere.
 - **Control D**: samme idé, filtrering efter kategori, findes med et gratis niveau.
 - **En blokeringsapp, der installerer profilen for dig**, for eksempel [Silex](https://trysilex.com/da/), som sætter et krypteret DNS-skjold op og samler offentlige lister over spildomæner, så du aldrig skal passe en selv.

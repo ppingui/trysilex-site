@@ -26,7 +26,7 @@ Nimipalvelimia, jotka suodattavat rahapelit:
 
 **Onko puhelimessasi yhä `family.dns.mullvad.net`?** Tämä sivu suositteli sitä aiemmin. Mullvad sulki palvelun 2. marraskuuta 2026, eikä puhelin, jossa se on yhä asetettuna, avaa mitään sivustoja. Vaihda tilalle jokin yllä olevista osoitteista. Jos tarvitset netin ensin takaisin, valitse samasta valikosta **Automaattinen**.
 
-Kokeilimme DNS4EU:n osoitetta 29. joulukuuta 2026. Se esti kaikki 20 testaamaamme rahapelisivustoa.
+Kokeilimme DNS4EU:n osoitetta 29. joulukuuta 2026. Se esti kaikki 20 testaamaamme rahapelisivustoa. **Se esti myös 18 sivustoa 27:stä, jotka auttavat lopettamaan pelaamisen**, muun muassa Peluurin, Gambanin ja BetBlockerin. Tallenna käyttämäsi auttavan puhelimen numero ja lataa tarvitsemasi, ennen kuin otat sen käyttöön.
 
 **Kokeile.** Avaa selain, jota et yleensä käytä, ja mene rahapelisivustolle, jolla olet oikeasti pelannut. Sen ei pitäisi latautua ollenkaan. Jos se latautuu, tarkista, ettei VPN ole päällä. VPN ottaa DNS:n haltuunsa ja ohittaa tämän asetuksen kertomatta siitä.
 

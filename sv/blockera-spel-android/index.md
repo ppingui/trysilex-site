@@ -26,7 +26,7 @@ Tjänster som filtrerar spel om pengar:
 
 **Använder du fortfarande `family.dns.mullvad.net`?** Den rekommenderades tidigare här på sidan. Mullvad stängde tjänsten den 2 november 2026, och en telefon som fortfarande är inställd på den kan inte öppna några sajter. Byt till en av adresserna ovan. Behöver du få tillbaka internet först, välj **Automatiskt** i samma meny.
 
-Vi provade DNS4EU:s adress den 29 december 2026. Den blockerade alla 20 spelsajter vi testade.
+Vi provade DNS4EU:s adress den 29 december 2026. Den blockerade alla 20 spelsajter vi testade. **Den blockerade också 18 av 27 sajter som hjälper människor att sluta**, bland annat Stödlinjen, Spelpaus, Spelberoendes riksförbund (spelberoende.se), Gamban och BetBlocker. Spara numret till den stödlinje du använder, och stäng av dig på Spelpaus, innan du slår på den.
 
 **Testa att det fungerar.** Öppna en webbläsare du inte brukar använda och försök gå till en spelsajt som du faktiskt har använt. Den ska inte ladda alls, inte bara se konstig ut. Laddar den, kolla att ingen VPN är på. En VPN tar över DNS och kör tyst över den här inställningen.
 

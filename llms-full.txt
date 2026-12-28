@@ -308,7 +308,7 @@ child.joindns4.eu | Gambling, adult content, violence, drugs and dangerous sites
 <your-id>.dns.nextdns.io | Whatever you switch on (gambling is a one-tap category) | Free tier, account needed, gives you logs and control
 
 Still using family.dns.mullvad.net? This page used to recommend it. Mullvad closed that service on 2 November 2026, and a phone still set to it can't open any site. Replace it with one of the addresses above. If you need your internet back first, choose Automatic in the same menu.
-We tried DNS4EU's address on 29 December 2026. It blocked all 20 gambling sites we tested.
+We tried DNS4EU's address on 29 December 2026. It blocked all 20 gambling sites we tested. It also blocked 18 of 27 sites that help people stop, among them Gamblers Anonymous, GamCare, GAMSTOP, Gamban and BetBlocker. Save the phone number of any helpline you use, and finish any self-exclusion sign-up, before you turn it on.
 Test it. Open a browser you don't normally use and try a gambling site you actually used. It should fail to load, not just look odd. If it loads, check that a VPN isn't active. A VPN takes over DNS and silently overrides this setting.
 The catch: it's a Settings toggle, so you can undo it in about a minute. That's still meaningful (most relapses are impulsive and a minute of friction stops a lot of them), but it is not a wall. Which is what the next steps are for.
 
@@ -405,7 +405,7 @@ When iOS offers Screen Time Passcode Recovery, don't use your own Apple Account:
 This is the method most guides skip, and it is the strongest thing that lives on the phone itself. Every app and browser has to look up a domain name before it can connect. If the lookup fails, the app fails. No extension needed, no per-browser setup, and it works on cellular data as well as Wi-Fi.
 iOS lets an app or a configuration profile install an encrypted-DNS (DoH) setting that applies device-wide. Point it at a resolver that filters gambling and every sportsbook, casino and slots site stops resolving.
 Free and paid options that filter gambling:
-- DNS4EU's child-protection resolver: free, meant for people in the EU. It blocks gambling along with adult content, violence and drugs.
+- DNS4EU's child-protection resolver: free, meant for people in the EU. It blocks gambling along with adult content, violence and drugs, but also many sites that help people stop, such as Gamblers Anonymous and GamCare.
 - NextDNS: free tier for moderate query volumes, with a gambling blocklist you switch on plus a large catalogue of community lists.
 - Control D: similar idea, category filtering, free tier available.
 - A blocker app that installs the profile for you, including Silex, which sets up an encrypted-DNS shield and merges public gambling-domain lists so you never maintain one by hand.
@@ -2594,7 +2594,7 @@ Mach es richtig: Leg einen Bildschirmzeit-Code fest, den du nicht kennst (iOS 27
 
 ## 2. Ein DNS-Profil: das, was alles abdeckt
 Diese Methode überspringen fast alle Ratgeber, dabei ist sie die stärkste, die auf dem Handy selbst läuft. Jede App und jeder Browser muss einen Domainnamen auflösen, bevor er sich verbindet; scheitert die Auflösung, lädt die Seite nicht. Keine Erweiterung, keine Einstellung pro Browser – und auch im Mobilfunknetz.
-Das iPhone erlaubt einer App oder einem Konfigurationsprofil, ein verschlüsseltes DNS fürs ganze Gerät einzurichten. Zeigt es auf einen Dienst, der Glücksspiel filtert, lädt keine Wett-, Casino- oder Slot-Seite mehr – auch keine ohne deutsche Lizenz. Optionen: der Kinderschutz-Resolver von DNS4EU (kostenlos, für Menschen in der EU, filtert auch Glücksspiel), NextDNS (Glücksspiel-Liste zum Einschalten) oder eine App, die das für dich einrichtet, wie Silex.
+Das iPhone erlaubt einer App oder einem Konfigurationsprofil, ein verschlüsseltes DNS fürs ganze Gerät einzurichten. Zeigt es auf einen Dienst, der Glücksspiel filtert, lädt keine Wett-, Casino- oder Slot-Seite mehr – auch keine ohne deutsche Lizenz. Optionen: der Kinderschutz-Resolver von DNS4EU (kostenlos, für Menschen in der EU, filtert auch Glücksspiel, sperrt aber auch viele Hilfeseiten wie check-dein-spiel.de), NextDNS (Glücksspiel-Liste zum Einschalten) oder eine App, die das für dich einrichtet, wie Silex.
 Prüf es: Unter Einstellungen → Allgemein → VPN, DNS & Geräteverwaltung sollte deine DNS-Konfiguration ausgewählt sein, und eine Glücksspielseite sollte nicht laden.
 Die Grenze: Du kannst es in unter einer Minute in den Einstellungen abschalten. Es ist eine Bremsschwelle, keine Mauer – aber eine sehr gute, denn die meisten Rückfälle sind impulsiv, und eine Minute Reibung reicht oft.
 
@@ -2901,7 +2901,7 @@ Faites-le bien : choisissez un code Temps d'écran que vous ne connaissez pas (i
 
 ## 2. Un profil DNS : celui qui couvre tout
 C'est la méthode que presque tous les guides oublient, et la plus solide de celles qui vivent sur le téléphone. Chaque app et chaque navigateur doit résoudre un nom de domaine avant de se connecter ; si la résolution échoue, le site ne se charge pas. Pas d'extension, pas de réglage navigateur par navigateur — et en données mobiles aussi.
-L'iPhone permet à une app ou à un profil de configuration d'installer un DNS chiffré pour tout l'appareil. S'il pointe vers un service qui filtre les jeux d'argent, plus aucun site de paris, de casino ou de machines à sous ne se charge — y compris les sites illégaux non couverts par l'ANJ. Options : le résolveur « protection des enfants » de DNS4EU (gratuit, destiné aux personnes dans l'UE, il filtre aussi les jeux), NextDNS (liste jeux d'argent à activer) ou une app qui le configure pour vous, comme Silex.
+L'iPhone permet à une app ou à un profil de configuration d'installer un DNS chiffré pour tout l'appareil. S'il pointe vers un service qui filtre les jeux d'argent, plus aucun site de paris, de casino ou de machines à sous ne se charge — y compris les sites illégaux non couverts par l'ANJ. Options : le résolveur « protection des enfants » de DNS4EU (gratuit, destiné aux personnes dans l'UE ; il filtre aussi les jeux, mais bloque de nombreux sites d'aide comme joueurs-info-service.fr), NextDNS (liste jeux d'argent à activer) ou une app qui le configure pour vous, comme Silex.
 Vérifiez : dans Réglages → Général → VPN, DNS et gestion de l'appareil, votre configuration DNS doit être sélectionnée, et un site de paris ne doit pas se charger.
 Sa limite : on peut le désactiver dans les Réglages en moins d'une minute. C'est un ralentisseur, pas un mur — mais un très bon ralentisseur, car la plupart des rechutes sont impulsives et une minute de friction suffit souvent.
 
@@ -3900,7 +3900,7 @@ child.joindns4.eu | Spel om pengar, vuxeninnehåll, våld, droger och farliga sa
 <ditt-id>.dns.nextdns.io | Det du själv slår på (spel om pengar är en kategori med ett tryck) | Gratisnivå, kräver konto, ger dig loggar och kontroll
 
 Använder du fortfarande family.dns.mullvad.net? Den rekommenderades tidigare här på sidan. Mullvad stängde tjänsten den 2 november 2026, och en telefon som fortfarande är inställd på den kan inte öppna några sajter. Byt till en av adresserna ovan. Behöver du få tillbaka internet först, välj Automatiskt i samma meny.
-Vi provade DNS4EU:s adress den 29 december 2026. Den blockerade alla 20 spelsajter vi testade.
+Vi provade DNS4EU:s adress den 29 december 2026. Den blockerade alla 20 spelsajter vi testade. Den blockerade också 18 av 27 sajter som hjälper människor att sluta, bland annat Stödlinjen, Spelpaus, Spelberoendes riksförbund (spelberoende.se), Gamban och BetBlocker. Spara numret till den stödlinje du använder, och stäng av dig på Spelpaus, innan du slår på den.
 Testa att det fungerar. Öppna en webbläsare du inte brukar använda och försök gå till en spelsajt som du faktiskt har använt. Den ska inte ladda alls, inte bara se konstig ut. Laddar den, kolla att ingen VPN är på. En VPN tar över DNS och kör tyst över den här inställningen.
 Haken: den går att stänga av i Inställningar på ungefär en minut. Det är ändå värt något. De flesta återfall är impulsiva, och en minuts motstånd stoppar många av dem. Men en mur är det inte. Därför kommer nästa steg.
 
@@ -3999,7 +3999,7 @@ Och ta inte koden för en mur. Apples sidor säger olika saker om att byta den p
 Det här hoppar de flesta guider över, och det är det starkaste som kan sitta i själva telefonen. Varje app och webbläsare måste slå upp ett domännamn innan den kan ansluta. Om uppslagningen misslyckas så misslyckas appen. Inga tillägg behövs, inget ska ställas in per webbläsare, och det fungerar lika bra i mobilnätet som på wifi.
 iOS låter en app eller en konfigurationsprofil installera en inställning för krypterad DNS (DoH) som gäller hela telefonen. Rikta den mot en tjänst som filtrerar spel, så slutar varje spelbolag, nätkasino och slotssajt att gå att nå. Även de utan svensk licens.
 Gratis och betalda alternativ som filtrerar spel om pengar:
-- DNS4EU:s variant med barnskydd: gratis, för personer i EU. Den blockerar spel om pengar tillsammans med vuxeninnehåll, våld och droger.
+- DNS4EU:s variant med barnskydd: gratis, för personer i EU. Den blockerar spel om pengar tillsammans med vuxeninnehåll, våld och droger, men också många hjälpsajter, till exempel Stödlinjen och Spelpaus.
 - NextDNS: gratisnivå som räcker för måttlig användning, med en blockeringslista för spel som du slår på plus en stor katalog med listor från andra användare.
 - Control D: samma idé, filtrering per kategori, gratisnivå finns.
 - En blockerare som installerar profilen åt dig, till exempel Silex, som ställer in en krypterad DNS-sköld och slår ihop öppna listor med speldomäner så att du slipper sköta någon själv.
@@ -5744,7 +5744,7 @@ child.joindns4.eu | Pengespill, innhold for voksne, vold, narkotika og farlige n
 <din-id>.dns.nextdns.io | Det du velger selv (pengespill er en egen kategori, ett trykk) | Gratisnivå, krever konto, gir deg logg og kontroll
 
 Bruker du fortsatt family.dns.mullvad.net? Denne siden anbefalte den tidligere. Mullvad stengte tjenesten 2. november 2026, og en telefon som fortsatt er satt til den, får ikke åpnet noen nettsteder. Bytt til en av adressene over. Trenger du nettet tilbake først, velger du Automatisk i samme meny.
-Vi prøvde adressen til DNS4EU 29. desember 2026. Den blokkerte alle de 20 spillsidene vi testet.
+Vi prøvde adressen til DNS4EU 29. desember 2026. Den blokkerte alle de 20 spillsidene vi testet. Den blokkerte også 18 av 27 nettsteder som hjelper folk med å slutte, blant annet Gamblers Anonymous, Gamban og BetBlocker. Lagre nummeret til hjelpelinjen du bruker, og last ned det du trenger, før du slår den på.
 Test det. Åpne en nettleser du ikke pleier å bruke, og prøv en spillside du faktisk har brukt. Den skal ikke laste i det hele tatt, ikke bare se rar ut. Laster den, sjekk at ingen VPN er på. En VPN tar over DNS og overstyrer denne innstillingen uten å si fra.
 Velg bare en tjeneste som filtrerer pengespill. Siden 1. januar 2025 blokkeres en liste med ulovlige spillsider i Norge via DNS hos nettleverandørene. Bytter du DNS, går du utenom den blokkeringen, så den nye tjenesten må gjøre jobben selv. Det bør den uansett: Selskapene bytter adresser for å komme seg rundt den norske listen.
 Haken: Det er en bryter i Innstillinger, så du kan angre på omtrent et minutt. Det betyr likevel noe (de fleste tilbakefall er impulsive, og et minutt med motstand stopper mange av dem), men det er ikke en mur. Det er det de neste stegene er til for.
@@ -5844,7 +5844,7 @@ Denne hopper de fleste veiledninger over, og den er det sterkeste som kan ligge 
 iOS lar en app eller en konfigurasjonsprofil installere en innstilling for kryptert DNS (DoH) som gjelder hele telefonen. Pek den mot en tjeneste som filtrerer pengespill, så slutter hver oddsside, hvert nettkasino og hver spilleautomatside å virke. Også de uten tillatelse i Norge.
 Gratis og betalte valg som filtrerer pengespill:
 - Gamban: gratis i Norge. Du får lisensen av Hjelpelinjen på 800 800 40 (hverdager 09.00–18.00, chat 11.00–15.00), Spillavhengighet Norge på 477 00 200 (hverdager 10–15), Norsk Tipping på 62 50 77 70 eller Rikstoto på ansvarligspill@rikstoto.no. En ferdig app i stedet for en profil du setter opp selv, og den dekker pc-en også.
-- DNS4EUs variant med barnebeskyttelse: gratis, laget for folk i EU. Den blokkerer pengespill sammen med innhold for voksne, vold og narkotika.
+- DNS4EUs variant med barnebeskyttelse: gratis, laget for folk i EU. Den blokkerer pengespill sammen med innhold for voksne, vold og narkotika, men også mange hjelpesider, for eksempel Gamblers Anonymous.
 - NextDNS: et gratisnivå for moderat bruk, med en blokkeringsliste for pengespill du slår på, pluss en stor katalog med lister fra andre brukere.
 - Control D: samme idé, filtrering etter kategori, gratisnivå finnes.
 - En blokkeringsapp som installerer profilen for deg, for eksempel Silex, som setter opp et kryptert DNS-skjold og slår sammen åpne lister med spilldomener, så du slipper å holde noen ved like selv.
@@ -7696,7 +7696,7 @@ child.joindns4.eu | Pengespil, voksenindhold, vold, stoffer og farlige sider | G
 <dit-id>.dns.nextdns.io | Det, du selv slår til (pengespil er en kategori med ét tryk) | Gratis niveau, kræver konto, giver dig log og kontrol
 
 Bruger du stadig family.dns.mullvad.net? Den blev tidligere anbefalet her på siden. Mullvad lukkede tjenesten den 2. november 2026, og en telefon, der stadig er sat til den, kan ikke åbne nogen hjemmesider. Skift til en af adresserne ovenfor. Har du brug for at få internettet tilbage først, så vælg Automatisk i samme menu.
-Vi prøvede DNS4EU's adresse den 29. december 2026. Den blokerede alle de 20 spilsider, vi testede.
+Vi prøvede DNS4EU's adresse den 29. december 2026. Den blokerede alle de 20 spilsider, vi testede. Den blokerede også 18 af 27 sider, der hjælper folk med at stoppe, blandt andet ludomani.dk, Gamblers Anonymous, Gamban og BetBlocker. Gem nummeret på den hjælpelinje, du bruger, og hent det, du skal bruge, før du slår den til.
 Test det. Åbn en browser, du normalt ikke bruger, og prøv en spilside, du faktisk har brugt. Den skal slet ikke kunne indlæses, ikke bare se mærkelig ud. Kan den det, så tjek, om en VPN er slået til. En VPN overtager DNS og tilsidesætter indstillingen, uden at du får besked.
 Haken ved den: den kan slås fra i Indstillinger på cirka et minut. Det er stadig noget værd, for de fleste tilbagefald er impulsive, og et minuts modstand stopper mange af dem. Men en mur er det ikke. Det er det, de næste trin er til for.
 
@@ -7795,7 +7795,7 @@ Men regn ikke koden for en mur. Apples sider siger hver sit om at skifte den på
 Den her springer de fleste guider over, og den er det stærkeste, der kan ligge på selve telefonen. Alle apps og browsere skal slå et domænenavn op, før de kan forbinde. Mislykkes opslaget, mislykkes appen. Du skal ikke bruge udvidelser eller indstille hver browser for sig, og det virker lige så godt på mobildata som på wi-fi.
 iOS lader en app eller en konfigurationsprofil installere en indstilling for krypteret DNS (DoH), der gælder hele telefonen. Peg den mod en tjeneste, der filtrerer pengespil, og så kan hverken bookmakere, kasinoer eller sider med spilleautomater findes. Heller ikke dem uden dansk tilladelse.
 Gratis og betalte muligheder, der filtrerer pengespil:
-- DNS4EU's udgave med børnebeskyttelse: gratis, lavet til folk i EU. Den blokerer pengespil sammen med voksenindhold, vold og stoffer.
+- DNS4EU's udgave med børnebeskyttelse: gratis, lavet til folk i EU. Den blokerer pengespil sammen med voksenindhold, vold og stoffer, men også mange hjælpesider, for eksempel ludomani.dk.
 - NextDNS: gratis niveau, der rækker til almindeligt brug, med en blokeringsliste for pengespil, som du slår til, og et stort katalog af lister fra andre brugere.
 - Control D: samme idé, filtrering efter kategori, findes med et gratis niveau.
 - En blokeringsapp, der installerer profilen for dig, for eksempel Silex, som sætter et krypteret DNS-skjold op og samler offentlige lister over spildomæner, så du aldrig skal passe en selv.
@@ -9942,7 +9942,7 @@ child.joindns4.eu | Rahapelit, aikuisviihteen, väkivallan, huumeet ja vaarallis
 <oma-tunnus>.dns.nextdns.io | Sen, minkä kytket päälle (rahapelit ovat yksi valmis luokka) | Ilmainen taso, vaatii tilin, antaa lokit ja säädöt
 
 Onko puhelimessasi yhä family.dns.mullvad.net? Tämä sivu suositteli sitä aiemmin. Mullvad sulki palvelun 2. marraskuuta 2026, eikä puhelin, jossa se on yhä asetettuna, avaa mitään sivustoja. Vaihda tilalle jokin yllä olevista osoitteista. Jos tarvitset netin ensin takaisin, valitse samasta valikosta Automaattinen.
-Kokeilimme DNS4EU:n osoitetta 29. joulukuuta 2026. Se esti kaikki 20 testaamaamme rahapelisivustoa.
+Kokeilimme DNS4EU:n osoitetta 29. joulukuuta 2026. Se esti kaikki 20 testaamaamme rahapelisivustoa. Se esti myös 18 sivustoa 27:stä, jotka auttavat lopettamaan pelaamisen, muun muassa Peluurin, Gambanin ja BetBlockerin. Tallenna käyttämäsi auttavan puhelimen numero ja lataa tarvitsemasi, ennen kuin otat sen käyttöön.
 Kokeile. Avaa selain, jota et yleensä käytä, ja mene rahapelisivustolle, jolla olet oikeasti pelannut. Sen ei pitäisi latautua ollenkaan. Jos se latautuu, tarkista, ettei VPN ole päällä. VPN ottaa DNS:n haltuunsa ja ohittaa tämän asetuksen kertomatta siitä.
 Haittapuoli: se on kytkin asetuksissa, joten saat sen pois noin minuutissa. Sekin on paljon, sillä useimmat retkahdukset ovat äkillisiä ja minuutin kitka pysäyttää monta niistä. Muuri se ei ole. Siksi on seuraavat vaiheet.
 
@@ -10042,7 +10042,7 @@ Tee tämä kohta kunnolla: aseta Ruutuajalle pääsykoodi, jota et itse tiedä. 
 Tämän tavan useimmat ohjeet ohittavat, ja se on vahvin, joka toimii itse puhelimessa. Jokaisen sovelluksen ja selaimen on haettava sivuston nimi ennen kuin se voi yhdistää. Jos haku ei onnistu, yhteyttä ei synny. Laajennuksia tai selainkohtaisia asetuksia ei tarvita, ja se toimii myös mobiiliverkossa.
 iOS antaa sovelluksen tai profiilin asentaa salatun DNS:n (DoH), joka koskee koko laitetta. Kun se osoittaa nimipalvelimeen, joka suodattaa rahapelit, vedonlyönti-, kasino- ja automaattisivustot lakkaavat avautumasta. Se ei kysy, onko sivustolla lupa Suomessa, ja siksi se on meillä juuri nyt tärkeämpi kuin maissa, joissa on kansallinen pelikieltorekisteri.
 Ilmaisia ja maksullisia vaihtoehtoja, jotka suodattavat rahapelit:
-- DNS4EU:n lapsia suojaava palvelin: ilmainen, tarkoitettu EU:ssa asuville. Se estää rahapelien lisäksi aikuisviihteen, väkivallan ja huumeet.
+- DNS4EU:n lapsia suojaava palvelin: ilmainen, tarkoitettu EU:ssa asuville. Se estää rahapelien lisäksi aikuisviihteen, väkivallan ja huumeet, mutta myös monia auttavia sivustoja, esimerkiksi Peluurin.
 - NextDNS: ilmainen taso kohtuulliseen käyttöön, kytkettävä rahapelilista ja suuri valikoima yhteisön listoja.
 - Control D: sama ajatus, suodatus luokittain, ilmainen taso.
 - Estosovellus, joka asentaa profiilin puolestasi, esimerkiksi Silex. Se ottaa käyttöön salatun DNS-kilven ja yhdistää julkiset rahapelilistat, joten et ylläpidä listaa itse.

@@ -57,7 +57,7 @@ iOS antaa sovelluksen tai profiilin asentaa salatun DNS:n (DoH), joka koskee kok
 
 Ilmaisia ja maksullisia vaihtoehtoja, jotka suodattavat rahapelit:
 
-- **DNS4EU:n lapsia suojaava palvelin**: ilmainen, tarkoitettu EU:ssa asuville. Se estää rahapelien lisäksi aikuisviihteen, väkivallan ja huumeet.
+- **DNS4EU:n lapsia suojaava palvelin**: ilmainen, tarkoitettu EU:ssa asuville. Se estää rahapelien lisäksi aikuisviihteen, väkivallan ja huumeet, mutta myös monia auttavia sivustoja, esimerkiksi Peluurin.
 - **NextDNS**: ilmainen taso kohtuulliseen käyttöön, kytkettävä rahapelilista ja suuri valikoima yhteisön listoja.
 - **Control D**: sama ajatus, suodatus luokittain, ilmainen taso.
 - **Estosovellus, joka asentaa profiilin puolestasi**, esimerkiksi [Silex](https://trysilex.com/fi/). Se ottaa käyttöön salatun DNS-kilven ja yhdistää julkiset rahapelilistat, joten et ylläpidä listaa itse.

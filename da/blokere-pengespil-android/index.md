@@ -26,7 +26,7 @@ Tjenester, der filtrerer pengespil:
 
 **Bruger du stadig `family.dns.mullvad.net`?** Den blev tidligere anbefalet her på siden. Mullvad lukkede tjenesten den 2. november 2026, og en telefon, der stadig er sat til den, kan ikke åbne nogen hjemmesider. Skift til en af adresserne ovenfor. Har du brug for at få internettet tilbage først, så vælg **Automatisk** i samme menu.
 
-Vi prøvede DNS4EU's adresse den 29. december 2026. Den blokerede alle de 20 spilsider, vi testede.
+Vi prøvede DNS4EU's adresse den 29. december 2026. Den blokerede alle de 20 spilsider, vi testede. **Den blokerede også 18 af 27 sider, der hjælper folk med at stoppe**, blandt andet ludomani.dk, Gamblers Anonymous, Gamban og BetBlocker. Gem nummeret på den hjælpelinje, du bruger, og hent det, du skal bruge, før du slår den til.
 
 **Test det.** Åbn en browser, du normalt ikke bruger, og prøv en spilside, du faktisk har brugt. Den skal slet ikke kunne indlæses, ikke bare se mærkelig ud. Kan den det, så tjek, om en VPN er slået til. En VPN overtager DNS og tilsidesætter indstillingen, uden at du får besked.
 

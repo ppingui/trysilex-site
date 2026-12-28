@@ -55,7 +55,7 @@ iOS lets an app or a configuration profile install an encrypted-DNS (DoH) settin
 
 Free and paid options that filter gambling:
 
-- **DNS4EU's child-protection resolver**: free, meant for people in the EU. It blocks gambling along with adult content, violence and drugs.
+- **DNS4EU's child-protection resolver**: free, meant for people in the EU. It blocks gambling along with adult content, violence and drugs, but also many sites that help people stop, such as Gamblers Anonymous and GamCare.
 - **NextDNS**: free tier for moderate query volumes, with a gambling blocklist you switch on plus a large catalogue of community lists.
 - **Control D**: similar idea, category filtering, free tier available.
 - **A blocker app that installs the profile for you**, including [Silex](https://trysilex.com/), which sets up an encrypted-DNS shield and merges public gambling-domain lists so you never maintain one by hand.

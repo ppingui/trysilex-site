@@ -47,7 +47,7 @@ Die Menüs von iOS 27 haben wir am 25. November 2026 unter iOS 27.1 in Apples Si
 
 Diese Methode überspringen fast alle Ratgeber, dabei ist sie die stärkste, die auf dem Handy selbst läuft. Jede App und jeder Browser muss einen Domainnamen auflösen, bevor er sich verbindet; scheitert die Auflösung, lädt die Seite nicht. Keine Erweiterung, keine Einstellung pro Browser – und auch im Mobilfunknetz.
 
-Das iPhone erlaubt einer App oder einem Konfigurationsprofil, ein verschlüsseltes DNS fürs ganze Gerät einzurichten. Zeigt es auf einen Dienst, der Glücksspiel filtert, lädt keine Wett-, Casino- oder Slot-Seite mehr – auch keine ohne deutsche Lizenz. Optionen: der Kinderschutz-Resolver von DNS4EU (kostenlos, für Menschen in der EU, filtert auch Glücksspiel), NextDNS (Glücksspiel-Liste zum Einschalten) oder eine App, die das für dich einrichtet, wie [Silex](https://trysilex.com/de/mit-dem-gluecksspiel-aufhoeren/).
+Das iPhone erlaubt einer App oder einem Konfigurationsprofil, ein verschlüsseltes DNS fürs ganze Gerät einzurichten. Zeigt es auf einen Dienst, der Glücksspiel filtert, lädt keine Wett-, Casino- oder Slot-Seite mehr – auch keine ohne deutsche Lizenz. Optionen: der Kinderschutz-Resolver von DNS4EU (kostenlos, für Menschen in der EU, filtert auch Glücksspiel, sperrt aber auch viele Hilfeseiten wie check-dein-spiel.de), NextDNS (Glücksspiel-Liste zum Einschalten) oder eine App, die das für dich einrichtet, wie [Silex](https://trysilex.com/de/mit-dem-gluecksspiel-aufhoeren/).
 
 Prüf es: Unter Einstellungen → Allgemein → VPN, DNS & Geräteverwaltung sollte deine DNS-Konfiguration ausgewählt sein, und eine Glücksspielseite sollte nicht laden.
 

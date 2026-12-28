@@ -26,7 +26,7 @@ Resolvers that filter gambling:
 
 **Still using `family.dns.mullvad.net`?** This page used to recommend it. Mullvad closed that service on 2 November 2026, and a phone still set to it can't open any site. Replace it with one of the addresses above. If you need your internet back first, choose **Automatic** in the same menu.
 
-We tried DNS4EU's address on 29 December 2026. It blocked all 20 gambling sites we tested.
+We tried DNS4EU's address on 29 December 2026. It blocked all 20 gambling sites we tested. **It also blocked 18 of 27 sites that help people stop**, among them Gamblers Anonymous, GamCare, GAMSTOP, Gamban and BetBlocker. Save the phone number of any helpline you use, and finish any self-exclusion sign-up, before you turn it on.
 
 **Test it.** Open a browser you don't normally use and try a gambling site you actually used. It should fail to load, not just look odd. If it loads, check that a VPN isn't active. A VPN takes over DNS and silently overrides this setting.
 

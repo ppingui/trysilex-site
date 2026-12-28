@@ -55,7 +55,7 @@ iOS låter en app eller en konfigurationsprofil installera en inställning för 
 
 Gratis och betalda alternativ som filtrerar spel om pengar:
 
-- **DNS4EU:s variant med barnskydd**: gratis, för personer i EU. Den blockerar spel om pengar tillsammans med vuxeninnehåll, våld och droger.
+- **DNS4EU:s variant med barnskydd**: gratis, för personer i EU. Den blockerar spel om pengar tillsammans med vuxeninnehåll, våld och droger, men också många hjälpsajter, till exempel Stödlinjen och Spelpaus.
 - **NextDNS**: gratisnivå som räcker för måttlig användning, med en blockeringslista för spel som du slår på plus en stor katalog med listor från andra användare.
 - **Control D**: samma idé, filtrering per kategori, gratisnivå finns.
 - **En blockerare som installerar profilen åt dig**, till exempel [Silex](https://trysilex.com/sv/), som ställer in en krypterad DNS-sköld och slår ihop öppna listor med speldomäner så att du slipper sköta någon själv.

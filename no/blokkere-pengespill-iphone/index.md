@@ -55,7 +55,7 @@ iOS lar en app eller en konfigurasjonsprofil installere en innstilling for krypt
 Gratis og betalte valg som filtrerer pengespill:
 
 - **Gamban**: **gratis i Norge**. Du får lisensen av Hjelpelinjen på [800 800 40](tel:80080040) (hverdager 09.00–18.00, chat 11.00–15.00), Spillavhengighet Norge på [477 00 200](tel:47700200) (hverdager 10–15), Norsk Tipping på [62 50 77 70](tel:62507770) eller Rikstoto på [ansvarligspill@rikstoto.no](mailto:ansvarligspill@rikstoto.no). En ferdig app i stedet for en profil du setter opp selv, og den dekker pc-en også.
-- **DNS4EUs variant med barnebeskyttelse**: gratis, laget for folk i EU. Den blokkerer pengespill sammen med innhold for voksne, vold og narkotika.
+- **DNS4EUs variant med barnebeskyttelse**: gratis, laget for folk i EU. Den blokkerer pengespill sammen med innhold for voksne, vold og narkotika, men også mange hjelpesider, for eksempel Gamblers Anonymous.
 - **NextDNS**: et gratisnivå for moderat bruk, med en blokkeringsliste for pengespill du slår på, pluss en stor katalog med lister fra andre brukere.
 - **Control D**: samme idé, filtrering etter kategori, gratisnivå finnes.
 - **En blokkeringsapp som installerer profilen for deg**, for eksempel [Silex](https://trysilex.com/no/), som setter opp et kryptert DNS-skjold og slår sammen åpne lister med spilldomener, så du slipper å holde noen ved like selv.
