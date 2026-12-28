@@ -2,9 +2,9 @@
 
 # Näin estät rahapelit Androidissa
 
-Kirjoittanut [Kyrylo Lozovyi](https://trysilex.com/fi/tietoa-silexista/) · 25. marraskuuta 2026
+Kirjoittanut [Kyrylo Lozovyi](https://trysilex.com/fi/tietoa-silexista/) · 25. marraskuuta 2026 · Päivitetty 29. joulukuuta 2026
 
-**Lyhyesti:** Androidissa on puhelinten paras ilmainen rahapeliesto, eikä juuri kukaan käytä sitä: **Asetukset → Verkko ja internet → Yksityinen DNS → Yksityisen DNS-tarjoajan isäntänimi**, ja siihen suodattava nimipalvelin, esimerkiksi `family.dns.mullvad.net`. Se kattaa kaikki sovellukset ja selaimet, Wi-Fissä ja mobiiliverkossa, parissa minuutissa ja ilmaiseksi. Lisää sen päälle **PIN-koodi, jonka joku toinen valitsee** (lapsilukko Android 17:ssä, sitä vanhemmissa sovellusrajoitusten PIN-koodi), **maksujen esto** ja **pelikielto**.
+**Lyhyesti:** Androidissa on puhelinten paras ilmainen rahapeliesto, eikä juuri kukaan käytä sitä: **Asetukset → Verkko ja internet → Yksityinen DNS → Yksityisen DNS-tarjoajan isäntänimi**, ja siihen suodattava nimipalvelin, esimerkiksi `child.joindns4.eu`. Se kattaa kaikki sovellukset ja selaimet, Wi-Fissä ja mobiiliverkossa, parissa minuutissa ja ilmaiseksi. Lisää sen päälle **PIN-koodi, jonka joku toinen valitsee** (lapsilukko Android 17:ssä, sitä vanhemmissa sovellusrajoitusten PIN-koodi), **maksujen esto** ja **pelikielto**.
 
 **Suoraan sanottuna:** Silex on nyt myös Androidissa, mutta et tarvitse sitä mihinkään tällä sivulla. Nämä ovat asetukset, jotka antaisimme ystävälle, jolla on Android, ja puhelimen oma ilmainen keino on parempi kuin useimmat maksulliset sovellukset.
 
@@ -21,8 +21,12 @@ Nimipalvelimia, jotka suodattavat rahapelit:
 
 | Isäntänimi | Mitä se suodattaa | Hinta |
 |---|---|---|
-| `family.dns.mullvad.net` | Rahapelit, aikuisviihteen, mainokset ja seuraimet | Ilmainen, ei tiliä, julkinen käytäntö olla tallentamatta lokeja |
+| `child.joindns4.eu` | Rahapelit, aikuisviihteen, väkivallan, huumeet ja vaaralliset sivustot | Ilmainen, ei tiliä. DNS4EU:n palvelu, tarkoitettu EU:ssa asuville |
 | `<oma-tunnus>.dns.nextdns.io` | Sen, minkä kytket päälle (rahapelit ovat yksi valmis luokka) | Ilmainen taso, vaatii tilin, antaa lokit ja säädöt |
+
+**Onko puhelimessasi yhä `family.dns.mullvad.net`?** Tämä sivu suositteli sitä aiemmin. Mullvad sulki palvelun 2. marraskuuta 2026, eikä puhelin, jossa se on yhä asetettuna, avaa mitään sivustoja. Vaihda tilalle jokin yllä olevista osoitteista. Jos tarvitset netin ensin takaisin, valitse samasta valikosta **Automaattinen**.
+
+Kokeilimme DNS4EU:n osoitetta 29. joulukuuta 2026. Se esti kaikki 20 testaamaamme rahapelisivustoa.
 
 **Kokeile.** Avaa selain, jota et yleensä käytä, ja mene rahapelisivustolle, jolla olet oikeasti pelannut. Sen ei pitäisi latautua ollenkaan. Jos se latautuu, tarkista, ettei VPN ole päällä. VPN ottaa DNS:n haltuunsa ja ohittaa tämän asetuksen kertomatta siitä.
 

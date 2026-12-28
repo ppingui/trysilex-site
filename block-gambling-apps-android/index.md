@@ -2,9 +2,9 @@
 
 # How to block gambling on Android
 
-By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated November 25, 2026
+By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated December 29, 2026
 
-**Short answer:** Android has the best free gambling block of any phone platform and almost nobody uses it: **Settings → Network & internet → Private DNS → Private DNS provider hostname**, set to a filtering resolver such as `family.dns.mullvad.net`. That covers every app and every browser, on Wi-Fi and mobile data, in about two minutes, at no cost. Then layer a **PIN someone else keeps** (parental controls on Android 17, an app-limits PIN before that), a **bank gambling block**, and **self-exclusion**.
+**Short answer:** Android has the best free gambling block of any phone platform and almost nobody uses it: **Settings → Network & internet → Private DNS → Private DNS provider hostname**, set to a filtering resolver such as `child.joindns4.eu`. That covers every app and every browser, on Wi-Fi and mobile data, in about two minutes, at no cost. Then layer a **PIN someone else keeps** (parental controls on Android 17, an app-limits PIN before that), a **bank gambling block**, and **self-exclusion**.
 
 **Straight answer first:** Silex is on Android now, but you don't need it for anything on this page. It's the setup we'd give a friend on Android, and the free built-in option is better than most of the paid apps.
 
@@ -21,8 +21,12 @@ Resolvers that filter gambling:
 
 | Hostname | What it filters | Cost |
 |---|---|---|
-| `family.dns.mullvad.net` | Gambling, adult content, ads and trackers | Free, no account, published no-logging policy |
+| `child.joindns4.eu` | Gambling, adult content, violence, drugs and dangerous sites | Free, no account. Run by DNS4EU, meant for people in the EU |
 | `<your-id>.dns.nextdns.io` | Whatever you switch on (gambling is a one-tap category) | Free tier, account needed, gives you logs and control |
+
+**Still using `family.dns.mullvad.net`?** This page used to recommend it. Mullvad closed that service on 2 November 2026, and a phone still set to it can't open any site. Replace it with one of the addresses above. If you need your internet back first, choose **Automatic** in the same menu.
+
+We tried DNS4EU's address on 29 December 2026. It blocked all 20 gambling sites we tested.
 
 **Test it.** Open a browser you don't normally use and try a gambling site you actually used. It should fail to load, not just look odd. If it loads, check that a VPN isn't active. A VPN takes over DNS and silently overrides this setting.
 

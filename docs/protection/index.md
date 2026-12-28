@@ -6,7 +6,7 @@ The Protect tab shows five layers as a ring, *N/5 layers*. Two are switched on i
 
 ## 1. System-wide DNS shield
 
-The shield is the single biggest layer. It installs an encrypted-DNS (DNS over HTTPS) setting so that gambling domains fail to load in every app and browser on the phone, not just Safari. Lookups are answered by Mullvad's family DNS resolver, under Mullvad's no-logging policy; Silex is not in that path and never sees your browsing. Besides gambling, the family resolver also filters ads, trackers, malware and adult sites.
+The shield is the single biggest layer. It installs an encrypted-DNS (DNS over HTTPS) setting so that gambling domains fail to load in every app and browser on the phone, not just Safari. Lookups are answered by our own server, which keeps no record of them. It blocks gambling sites only, not ads or adult sites.
 
 1. In Silex, open **Protect** and tap the DNS shield (or the *Turn on your shield* tip near the end of Day 1).
 2. Approve the iOS dialog that asks to add a DNS configuration.

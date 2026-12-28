@@ -2,9 +2,9 @@
 
 # Slik blokkerer du pengespill på Android
 
-Av [Kyrylo Lozovyi](https://trysilex.com/no/om-silex/) · 25. november 2026
+Av [Kyrylo Lozovyi](https://trysilex.com/no/om-silex/) · 25. november 2026 · Oppdatert 29. desember 2026
 
-**Kort svar:** Android har den beste gratis sperren mot pengespill av alle mobiler, og nesten ingen bruker den: **Innstillinger → Nettverk og internett → Privat DNS → Vertsnavn for privat DNS-leverandør**, med en tjeneste som filtrerer pengespill, for eksempel `family.dns.mullvad.net`. Det dekker alle apper og nettlesere, på wifi og mobildata, på omtrent to minutter og helt gratis. Legg så til **Gamban, som er gratis i Norge**, la **noen andre sette PIN-koden for appgrenser**, og ta de to lagene som ikke ligger på telefonen: **banken** og **utestenging**.
+**Kort svar:** Android har den beste gratis sperren mot pengespill av alle mobiler, og nesten ingen bruker den: **Innstillinger → Nettverk og internett → Privat DNS → Vertsnavn for privat DNS-leverandør**, med en tjeneste som filtrerer pengespill, for eksempel `child.joindns4.eu`. Det dekker alle apper og nettlesere, på wifi og mobildata, på omtrent to minutter og helt gratis. Legg så til **Gamban, som er gratis i Norge**, la **noen andre sette PIN-koden for appgrenser**, og ta de to lagene som ikke ligger på telefonen: **banken** og **utestenging**.
 
 **Det ærlige svaret først:** Silex finnes på Android nå, men du trenger den ikke til noe på denne siden. Dette er oppsettet vi ville gitt en venn med Android, og gratisvalget som allerede ligger i telefonen, er bedre enn de fleste betalappene.
 
@@ -21,8 +21,12 @@ Tjenester som filtrerer pengespill:
 
 | Vertsnavn | Hva det filtrerer | Pris |
 |---|---|---|
-| `family.dns.mullvad.net` | Pengespill, innhold for voksne, reklame og sporing | Gratis, ingen konto, publisert policy om at ingenting logges |
+| `child.joindns4.eu` | Pengespill, innhold for voksne, vold, narkotika og farlige nettsteder | Gratis, ingen konto. Drives av DNS4EU og er laget for folk i EU |
 | `<din-id>.dns.nextdns.io` | Det du velger selv (pengespill er en egen kategori, ett trykk) | Gratisnivå, krever konto, gir deg logg og kontroll |
+
+**Bruker du fortsatt `family.dns.mullvad.net`?** Denne siden anbefalte den tidligere. Mullvad stengte tjenesten 2. november 2026, og en telefon som fortsatt er satt til den, får ikke åpnet noen nettsteder. Bytt til en av adressene over. Trenger du nettet tilbake først, velger du **Automatisk** i samme meny.
+
+Vi prøvde adressen til DNS4EU 29. desember 2026. Den blokkerte alle de 20 spillsidene vi testet.
 
 **Test det.** Åpne en nettleser du ikke pleier å bruke, og prøv en spillside du faktisk har brukt. Den skal ikke laste i det hele tatt, ikke bare se rar ut. Laster den, sjekk at ingen VPN er på. En VPN tar over DNS og overstyrer denne innstillingen uten å si fra.
 

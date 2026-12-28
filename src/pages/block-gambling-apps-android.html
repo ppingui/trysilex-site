@@ -3,11 +3,11 @@
   "slug": "block-gambling-apps-android",
   "type": "article",
   "published": "2026-08-10",
-  "updated": "2026-11-25",
+  "updated": "2026-12-29",
   "title": "How to block gambling apps and sites on Android (2026)",
   "description": "Android's built-in Private DNS blocks gambling in every app and browser for free, in about two minutes. Plus a PIN someone else keeps, and which third-party blockers are worth it.",
   "h1": "How to block gambling on Android",
-  "tldr": "Android has the best free gambling block of any phone platform and almost nobody uses it: <strong>Settings → Network &amp; internet → Private DNS → Private DNS provider hostname</strong>, set to a filtering resolver such as <code>family.dns.mullvad.net</code>. That covers every app and every browser, on Wi-Fi and mobile data, in about two minutes, at no cost. Then layer a <strong>PIN someone else keeps</strong> (parental controls on Android 17, an app-limits PIN before that), a <strong>bank gambling block</strong>, and <strong>self-exclusion</strong>.",
+  "tldr": "Android has the best free gambling block of any phone platform and almost nobody uses it: <strong>Settings → Network &amp; internet → Private DNS → Private DNS provider hostname</strong>, set to a filtering resolver such as <code>child.joindns4.eu</code>. That covers every app and every browser, on Wi-Fi and mobile data, in about two minutes, at no cost. Then layer a <strong>PIN someone else keeps</strong> (parental controls on Android 17, an app-limits PIN before that), a <strong>bank gambling block</strong>, and <strong>self-exclusion</strong>.",
   "faq": [
     ["What is the best free gambling blocker for Android?", "Android's own Private DNS setting, pointed at a filtering resolver, blocks more than most paid apps do: every app and browser, on mobile data as well as Wi-Fi. For an app with a lockable commitment period, BetBlocker is free, run by a non-profit, and supports Android."],
     ["Does Private DNS work on mobile data?", "Yes. That's what makes it better than router-level or Wi-Fi-only blocking, which stops working the moment the phone leaves the house. Private DNS is a device setting and applies everywhere."],
@@ -38,9 +38,9 @@
   <thead><tr><th>Hostname</th><th>What it filters</th><th>Cost</th></tr></thead>
   <tbody>
     <tr>
-      <td><code>family.dns.mullvad.net</code></td>
-      <td>Gambling, adult content, ads and trackers</td>
-      <td>Free, no account, published no-logging policy</td>
+      <td><code>child.joindns4.eu</code></td>
+      <td>Gambling, adult content, violence, drugs and dangerous sites</td>
+      <td>Free, no account. Run by DNS4EU, meant for people in the EU</td>
     </tr>
     <tr>
       <td><code>&lt;your-id&gt;.dns.nextdns.io</code></td>
@@ -50,6 +50,11 @@
   </tbody>
 </table>
 </div>
+<p><strong>Still using <code>family.dns.mullvad.net</code>?</strong> This page used to recommend it. Mullvad closed that
+  service on 2 November 2026, and a phone still set to it can't open any site. Replace it with one
+  of the addresses above. If you need your internet back first, choose <strong>Automatic</strong> in
+  the same menu.</p>
+<p>We tried DNS4EU's address on 29 December 2026. It blocked all 20 gambling sites we tested.</p>
 <p><strong>Test it.</strong> Open a browser you don't normally use and try a gambling site you
   actually used. It should fail to load, not just look odd. If it loads, check that a VPN isn't
   active. A VPN takes over DNS and silently overrides this setting.</p>

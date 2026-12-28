@@ -2,9 +2,9 @@
 
 # Så blockerar du spel om pengar på Android
 
-Av [Kyrylo Lozovyi](https://trysilex.com/sv/om-silex/) · 25 november 2026
+Av [Kyrylo Lozovyi](https://trysilex.com/sv/om-silex/) · 25 november 2026 · Uppdaterad 29 december 2026
 
-**Kort svar:** Android har den bästa inbyggda gratisspärren mot spel av alla telefoner, och nästan ingen använder den: **Inställningar → Nätverk och internet → Privat DNS → Värdnamn för privat DNS-leverantör**, inställt på en filtrerande tjänst som `family.dns.mullvad.net`. Det täcker alla appar och webbläsare, både på wifi och i mobilnätet, på ungefär två minuter och utan kostnad. Lägg sedan på en **pinkod för föräldrakontroller** som någon annan väljer (Android 17 och senare), en **spärr hos banken** och **Spelpaus**.
+**Kort svar:** Android har den bästa inbyggda gratisspärren mot spel av alla telefoner, och nästan ingen använder den: **Inställningar → Nätverk och internet → Privat DNS → Värdnamn för privat DNS-leverantör**, inställt på en filtrerande tjänst som `child.joindns4.eu`. Det täcker alla appar och webbläsare, både på wifi och i mobilnätet, på ungefär två minuter och utan kostnad. Lägg sedan på en **pinkod för föräldrakontroller** som någon annan väljer (Android 17 och senare), en **spärr hos banken** och **Spelpaus**.
 
 **Rakt svar först:** Silex finns på Android nu, men du behöver inte appen till något på den här sidan. Det här är vad vi skulle rekommendera en vän med Android, och det inbyggda gratisalternativet är bättre än de flesta betalapparna.
 
@@ -21,8 +21,12 @@ Tjänster som filtrerar spel om pengar:
 
 | Värdnamn | Vad den filtrerar | Kostnad |
 |---|---|---|
-| `family.dns.mullvad.net` | Spel om pengar, vuxeninnehåll, annonser och spårare | Gratis, inget konto, publicerad policy om att inget loggas |
+| `child.joindns4.eu` | Spel om pengar, vuxeninnehåll, våld, droger och farliga sajter | Gratis, inget konto. Drivs av DNS4EU och är till för personer i EU |
 | `<ditt-id>.dns.nextdns.io` | Det du själv slår på (spel om pengar är en kategori med ett tryck) | Gratisnivå, kräver konto, ger dig loggar och kontroll |
+
+**Använder du fortfarande `family.dns.mullvad.net`?** Den rekommenderades tidigare här på sidan. Mullvad stängde tjänsten den 2 november 2026, och en telefon som fortfarande är inställd på den kan inte öppna några sajter. Byt till en av adresserna ovan. Behöver du få tillbaka internet först, välj **Automatiskt** i samma meny.
+
+Vi provade DNS4EU:s adress den 29 december 2026. Den blockerade alla 20 spelsajter vi testade.
 
 **Testa att det fungerar.** Öppna en webbläsare du inte brukar använda och försök gå till en spelsajt som du faktiskt har använt. Den ska inte ladda alls, inte bara se konstig ut. Laddar den, kolla att ingen VPN är på. En VPN tar över DNS och kör tyst över den här inställningen.
 

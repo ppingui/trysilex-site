@@ -4,10 +4,11 @@
   "en": "block-gambling-apps-android",
   "type": "article",
   "published": "2026-11-25",
+  "updated": "2026-12-29",
   "title": "Blokér pengespil på Android: apps og hjemmesider (2026)",
   "description": "Androids indbyggede Privat DNS blokerer pengespil i alle apps og browsere, gratis og på to minutter. Plus spærringer med låst periode og hvad der ikke holder.",
   "h1": "Sådan blokerer du pengespil på Android",
-  "tldr": "Android har den bedste gratis spærring mod pengespil af alle telefoner, og næsten ingen bruger den: <strong>Indstillinger → Netværk og internet → Privat DNS → Hostname for privat DNS-udbyder</strong>, sat til en filtrerende tjeneste som <code>family.dns.mullvad.net</code>. Det dækker alle apps og browsere, både på wi-fi og mobildata, på cirka to minutter og helt gratis. Læg derefter en <strong>blokering med låst periode</strong> oveni, en <strong>spærring på pengene</strong> og <strong>ROFUS</strong>.",
+  "tldr": "Android har den bedste gratis spærring mod pengespil af alle telefoner, og næsten ingen bruger den: <strong>Indstillinger → Netværk og internet → Privat DNS → Hostname for privat DNS-udbyder</strong>, sat til en filtrerende tjeneste som <code>child.joindns4.eu</code>. Det dækker alle apps og browsere, både på wi-fi og mobildata, på cirka to minutter og helt gratis. Læg derefter en <strong>blokering med låst periode</strong> oveni, en <strong>spærring på pengene</strong> og <strong>ROFUS</strong>.",
   "faq": [
     ["Hvad er den bedste gratis blokering af pengespil til Android?", "Androids egen indstilling Privat DNS, peget mod en filtrerende tjeneste. Den blokerer mere end de fleste apps, der koster penge: alle apps og browsere, på mobildata såvel som på wi-fi. Vil du have en app, hvor du kan låse en periode, er BetBlocker gratis, drives af en nonprofitorganisation og virker på Android. Den findes dog ikke på dansk."],
     ["Virker Privat DNS på mobildata?", "Ja. Det er derfor, den er bedre end en spærring i routeren eller på wi-fi, som holder op med at virke, i samme øjeblik telefonen forlader huset. Privat DNS er en indstilling i telefonen og gælder overalt."],
@@ -38,9 +39,9 @@
   <thead><tr><th>Hostnavn</th><th>Det filtrerer den</th><th>Pris</th></tr></thead>
   <tbody>
     <tr>
-      <td><code>family.dns.mullvad.net</code></td>
-      <td>Pengespil, voksenindhold, reklamer og sporing</td>
-      <td>Gratis, ingen konto, offentliggjort politik om ikke at logge</td>
+      <td><code>child.joindns4.eu</code></td>
+      <td>Pengespil, voksenindhold, vold, stoffer og farlige sider</td>
+      <td>Gratis, ingen konto. Drives af DNS4EU og er lavet til folk i EU</td>
     </tr>
     <tr>
       <td><code>&lt;dit-id&gt;.dns.nextdns.io</code></td>
@@ -50,6 +51,11 @@
   </tbody>
 </table>
 </div>
+<p><strong>Bruger du stadig <code>family.dns.mullvad.net</code>?</strong> Den blev tidligere anbefalet her på siden. Mullvad
+  lukkede tjenesten den 2. november 2026, og en telefon, der stadig er sat til den, kan ikke åbne nogen
+  hjemmesider. Skift til en af adresserne ovenfor. Har du brug for at få internettet tilbage først, så
+  vælg <strong>Automatisk</strong> i samme menu.</p>
+<p>Vi prøvede DNS4EU's adresse den 29. december 2026. Den blokerede alle de 20 spilsider, vi testede.</p>
 <p><strong>Test det.</strong> Åbn en browser, du normalt ikke bruger, og prøv en spilside, du faktisk har
   brugt. Den skal slet ikke kunne indlæses, ikke bare se mærkelig ud. Kan den det, så tjek, om en VPN er
   slået til. En VPN overtager DNS og tilsidesætter indstillingen, uden at du får besked.</p>

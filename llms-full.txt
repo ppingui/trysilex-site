@@ -289,9 +289,9 @@ A: Layering different kinds helps: a DNS-level blocker plus a bank block plus se
 URL: https://trysilex.com/block-gambling-apps-android/
 Language: en
 Description: Android's built-in Private DNS blocks gambling in every app and browser for free, in about two minutes. Plus a PIN someone else keeps, and which third-party blockers are worth it.
-Published: 2026-08-10 · Updated: 2026-11-25
+Published: 2026-08-10 · Updated: 2026-12-29
 
-Short answer: Android has the best free gambling block of any phone platform and almost nobody uses it: Settings → Network & internet → Private DNS → Private DNS provider hostname, set to a filtering resolver such as family.dns.mullvad.net. That covers every app and every browser, on Wi-Fi and mobile data, in about two minutes, at no cost. Then layer a PIN someone else keeps (parental controls on Android 17, an app-limits PIN before that), a bank gambling block, and self-exclusion.
+Short answer: Android has the best free gambling block of any phone platform and almost nobody uses it: Settings → Network & internet → Private DNS → Private DNS provider hostname, set to a filtering resolver such as child.joindns4.eu. That covers every app and every browser, on Wi-Fi and mobile data, in about two minutes, at no cost. Then layer a PIN someone else keeps (parental controls on Android 17, an app-limits PIN before that), a bank gambling block, and self-exclusion.
 
 Straight answer first: Silex is on Android now, but you don't need it for anything on this page. It's the setup we'd give a friend on Android, and the free built-in option is better than most of the paid apps.
 
@@ -304,9 +304,11 @@ Android has supported encrypted DNS system-wide since Android 9. Point it at a r
 
 Resolvers that filter gambling:
 Hostname | What it filters | Cost
-family.dns.mullvad.net | Gambling, adult content, ads and trackers | Free, no account, published no-logging policy
+child.joindns4.eu | Gambling, adult content, violence, drugs and dangerous sites | Free, no account. Run by DNS4EU, meant for people in the EU
 <your-id>.dns.nextdns.io | Whatever you switch on (gambling is a one-tap category) | Free tier, account needed, gives you logs and control
 
+Still using family.dns.mullvad.net? This page used to recommend it. Mullvad closed that service on 2 November 2026, and a phone still set to it can't open any site. Replace it with one of the addresses above. If you need your internet back first, choose Automatic in the same menu.
+We tried DNS4EU's address on 29 December 2026. It blocked all 20 gambling sites we tested.
 Test it. Open a browser you don't normally use and try a gambling site you actually used. It should fail to load, not just look odd. If it loads, check that a VPN isn't active. A VPN takes over DNS and silently overrides this setting.
 The catch: it's a Settings toggle, so you can undo it in about a minute. That's still meaningful (most relapses are impulsive and a minute of friction stops a lot of them), but it is not a wall. Which is what the next steps are for.
 
@@ -644,10 +646,10 @@ Silex has no accounts and no server of its own that stores anything about you. T
 - Subscriptions (RevenueCat). Purchase receipts and an anonymous app user ID, so your subscription works and can be restored. It also receives Apple's anonymous ad-attribution token, if one exists.
 - Anonymous usage (TelemetryDeck). Which screens and steps are used, with no names, answers or amounts. Turn it off in Settings with Share anonymous usage.
 - Ad measurement (AppsFlyer). That the app was installed, and whether a trial or purchase followed, so we can tell which ads are worth running. No advertising ID and nothing you write. From 22 November 2026, while we advertise on Facebook and Instagram, AppsFlyer passes the install and app-open record on to Meta so that Meta can count what its ads lead to; the privacy policy says exactly what is in it. The same Share anonymous usage switch turns all of this off.
-- DNS lookups, while the shield is on, go to Mullvad's DNS resolver under its no-logging policy. Silex never sees them.
+- DNS lookups, while the shield is on, go to our own server, which keeps no record of them.
 - Blocklist updates. Silex downloads the public gambling blocklist from a content-delivery network. Nothing about you is sent with the request.
 
-Silex sends nothing you write, and nothing about the sites you visit.
+Silex sends nothing you write. The names of sites you open reach us only while the shield is on, and we don't save them.
 
 ## Deleting your data
 - Delete the app. That removes everything on the phone.
@@ -751,7 +753,7 @@ Description: How Silex blocks gambling: the system-wide DNS shield, the Safari c
 The Protect tab shows five layers as a ring, N/5 layers. Two are switched on in the app and checked live against the system. Three happen outside the app, and you mark each one done yourself.
 
 ## 1. System-wide DNS shield
-The shield is the single biggest layer. It installs an encrypted-DNS (DNS over HTTPS) setting so that gambling domains fail to load in every app and browser on the phone, not just Safari. Lookups are answered by Mullvad's family DNS resolver, under Mullvad's no-logging policy; Silex is not in that path and never sees your browsing. Besides gambling, the family resolver also filters ads, trackers, malware and adult sites.
+The shield is the single biggest layer. It installs an encrypted-DNS (DNS over HTTPS) setting so that gambling domains fail to load in every app and browser on the phone, not just Safari. Lookups are answered by our own server, which keeps no record of them. It blocks gambling sites only, not ads or adult sites.
 - In Silex, open Protect and tap the DNS shield (or the Turn on your shield tip near the end of Day 1).
 - Approve the iOS dialog that asks to add a DNS configuration.
 - Open Settings › General › VPN, DNS & Device Management › DNS and select Silex Shield.
@@ -1635,9 +1637,9 @@ URL: https://trysilex.com/privacy/
 Language: en
 Description: Silex stores nothing about you on any server, holds no accounts, and cannot read anything you write in the app. The full GDPR and UK GDPR notice, including the few places data does leave your phone.
 
-Last updated: 14 December 2026. Canonical version of this notice; it replaces the Notion-hosted copy linked from older builds of the app.
+Last updated: 29 December 2026. Canonical version of this notice; it replaces the Notion-hosted copy linked from older builds of the app.
 Silex is built on one principle: your recovery is nobody's dataset.
-We store nothing about you on any server, hold no accounts, and have no way to read anything you write in this app. (The only code we run on servers is two optional tools that have nothing to do with the app: the Notion connector in §14 and Silex Help in §15. Neither keeps anything.) Two third parties do run servers that receive something: an analytics service is sent the names of the screens you reach, and an ad-measurement service is told that the app was installed and whether a trial or purchase followed. One switch in Settings stops both. This page explains exactly what that means — including the few places where data does leave your phone, because a privacy policy that only lists the reassuring parts is not a privacy policy.
+We store nothing about you on any server, hold no accounts, and have no way to read anything you write in this app. We do run a few servers. One group belongs to the app: if you turn on the DNS shield, your phone asks our server for the address of each site it opens, and we keep no record of it (section 2). The other two are optional tools outside the app: the Notion connector in §14 and Silex Help in §15. They keep nothing either. Two third parties do run servers that receive something: an analytics service is sent the names of the screens you reach, and an ad-measurement service is told that the app was installed and whether a trial or purchase followed. One switch in Settings stops both. This page explains exactly what that means — including the few places where data does leave your phone, because a privacy policy that only lists the reassuring parts is not a privacy policy.
 This notice is written to meet the EU General Data Protection Regulation (GDPR) and the UK GDPR. If you are in the EEA or the UK, the sections on legal bases, transfers and your rights apply to you in full.
 
 ## 1. What you enter stays on your device
@@ -1661,7 +1663,12 @@ While "Share anonymous usage" is on, RevenueCat also passes the fact and price o
 It never receives your journal, answers, streak or any recovery content. See Apple's privacy policy and RevenueCat's privacy policy.
 
 ### The DNS shield — only if you turn it on
-This installs an encrypted-DNS (DoH) configuration so gambling domains fail to resolve across your apps and browsers. While it is on, your device's DNS lookups are answered by Mullvad's public resolver under their no-logging policy. Advanced users may point it at their own NextDNS configuration instead. Mullvad or NextDNS act as independent controllers for those lookups under their own policies — we are not in that path and never see your browsing. Turning the shield off in iOS Settings ends this immediately.
+When you open a site, your phone first asks a DNS server for the site's address. The shield sends those questions, encrypted, to our own server at dns.trysilex.com. For gambling sites the server refuses to answer, so they don't load. This covers every app and browser on the phone, so while the shield is on, our server receives the name of every site and service your phone looks up. It does not receive the pages you open, what you type, or anything from Silex itself.
+What we keep: nothing about you. The server is set not to log questions or answers. To work faster it holds site addresses in memory for up to two days, without anything about who asked. That is a setting we chose, not something that would be impossible to change. If it ever changes, this page will say so before it happens.
+Who else is involved. The servers are rented from Fly.io, Inc. and stand in Frankfurt, Germany, and Tokyo, Japan. Your phone connects to Fly.io's network, which decrypts the question and passes it to our server. So Fly.io sees your IP address and handles the question on the way. On iPhone it also attaches your IP address to the request; our server ignores it and does not save it. Fly.io does not publish whether, or for how long, its network keeps connection data. The part of its log that we can see lists technical errors, and the entries we checked on 24 December 2026 held no visitor addresses and no site names. See Fly.io's privacy policy.
+To find an address, our server asks the name servers responsible for that site. They see our server, not you.
+If you used the shield before. Versions up to 1.8.3 on iPhone and 1.4.0 on Android sent these questions to Mullvad's public DNS service, which closed on 2 November 2026. When you open version 1.8.4 or later on iPhone, the app moves your shield to our server. Android doesn't let an app change this setting, so there the shield stays on the old address until you enter the new one yourself.
+Your choice. On iPhone you can enter your own NextDNS configuration instead. Then the questions go to NextDNS under its own policy, and not to us. On Android you can enter any other address in the same setting. Turning the shield off in your phone's settings (on Android: Private DNS) ends all of this immediately.
 
 ### Blocklist updates
 The app periodically downloads public gambling-domain lists from jsDelivr and GitHub. As with any file download, those servers can see the request and your IP address. The request carries no identifier and nothing about you or your recovery.
@@ -1721,11 +1728,11 @@ IP address visible to the blocklist CDN when the app downloads a list | Deliver 
 Event names, a hashed install-scoped identifier and TelemetryDeck's default device payload, while "Share anonymous usage" is on | See where people abandon onboarding, so the screens that lose them can be fixed, and show the running totals described above | Art. 6(1)(f) — legitimate interests (making the app work for the people it is meant for). Our assessment: no content, no advertising identifier, an identifier that cannot follow you between apps or survive deleting the app, and a switch in Settings that ends it. The switch is what carries the balancing test — an interest you can refuse in one tap is not one being asserted over you
 An AppsFlyer install identifier, AppsFlyer's default device payload, three event names and trial or purchase events, while "Share anonymous usage" is on | Know which of our ads lead to people actually using the app, so we stop paying for the ones that do not | Art. 6(1)(f) — legitimate interests (advertising a recovery app without wasting what funds it). Our assessment: no advertising identifier, no content, matching to ads only through Apple's aggregated campaign reports (apart from the Meta sharing in the next row), and the same switch in Settings that ends it
 From 22 November 2026, while we advertise on Meta: the install and app-open records, and from 14 December 2026 the purchase event, that AppsFlyer passes to Meta, with AppsFlyer's install identifier, IP address, device model and iOS version (section 2, "Meta ads") | Let Meta count the installs its ads lead to, which its iPhone install campaigns require, and aim those campaigns at people likely to buy rather than only to install | Art. 6(1)(f) — legitimate interests, and the weakest use of that basis in this table: the record goes to a company that can match it to an account. Our assessment rests on nothing you recorded being in it, on it running only while we advertise on Meta, and on the same switch ending it
-DNS lookups, while the shield is enabled | Block gambling domains device-wide | Art. 6(1)(a) — your consent, given by enabling the shield and approving the iOS dialog; withdrawable at any time by turning it off
+Names of the sites your phone looks up, and the IP address the request comes from, while the shield is on | Block gambling sites in every app | Art. 6(1)(a) and Art. 9(2)(a): your explicit consent, given by turning the shield on. On iPhone you approve the iOS dialog, on Android you enter our address in the phone's settings. You can withdraw it at any time by turning the shield off
 A line you choose to email us for publication | Show people who are just starting that others have been here | Art. 6(1)(a) and Art. 9(2)(a) — your explicit consent, given by switching on the agreement and sending the email; withdrawable at any time
 What you write in the app | Deliver the recovery programme to you on your own device | We do not receive it, so we carry out no processing to justify. To the extent it is processed at all, it is on your device under your control
 
-Special-category (health) data. What you record here reveals information about health and about a possible behavioural addiction, which is special-category data under Art. 9. That is exactly why the app is designed the way it is: that data never reaches us, so we never rely on an Art. 9 condition for it. The one exception is a line you choose to email us for publication: it can reveal the same thing, so for that we rely on your explicit consent under Art. 9(2)(a).
+Special-category (health) data. What you record here reveals information about health and about a possible behavioural addiction, which is special-category data under Art. 9. That is exactly why the app is designed the way it is: that data never reaches us, so we never rely on an Art. 9 condition for it. There are two exceptions, and for both we rely on your explicit consent under Art. 9(2)(a). One is a line you choose to email us for publication. The other is the DNS shield: the sites a phone looks up can say something about a person's health, and so can the fact that it uses this shield. We save neither, but our server handles them for a moment, and that counts.
 The harder question is the analytics, and we would rather work through it than wave it away. A signal reading funnel.question_04 carries no content — but Silex is a gambling-recovery app, and the Court of Justice has held that data which only indirectly reveals a special category is caught all the same (Case C-184/20, OT). So we do not claim these signals are innocuous by subject matter: "this install walked into Silex's onboarding" says something adjacent to health about whoever was holding the phone. What we rely on is the other half of Art. 9, which bites on data concerning an identified or identifiable natural person. The identifier attached to these signals is random, minted for a single install, salted and hashed on your device, then salted again with TelemetryDeck's own salt and rehashed on arrival — so no party to it, us included, can work back to a person or match it against anything else. On that basis we treat what reaches TelemetryDeck as outside Art. 9, while still treating it as pseudonymous personal data under Art. 6 and giving it a lawful basis and a working opt-out, because the more cautious of the two readings is the one worth being wrong in. A subscription receipt is unchanged: it does not reveal a health condition beyond the fact that you bought an app.
 What reaches AppsFlyer is weaker on that test and we treat it accordingly. Its identifier is random and scoped to this app, but it is not double-hashed, and it arrives together with a device model, an IP address and purchase events. We treat it as pseudonymous personal data, held by a processor under its data processing addendum (§4), on the Art. 6 basis in the table and with the same opt-out. It says "this install came to Silex and started a trial"; it does not say who you are, and it contains nothing you recorded in the app.
 This is the one paragraph here where competent lawyers can reasonably land in different places, and we would rather say so than let it read as settled.
@@ -1736,12 +1743,14 @@ TelemetryDeck is a German company (TelemetryDeck GmbH, Augsburg). It states that
 One thing we cannot give you, and it is why this entry is longer than RevenueCat's. TelemetryDeck offers no Art. 28 processor agreement. Its data processing terms are automatically part of its Terms of Service, so there is nothing to sign — but they state that it acts "neither as a processor within the meaning of Article 4(8) of the GDPR nor as a joint controller", and that Articles 26 and 28 do not apply, on the ground that what it receives is anonymous rather than personal data. We have not adopted that position: we treat the hashed install identifier as pseudonymous personal data, give it an Art. 6 basis and an opt-out regardless (§3), and describe TelemetryDeck as a processor in substance because that is what it is doing. The consequence you should know about is that the guarantees an Art. 28 contract would carry — documented instructions, audit rights, a contractual deletion obligation — are not available to us from this vendor, because it declines the role that creates them. Verified against TelemetryDeck's published privacy policy, data processing agreement and architecture & security pages on 17 August 2026.
 AppsFlyer is an Israeli company (AppsFlyer Ltd., Herzliya). Israel has a European Commission adequacy decision (2011/61/EU). AppsFlyer's data processing addendum names it the processor and us the controller, and its published sub-processor list gives its hosting providers as Amazon Web Services and Google Cloud, in the "EU/USA". For transfers outside adequate countries the addendum incorporates the Standard Contractual Clauses (Implementing Decision (EU) 2021/914), Module Two — controller to processor, and for the UK the ICO's International Data Transfer Addendum. We have not verified which region our data is stored in. Verified against AppsFlyer's published data processing addendum (February 2023), sub-processor list and services privacy policy on 19 November 2026.
 Meta — for the sharing described in section 2. Meta Platforms Ireland Ltd. is in the EU and passes data to Meta Platforms, Inc. in the United States under Meta's own transfer terms. Under Meta's Business Tools Terms it acts as our processor when it matches and measures, and as a joint controller with us when it uses what it receives to decide who sees ads. Read from Meta's Business Tools Terms on 20 November 2026; we have not verified Meta's transfer mechanism beyond what those terms say.
+Fly.io (Fly.io, Inc.) runs the servers behind the DNS shield. It says it acts as our processor for what passes through them, and that it complies with the EU–US Data Privacy Framework, its UK Extension and the Swiss–US framework. Our servers are in Germany and Japan; the European Commission has an adequacy decision for Japan. Your phone may first reach a Fly.io entry point in another country. Read from Fly.io's privacy statement (24 October 2026) and Data Privacy Framework page on 24 December 2026.
 Apple — see Apple's privacy policy for its own transfer safeguards. Your private iCloud data is governed by Apple's terms and is not transferred by us, because we never hold it.
-Us. We are established in Ukraine, which is outside the EEA and has no European Commission adequacy decision. Where you give data to us directly, that is a direct collection rather than a Chapter V transfer (per EDPB Guidelines 05/2021 on the interplay of Art. 3 and Chapter V). In practice there is almost nothing to collect: there is no account, and the only personal data we can see is the pseudonymous subscription record in RevenueCat's dashboard, the aggregate counts in TelemetryDeck's, and the per-install records in AppsFlyer's.
+Us. We are established in Ukraine, which is outside the EEA and has no European Commission adequacy decision. Where you give data to us directly, that is a direct collection rather than a Chapter V transfer (per EDPB Guidelines 05/2021 on the interplay of Art. 3 and Chapter V). In practice there is almost nothing to collect: there is no account, and the only personal data we can look at is the pseudonymous subscription record in RevenueCat's dashboard, the aggregate counts in TelemetryDeck's, and the per-install records in AppsFlyer's. DNS lookups pass through our server but are not saved, so there is nothing to look at.
 
 ## 5. How long anything is kept
 - On your device and in your private iCloud: until you delete it. We cannot delete it for you, and we cannot stop you deleting it.
-- On our systems: nothing. The two small services in sections 14 and 15 keep no records. The third-party servers holding anything of ours are RevenueCat's, TelemetryDeck's and AppsFlyer's — see below.
+- On our systems: nothing about you. The DNS server keeps no record of lookups, and the two small services in sections 14 and 15 keep no records. The third-party servers holding anything of ours are RevenueCat's, TelemetryDeck's and AppsFlyer's — see below.
+- DNS lookups: answered and not saved. Site addresses stay in the server's memory for up to two days, without anything about who asked. We don't know how long Fly.io keeps its own connection data, because it doesn't publish that.
 - A line you emailed us for publication: for as long as we use your words, until you ask us to stop. See section 2.
 - Purchase records: retained by Apple and RevenueCat under their own retention schedules, and as required by tax and accounting law.
 - Usage counts on your device: removed when the app is deleted.
@@ -1753,7 +1762,7 @@ Us. We are established in Ukraine, which is outside the EEA and has no European 
 Controller: Kyrylo Lozovyi
 Address: Vidpochinku 12, Kyiv, Ukraine
 Privacy contact: support@trysilex.com (also reachable at stopgamblesupport@gmail.com, the address shown inside current builds of the app)
-We have not appointed a Data Protection Officer; we are not required to, because we carry out no large-scale monitoring and hold no special-category data on our systems (see §3).
+We have not appointed a Data Protection Officer; we believe we are not required to: we don't monitor anyone, and we store no special-category data on our systems (see §3).
 
 ## 7. Your rights
 If you are in the EEA or UK you have the right to access your data, to rectification, to erasure, to restriction of processing, to data portability, to object to processing based on legitimate interests, and to withdraw consent at any time where consent is the basis (the DNS shield — withdraw by turning it off; this does not affect processing already carried out).
@@ -1762,6 +1771,7 @@ An honest limitation. For almost everything this app touches, we hold no identif
 - Purchase data — contact Apple, or contact us and we will pass the request to RevenueCat, which acts as our processor.
 - Usage analytics — your Art. 21 right to object to our legitimate interests has a switch rather than a support queue: Settings → Your data → Share anonymous usage, off. It stops new signals immediately, removes the sink and deletes the batch waiting on disk. You do not have to write to us and you do not have to give a reason. What was already sent cannot be pulled back, and cannot be found again either, because nothing in it identifies you.
 - Ad measurement — the same switch is your objection to this too. To have what AppsFlyer already holds about your install deleted, use AppsFlyer's own form (section 2). We cannot look your install up for you, for the reason above: we hold nothing that ties an install to a person.
+- DNS lookups: we save none, so there is nothing to show, correct or delete. Turning the shield off withdraws your consent and stops them at once.
 
 Write to support@trysilex.com and we will respond within one month, as required by Art. 12(3).
 Right to complain. You may lodge a complaint with your national data protection authority. The list is at edpb.europa.eu; in the UK it is the ICO. You do not have to contact us first, though we would rather you did.
@@ -1772,10 +1782,11 @@ Right to complain. You may lodge a complaint with your national data protection 
 - Cancel a subscription: Settings → your name → Subscriptions, or the Manage Subscription link in the app.
 
 ## 9. Sensitive information, and why the design is the policy
-What you record here concerns your health and your finances, and we treat it that way. No accounts to breach, nothing on any server of ours to subpoena, and nothing held by any vendor that could be read back as your recovery. The strongest protection we can offer is not holding your data at all — and that part is structural rather than a promise: there is no key, no backup and no copy, so there is nothing to quietly reverse a decision about.
+What you record here concerns your health and your finances, and we treat it that way. No accounts to breach, no record on any server of ours to hand over, and nothing held by any vendor that could be read back as your recovery. The strongest protection we can offer is not holding your data at all — and that part is structural rather than a promise: there is no key, no backup and no copy, so there is nothing to quietly reverse a decision about.
 What changed. Until August 2026 this section also said there was no analytics vendor holding a copy. That is no longer true: TelemetryDeck holds a count of how many installs reached each screen. It is a real reduction in the guarantee and we are not going to call it anything else. What survives is the part doing the work — the content stays on your phone, the identifier attached to those counts cannot be tied to you or followed between apps, and the whole thing has a switch. What we gave up is the ability to say the word none.
 In November 2026 a second vendor was added: AppsFlyer is told that an install happened and whether a trial or purchase followed, so that we can tell which ads are worth running. That is a second reduction, and the same things survive it — nothing you recorded leaves your phone, no advertising identifier exists, and the switch covers it.
 On 22 November 2026 there was a third, and it is the one we like least: while we advertise on Facebook and Instagram, Meta is told that an install exists (section 2, "Meta ads"). Nothing you recorded leaves your phone and the switch still covers it, but for as long as it lasts we can no longer say that no advertising company learns of a single install. If it ends, the date goes here.
+At the end of December 2026 there was a fourth. Mullvad closed the public DNS service our shield relied on, so we now run that server ourselves. Before, we could say we were not in the path of your lookups. Now we are, whenever the shield is on. We save none of them, and the shield is still off until you turn it on.
 
 ## 10. Children
 Silex is intended for adults and is not directed at children. We do not knowingly collect information from anyone under 18. The App Store listing is rated accordingly.
@@ -1786,6 +1797,7 @@ Adding TelemetryDeck is a material change, and the previous version of this sect
 Adding AppsFlyer in November 2026 is a material change of the same kind, and it ships the same way: named here and in the release notes, under the switch that was already there, with the sentence beside that switch changed to say so.
 So the promise now reads: material changes are named in this section and in the App Store release notes of the version that makes them, and any change that widens what leaves your device ships with the control for it in the same release.
 The Meta sharing of 22 November 2026 is a material change that this promise did not foresee. Nothing new leaves your device; what changed is that AppsFlyer passes part of it on, and that was switched on in AppsFlyer's settings, not in an app release. So there were no release notes to name it in. It is named here on the day it began, the existing switch covers it, and the next release's notes will mention it.
+Moving the DNS shield to our own server, in version 1.8.4 on iPhone and 1.4.1 on Android, is a material change. It is named here and in the release notes of those versions. The control is the one that was always there: the shield itself.
 
 ## 12. Contact
 support@trysilex.com
@@ -3869,9 +3881,9 @@ A: Det hjälper att kombinera olika sorters lager: en DNS-blockerare, en spärr 
 URL: https://trysilex.com/sv/blockera-spel-android/
 Language: sv
 Description: Androids inbyggda Privat DNS blockerar spel i alla appar och webbläsare, gratis och på två minuter. Plus pinkod, Digitalt välmående och vilka appar som håller.
-Published: 2026-11-25 · Updated: 2026-11-25
+Published: 2026-11-25 · Updated: 2026-12-29
 
-Kort svar: Android har den bästa inbyggda gratisspärren mot spel av alla telefoner, och nästan ingen använder den: Inställningar → Nätverk och internet → Privat DNS → Värdnamn för privat DNS-leverantör, inställt på en filtrerande tjänst som family.dns.mullvad.net. Det täcker alla appar och webbläsare, både på wifi och i mobilnätet, på ungefär två minuter och utan kostnad. Lägg sedan på en pinkod för föräldrakontroller som någon annan väljer (Android 17 och senare), en spärr hos banken och Spelpaus.
+Kort svar: Android har den bästa inbyggda gratisspärren mot spel av alla telefoner, och nästan ingen använder den: Inställningar → Nätverk och internet → Privat DNS → Värdnamn för privat DNS-leverantör, inställt på en filtrerande tjänst som child.joindns4.eu. Det täcker alla appar och webbläsare, både på wifi och i mobilnätet, på ungefär två minuter och utan kostnad. Lägg sedan på en pinkod för föräldrakontroller som någon annan väljer (Android 17 och senare), en spärr hos banken och Spelpaus.
 
 Rakt svar först: Silex finns på Android nu, men du behöver inte appen till något på den här sidan. Det här är vad vi skulle rekommendera en vän med Android, och det inbyggda gratisalternativet är bättre än de flesta betalapparna.
 
@@ -3884,9 +3896,11 @@ Android har haft stöd för krypterad DNS i hela systemet sedan Android 9. Rikta
 
 Tjänster som filtrerar spel om pengar:
 Värdnamn | Vad den filtrerar | Kostnad
-family.dns.mullvad.net | Spel om pengar, vuxeninnehåll, annonser och spårare | Gratis, inget konto, publicerad policy om att inget loggas
+child.joindns4.eu | Spel om pengar, vuxeninnehåll, våld, droger och farliga sajter | Gratis, inget konto. Drivs av DNS4EU och är till för personer i EU
 <ditt-id>.dns.nextdns.io | Det du själv slår på (spel om pengar är en kategori med ett tryck) | Gratisnivå, kräver konto, ger dig loggar och kontroll
 
+Använder du fortfarande family.dns.mullvad.net? Den rekommenderades tidigare här på sidan. Mullvad stängde tjänsten den 2 november 2026, och en telefon som fortfarande är inställd på den kan inte öppna några sajter. Byt till en av adresserna ovan. Behöver du få tillbaka internet först, välj Automatiskt i samma meny.
+Vi provade DNS4EU:s adress den 29 december 2026. Den blockerade alla 20 spelsajter vi testade.
 Testa att det fungerar. Öppna en webbläsare du inte brukar använda och försök gå till en spelsajt som du faktiskt har använt. Den ska inte ladda alls, inte bara se konstig ut. Laddar den, kolla att ingen VPN är på. En VPN tar över DNS och kör tyst över den här inställningen.
 Haken: den går att stänga av i Inställningar på ungefär en minut. Det är ändå värt något. De flesta återfall är impulsiva, och en minuts motstånd stoppar många av dem. Men en mur är det inte. Därför kommer nästa steg.
 
@@ -5701,9 +5715,9 @@ A: Det hjelper å kombinere ulike typer lag: en blokkering på mobilen, hjelp fr
 URL: https://trysilex.com/no/blokkere-pengespill-android/
 Language: no
 Description: Privat DNS på Android stopper pengespill i alle apper og nettlesere, gratis og på to minutter. Pluss Gamban (gratis i Norge), Digital balanse og BetBlocker.
-Published: 2026-11-25 · Updated: 2026-11-25
+Published: 2026-11-25 · Updated: 2026-12-29
 
-Kort svar: Android har den beste gratis sperren mot pengespill av alle mobiler, og nesten ingen bruker den: Innstillinger → Nettverk og internett → Privat DNS → Vertsnavn for privat DNS-leverandør, med en tjeneste som filtrerer pengespill, for eksempel family.dns.mullvad.net. Det dekker alle apper og nettlesere, på wifi og mobildata, på omtrent to minutter og helt gratis. Legg så til Gamban, som er gratis i Norge, la noen andre sette PIN-koden for appgrenser, og ta de to lagene som ikke ligger på telefonen: banken og utestenging.
+Kort svar: Android har den beste gratis sperren mot pengespill av alle mobiler, og nesten ingen bruker den: Innstillinger → Nettverk og internett → Privat DNS → Vertsnavn for privat DNS-leverandør, med en tjeneste som filtrerer pengespill, for eksempel child.joindns4.eu. Det dekker alle apper og nettlesere, på wifi og mobildata, på omtrent to minutter og helt gratis. Legg så til Gamban, som er gratis i Norge, la noen andre sette PIN-koden for appgrenser, og ta de to lagene som ikke ligger på telefonen: banken og utestenging.
 
 Det ærlige svaret først: Silex finnes på Android nå, men du trenger den ikke til noe på denne siden. Dette er oppsettet vi ville gitt en venn med Android, og gratisvalget som allerede ligger i telefonen, er bedre enn de fleste betalappene.
 
@@ -5716,9 +5730,11 @@ Android har hatt kryptert DNS for hele systemet siden Android 9. Pek den mot en 
 
 Tjenester som filtrerer pengespill:
 Vertsnavn | Hva det filtrerer | Pris
-family.dns.mullvad.net | Pengespill, innhold for voksne, reklame og sporing | Gratis, ingen konto, publisert policy om at ingenting logges
+child.joindns4.eu | Pengespill, innhold for voksne, vold, narkotika og farlige nettsteder | Gratis, ingen konto. Drives av DNS4EU og er laget for folk i EU
 <din-id>.dns.nextdns.io | Det du velger selv (pengespill er en egen kategori, ett trykk) | Gratisnivå, krever konto, gir deg logg og kontroll
 
+Bruker du fortsatt family.dns.mullvad.net? Denne siden anbefalte den tidligere. Mullvad stengte tjenesten 2. november 2026, og en telefon som fortsatt er satt til den, får ikke åpnet noen nettsteder. Bytt til en av adressene over. Trenger du nettet tilbake først, velger du Automatisk i samme meny.
+Vi prøvde adressen til DNS4EU 29. desember 2026. Den blokkerte alle de 20 spillsidene vi testet.
 Test det. Åpne en nettleser du ikke pleier å bruke, og prøv en spillside du faktisk har brukt. Den skal ikke laste i det hele tatt, ikke bare se rar ut. Laster den, sjekk at ingen VPN er på. En VPN tar over DNS og overstyrer denne innstillingen uten å si fra.
 Velg bare en tjeneste som filtrerer pengespill. Siden 1. januar 2025 blokkeres en liste med ulovlige spillsider i Norge via DNS hos nettleverandørene. Bytter du DNS, går du utenom den blokkeringen, så den nye tjenesten må gjøre jobben selv. Det bør den uansett: Selskapene bytter adresser for å komme seg rundt den norske listen.
 Haken: Det er en bryter i Innstillinger, så du kan angre på omtrent et minutt. Det betyr likevel noe (de fleste tilbakefall er impulsive, og et minutt med motstand stopper mange av dem), men det er ikke en mur. Det er det de neste stegene er til for.
@@ -7641,9 +7657,9 @@ A: Nej. Det her regner kun på løbende tab. Har spillet givet dig gæld, er en 
 URL: https://trysilex.com/da/blokere-pengespil-android/
 Language: da
 Description: Androids indbyggede Privat DNS blokerer pengespil i alle apps og browsere, gratis og på to minutter. Plus spærringer med låst periode og hvad der ikke holder.
-Published: 2026-11-25 · Updated: 2026-11-25
+Published: 2026-11-25 · Updated: 2026-12-29
 
-Kort svar: Android har den bedste gratis spærring mod pengespil af alle telefoner, og næsten ingen bruger den: Indstillinger → Netværk og internet → Privat DNS → Hostname for privat DNS-udbyder, sat til en filtrerende tjeneste som family.dns.mullvad.net. Det dækker alle apps og browsere, både på wi-fi og mobildata, på cirka to minutter og helt gratis. Læg derefter en blokering med låst periode oveni, en spærring på pengene og ROFUS.
+Kort svar: Android har den bedste gratis spærring mod pengespil af alle telefoner, og næsten ingen bruger den: Indstillinger → Netværk og internet → Privat DNS → Hostname for privat DNS-udbyder, sat til en filtrerende tjeneste som child.joindns4.eu. Det dækker alle apps og browsere, både på wi-fi og mobildata, på cirka to minutter og helt gratis. Læg derefter en blokering med låst periode oveni, en spærring på pengene og ROFUS.
 
 Det ærlige svar først: Silex findes til Android nu, men du har ikke brug for appen til noget på denne side. Det her er opsætningen, vi ville give en ven med en Android, og den indbyggede gratis løsning er bedre end de fleste apps, der koster penge.
 
@@ -7656,9 +7672,11 @@ Android har haft krypteret DNS for hele systemet siden Android 9. Peg den mod en
 
 Tjenester, der filtrerer pengespil:
 Hostnavn | Det filtrerer den | Pris
-family.dns.mullvad.net | Pengespil, voksenindhold, reklamer og sporing | Gratis, ingen konto, offentliggjort politik om ikke at logge
+child.joindns4.eu | Pengespil, voksenindhold, vold, stoffer og farlige sider | Gratis, ingen konto. Drives af DNS4EU og er lavet til folk i EU
 <dit-id>.dns.nextdns.io | Det, du selv slår til (pengespil er en kategori med ét tryk) | Gratis niveau, kræver konto, giver dig log og kontrol
 
+Bruger du stadig family.dns.mullvad.net? Den blev tidligere anbefalet her på siden. Mullvad lukkede tjenesten den 2. november 2026, og en telefon, der stadig er sat til den, kan ikke åbne nogen hjemmesider. Skift til en af adresserne ovenfor. Har du brug for at få internettet tilbage først, så vælg Automatisk i samme menu.
+Vi prøvede DNS4EU's adresse den 29. december 2026. Den blokerede alle de 20 spilsider, vi testede.
 Test det. Åbn en browser, du normalt ikke bruger, og prøv en spilside, du faktisk har brugt. Den skal slet ikke kunne indlæses, ikke bare se mærkelig ud. Kan den det, så tjek, om en VPN er slået til. En VPN overtager DNS og tilsidesætter indstillingen, uden at du får besked.
 Haken ved den: den kan slås fra i Indstillinger på cirka et minut. Det er stadig noget værd, for de fleste tilbagefald er impulsive, og et minuts modstand stopper mange af dem. Men en mur er det ikke. Det er det, de næste trin er til for.
 
@@ -9875,9 +9893,9 @@ A: Suomessa ei selvästi. Nordean eston odotusajasta ei ole mainintaa, ja se kos
 URL: https://trysilex.com/fi/esta-rahapelit-android/
 Language: fi
 Description: Androidin oma Yksityinen DNS estää rahapelit kaikissa sovelluksissa ja selaimissa, ilmaiseksi ja parissa minuutissa. Lisäksi estot, joita kannattaa harkita.
-Published: 2026-11-25 · Updated: 2026-11-25
+Published: 2026-11-25 · Updated: 2026-12-29
 
-Lyhyesti: Androidissa on puhelinten paras ilmainen rahapeliesto, eikä juuri kukaan käytä sitä: Asetukset → Verkko ja internet → Yksityinen DNS → Yksityisen DNS-tarjoajan isäntänimi, ja siihen suodattava nimipalvelin, esimerkiksi family.dns.mullvad.net. Se kattaa kaikki sovellukset ja selaimet, Wi-Fissä ja mobiiliverkossa, parissa minuutissa ja ilmaiseksi. Lisää sen päälle PIN-koodi, jonka joku toinen valitsee (lapsilukko Android 17:ssä, sitä vanhemmissa sovellusrajoitusten PIN-koodi), maksujen esto ja pelikielto.
+Lyhyesti: Androidissa on puhelinten paras ilmainen rahapeliesto, eikä juuri kukaan käytä sitä: Asetukset → Verkko ja internet → Yksityinen DNS → Yksityisen DNS-tarjoajan isäntänimi, ja siihen suodattava nimipalvelin, esimerkiksi child.joindns4.eu. Se kattaa kaikki sovellukset ja selaimet, Wi-Fissä ja mobiiliverkossa, parissa minuutissa ja ilmaiseksi. Lisää sen päälle PIN-koodi, jonka joku toinen valitsee (lapsilukko Android 17:ssä, sitä vanhemmissa sovellusrajoitusten PIN-koodi), maksujen esto ja pelikielto.
 
 Suoraan sanottuna: Silex on nyt myös Androidissa, mutta et tarvitse sitä mihinkään tällä sivulla. Nämä ovat asetukset, jotka antaisimme ystävälle, jolla on Android, ja puhelimen oma ilmainen keino on parempi kuin useimmat maksulliset sovellukset.
 
@@ -9890,9 +9908,11 @@ Android on tukenut koko järjestelmän salattua DNS:ää Android 9:stä alkaen. 
 
 Nimipalvelimia, jotka suodattavat rahapelit:
 Isäntänimi | Mitä se suodattaa | Hinta
-family.dns.mullvad.net | Rahapelit, aikuisviihteen, mainokset ja seuraimet | Ilmainen, ei tiliä, julkinen käytäntö olla tallentamatta lokeja
+child.joindns4.eu | Rahapelit, aikuisviihteen, väkivallan, huumeet ja vaaralliset sivustot | Ilmainen, ei tiliä. DNS4EU:n palvelu, tarkoitettu EU:ssa asuville
 <oma-tunnus>.dns.nextdns.io | Sen, minkä kytket päälle (rahapelit ovat yksi valmis luokka) | Ilmainen taso, vaatii tilin, antaa lokit ja säädöt
 
+Onko puhelimessasi yhä family.dns.mullvad.net? Tämä sivu suositteli sitä aiemmin. Mullvad sulki palvelun 2. marraskuuta 2026, eikä puhelin, jossa se on yhä asetettuna, avaa mitään sivustoja. Vaihda tilalle jokin yllä olevista osoitteista. Jos tarvitset netin ensin takaisin, valitse samasta valikosta Automaattinen.
+Kokeilimme DNS4EU:n osoitetta 29. joulukuuta 2026. Se esti kaikki 20 testaamaamme rahapelisivustoa.
 Kokeile. Avaa selain, jota et yleensä käytä, ja mene rahapelisivustolle, jolla olet oikeasti pelannut. Sen ei pitäisi latautua ollenkaan. Jos se latautuu, tarkista, ettei VPN ole päällä. VPN ottaa DNS:n haltuunsa ja ohittaa tämän asetuksen kertomatta siitä.
 Haittapuoli: se on kytkin asetuksissa, joten saat sen pois noin minuutissa. Sekin on paljon, sillä useimmat retkahdukset ovat äkillisiä ja minuutin kitka pysäyttää monta niistä. Muuri se ei ole. Siksi on seuraavat vaiheet.
 

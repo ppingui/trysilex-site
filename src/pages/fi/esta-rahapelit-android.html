@@ -4,10 +4,11 @@
   "en": "block-gambling-apps-android",
   "type": "article",
   "published": "2026-11-25",
+  "updated": "2026-12-29",
   "title": "Näin estät rahapelit Androidissa: sovellukset ja sivustot",
   "description": "Androidin oma Yksityinen DNS estää rahapelit kaikissa sovelluksissa ja selaimissa, ilmaiseksi ja parissa minuutissa. Lisäksi estot, joita kannattaa harkita.",
   "h1": "Näin estät rahapelit Androidissa",
-  "tldr": "Androidissa on puhelinten paras ilmainen rahapeliesto, eikä juuri kukaan käytä sitä: <strong>Asetukset → Verkko ja internet → Yksityinen DNS → Yksityisen DNS-tarjoajan isäntänimi</strong>, ja siihen suodattava nimipalvelin, esimerkiksi <code>family.dns.mullvad.net</code>. Se kattaa kaikki sovellukset ja selaimet, Wi-Fissä ja mobiiliverkossa, parissa minuutissa ja ilmaiseksi. Lisää sen päälle <strong>PIN-koodi, jonka joku toinen valitsee</strong> (lapsilukko Android 17:ssä, sitä vanhemmissa sovellusrajoitusten PIN-koodi), <strong>maksujen esto</strong> ja <strong>pelikielto</strong>.",
+  "tldr": "Androidissa on puhelinten paras ilmainen rahapeliesto, eikä juuri kukaan käytä sitä: <strong>Asetukset → Verkko ja internet → Yksityinen DNS → Yksityisen DNS-tarjoajan isäntänimi</strong>, ja siihen suodattava nimipalvelin, esimerkiksi <code>child.joindns4.eu</code>. Se kattaa kaikki sovellukset ja selaimet, Wi-Fissä ja mobiiliverkossa, parissa minuutissa ja ilmaiseksi. Lisää sen päälle <strong>PIN-koodi, jonka joku toinen valitsee</strong> (lapsilukko Android 17:ssä, sitä vanhemmissa sovellusrajoitusten PIN-koodi), <strong>maksujen esto</strong> ja <strong>pelikielto</strong>.",
   "faq": [
     ["Mikä on paras ilmainen rahapelien esto Androidiin?", "Androidin oma Yksityinen DNS, kun siihen asetetaan suodattava nimipalvelin. Se estää enemmän kuin useimmat maksulliset sovellukset: kaikki sovellukset ja selaimet, mobiiliverkossa ja Wi-Fissä. Jos haluat sovelluksen, johon eston voi lukita määräajaksi, BetBlocker on ilmainen, sen takana on voittoa tavoittelematon järjestö, ja se toimii Androidissa."],
     ["Toimiiko Yksityinen DNS mobiiliverkossa?", "Toimii. Siksi se on parempi kuin reitittimen tai Wi-Fin esto, joka lakkaa heti kun puhelin lähtee kotoa. Yksityinen DNS on laitteen asetus, ja se on voimassa kaikkialla."],
@@ -38,9 +39,9 @@
   <thead><tr><th>Isäntänimi</th><th>Mitä se suodattaa</th><th>Hinta</th></tr></thead>
   <tbody>
     <tr>
-      <td><code>family.dns.mullvad.net</code></td>
-      <td>Rahapelit, aikuisviihteen, mainokset ja seuraimet</td>
-      <td>Ilmainen, ei tiliä, julkinen käytäntö olla tallentamatta lokeja</td>
+      <td><code>child.joindns4.eu</code></td>
+      <td>Rahapelit, aikuisviihteen, väkivallan, huumeet ja vaaralliset sivustot</td>
+      <td>Ilmainen, ei tiliä. DNS4EU:n palvelu, tarkoitettu EU:ssa asuville</td>
     </tr>
     <tr>
       <td><code>&lt;oma-tunnus&gt;.dns.nextdns.io</code></td>
@@ -50,6 +51,11 @@
   </tbody>
 </table>
 </div>
+<p><strong>Onko puhelimessasi yhä <code>family.dns.mullvad.net</code>?</strong> Tämä sivu suositteli sitä aiemmin. Mullvad
+  sulki palvelun 2. marraskuuta 2026, eikä puhelin, jossa se on yhä asetettuna, avaa mitään sivustoja.
+  Vaihda tilalle jokin yllä olevista osoitteista. Jos tarvitset netin ensin takaisin, valitse samasta
+  valikosta <strong>Automaattinen</strong>.</p>
+<p>Kokeilimme DNS4EU:n osoitetta 29. joulukuuta 2026. Se esti kaikki 20 testaamaamme rahapelisivustoa.</p>
 <p><strong>Kokeile.</strong> Avaa selain, jota et yleensä käytä, ja mene rahapelisivustolle, jolla olet
   oikeasti pelannut. Sen ei pitäisi latautua ollenkaan. Jos se latautuu, tarkista, ettei VPN ole päällä.
   VPN ottaa DNS:n haltuunsa ja ohittaa tämän asetuksen kertomatta siitä.</p>

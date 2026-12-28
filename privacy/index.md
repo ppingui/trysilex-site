@@ -2,11 +2,11 @@
 
 # Privacy Policy
 
-Last updated: 14 December 2026. Canonical version of this notice; it replaces the Notion-hosted copy linked from older builds of the app.
+Last updated: 29 December 2026. Canonical version of this notice; it replaces the Notion-hosted copy linked from older builds of the app.
 
 Silex is built on one principle: **your recovery is nobody's dataset.**
 
-*We* store nothing about you on any server, hold no accounts, and have no way to read anything you write in this app. (The only code we run on servers is two optional tools that have nothing to do with the app: the Notion connector in §14 and Silex Help in §15. Neither keeps anything.) Two third parties do run servers that receive something: an analytics service is sent the *names* of the screens you reach, and an ad-measurement service is told that the app was installed and whether a trial or purchase followed. One switch in Settings stops both. This page explains exactly what that means — including the few places where data does leave your phone, because a privacy policy that only lists the reassuring parts is not a privacy policy.
+*We* store nothing about you on any server, hold no accounts, and have no way to read anything you write in this app. We do run a few servers. One group belongs to the app: if you turn on the DNS shield, your phone asks our server for the address of each site it opens, and we keep no record of it (section 2). The other two are optional tools outside the app: the Notion connector in §14 and Silex Help in §15. They keep nothing either. Two third parties do run servers that receive something: an analytics service is sent the *names* of the screens you reach, and an ad-measurement service is told that the app was installed and whether a trial or purchase followed. One switch in Settings stops both. This page explains exactly what that means — including the few places where data does leave your phone, because a privacy policy that only lists the reassuring parts is not a privacy policy.
 
 This notice is written to meet the EU General Data Protection Regulation (GDPR) and the UK GDPR. If you are in the EEA or the UK, the sections on legal bases, transfers and your rights apply to you in full.
 
@@ -39,7 +39,17 @@ It never receives your journal, answers, streak or any recovery content. See [Ap
 
 ### The DNS shield — only if you turn it on
 
-This installs an encrypted-DNS (DoH) configuration so gambling domains fail to resolve across your apps and browsers. While it is on, your device's DNS lookups are answered by [Mullvad's public resolver](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls) under their [no-logging policy](https://mullvad.net/en/help/no-logging-data-policy/). Advanced users may point it at their own NextDNS configuration instead. Mullvad or NextDNS act as independent controllers for those lookups under their own policies — we are not in that path and never see your browsing. Turning the shield off in iOS Settings ends this immediately.
+When you open a site, your phone first asks a DNS server for the site's address. The shield sends those questions, encrypted, to our own server at `dns.trysilex.com`. For gambling sites the server refuses to answer, so they don't load. This covers every app and browser on the phone, so while the shield is on, our server receives the name of every site and service your phone looks up. It does not receive the pages you open, what you type, or anything from Silex itself.
+
+**What we keep: nothing about you.** The server is set not to log questions or answers. To work faster it holds site addresses in memory for up to two days, without anything about who asked. That is a setting we chose, not something that would be impossible to change. If it ever changes, this page will say so before it happens.
+
+**Who else is involved.** The servers are rented from **Fly.io, Inc.** and stand in Frankfurt, Germany, and Tokyo, Japan. Your phone connects to Fly.io's network, which decrypts the question and passes it to our server. So Fly.io sees your IP address and handles the question on the way. On iPhone it also attaches your IP address to the request; our server ignores it and does not save it. Fly.io does not publish whether, or for how long, its network keeps connection data. The part of its log that we can see lists technical errors, and the entries we checked on 24 December 2026 held no visitor addresses and no site names. See [Fly.io's privacy policy](https://fly.io/legal/privacy-policy/).
+
+To find an address, our server asks the name servers responsible for that site. They see our server, not you.
+
+**If you used the shield before.** Versions up to 1.8.3 on iPhone and 1.4.0 on Android sent these questions to Mullvad's public DNS service, which closed on 2 November 2026. When you open version 1.8.4 or later on iPhone, the app moves your shield to our server. Android doesn't let an app change this setting, so there the shield stays on the old address until you enter the new one yourself.
+
+**Your choice.** On iPhone you can enter your own NextDNS configuration instead. Then the questions go to NextDNS under its own policy, and not to us. On Android you can enter any other address in the same setting. Turning the shield off in your phone's settings (on Android: Private DNS) ends all of this immediately.
 
 ### Blocklist updates
 
@@ -124,11 +134,11 @@ We then receive that email and your address, in a mailbox hosted by Google. We m
 | Event names, a hashed install-scoped identifier and TelemetryDeck's default device payload, while "Share anonymous usage" is on | See where people abandon onboarding, so the screens that lose them can be fixed, and show the running totals described above | **Art. 6(1)(f)** — legitimate interests (making the app work for the people it is meant for). Our assessment: no content, no advertising identifier, an identifier that cannot follow you between apps or survive deleting the app, and a switch in Settings that ends it. The switch is what carries the balancing test — an interest you can refuse in one tap is not one being asserted over you |
 | An AppsFlyer install identifier, AppsFlyer's default device payload, three event names and trial or purchase events, while "Share anonymous usage" is on | Know which of our ads lead to people actually using the app, so we stop paying for the ones that do not | **Art. 6(1)(f)** — legitimate interests (advertising a recovery app without wasting what funds it). Our assessment: no advertising identifier, no content, matching to ads only through Apple's aggregated campaign reports (apart from the Meta sharing in the next row), and the same switch in Settings that ends it |
 | From 22 November 2026, while we advertise on Meta: the install and app-open records, and from 14 December 2026 the purchase event, that AppsFlyer passes to Meta, with AppsFlyer's install identifier, IP address, device model and iOS version (section 2, "Meta ads") | Let Meta count the installs its ads lead to, which its iPhone install campaigns require, and aim those campaigns at people likely to buy rather than only to install | **Art. 6(1)(f)** — legitimate interests, and the weakest use of that basis in this table: the record goes to a company that can match it to an account. Our assessment rests on nothing you recorded being in it, on it running only while we advertise on Meta, and on the same switch ending it |
-| DNS lookups, while the shield is enabled | Block gambling domains device-wide | **Art. 6(1)(a)** — your consent, given by enabling the shield and approving the iOS dialog; withdrawable at any time by turning it off |
+| Names of the sites your phone looks up, and the IP address the request comes from, while the shield is on | Block gambling sites in every app | **Art. 6(1)(a) and Art. 9(2)(a)**: your explicit consent, given by turning the shield on. On iPhone you approve the iOS dialog, on Android you enter our address in the phone's settings. You can withdraw it at any time by turning the shield off |
 | A line you choose to email us for publication | Show people who are just starting that others have been here | **Art. 6(1)(a) and Art. 9(2)(a)** — your explicit consent, given by switching on the agreement and sending the email; withdrawable at any time |
 | What you write in the app | Deliver the recovery programme to you on your own device | We do not receive it, so we carry out no processing to justify. To the extent it is processed at all, it is on your device under your control |
 
-**Special-category (health) data.** What you record here reveals information about health and about a possible behavioural addiction, which is special-category data under **Art. 9**. That is exactly why the app is designed the way it is: that data never reaches us, so we never rely on an Art. 9 condition for it. The one exception is a line you choose to email us for publication: it can reveal the same thing, so for that we rely on your explicit consent under Art. 9(2)(a).
+**Special-category (health) data.** What you record here reveals information about health and about a possible behavioural addiction, which is special-category data under **Art. 9**. That is exactly why the app is designed the way it is: that data never reaches us, so we never rely on an Art. 9 condition for it. There are two exceptions, and for both we rely on your explicit consent under Art. 9(2)(a). One is a line you choose to email us for publication. The other is the DNS shield: the sites a phone looks up can say something about a person's health, and so can the fact that it uses this shield. We save neither, but our server handles them for a moment, and that counts.
 
 The harder question is the analytics, and we would rather work through it than wave it away. A signal reading `funnel.question_04` carries no content — but Silex is a gambling-recovery app, and the Court of Justice has held that data which only *indirectly* reveals a special category is caught all the same (Case C-184/20, *OT*). So we do not claim these signals are innocuous by subject matter: "this install walked into Silex's onboarding" says something adjacent to health about whoever was holding the phone. What we rely on is the other half of Art. 9, which bites on data concerning an **identified or identifiable** natural person. The identifier attached to these signals is random, minted for a single install, salted and hashed on your device, then salted again with TelemetryDeck's own salt and rehashed on arrival — so no party to it, us included, can work back to a person or match it against anything else. On that basis we treat what reaches TelemetryDeck as outside Art. 9, while still treating it as pseudonymous personal data under Art. 6 and giving it a lawful basis and a working opt-out, because the more cautious of the two readings is the one worth being wrong in. A subscription receipt is unchanged: it does not reveal a health condition beyond the fact that you bought an app.
 
@@ -148,14 +158,17 @@ One thing we cannot give you, and it is why this entry is longer than RevenueCat
 
 **Meta** — for the sharing described in section 2. Meta Platforms Ireland Ltd. is in the EU and passes data to Meta Platforms, Inc. in the United States under Meta's own transfer terms. Under Meta's Business Tools Terms it acts as our processor when it matches and measures, and as a joint controller with us when it uses what it receives to decide who sees ads. *Read from Meta's Business Tools Terms on 20 November 2026; we have not verified Meta's transfer mechanism beyond what those terms say.*
 
+**Fly.io** (Fly.io, Inc.) runs the servers behind the DNS shield. It says it acts as our processor for what passes through them, and that it complies with the EU–US Data Privacy Framework, its UK Extension and the Swiss–US framework. Our servers are in Germany and Japan; the European Commission has an adequacy decision for Japan. Your phone may first reach a Fly.io entry point in another country. *Read from Fly.io's privacy statement (24 October 2026) and Data Privacy Framework page on 24 December 2026.*
+
 **Apple** — see Apple's privacy policy for its own transfer safeguards. Your private iCloud data is governed by Apple's terms and is not transferred by us, because we never hold it.
 
-**Us.** We are established in Ukraine, which is outside the EEA and has no European Commission adequacy decision. Where you give data to us directly, that is a direct collection rather than a Chapter V transfer (per EDPB Guidelines 05/2021 on the interplay of Art. 3 and Chapter V). In practice there is almost nothing to collect: there is no account, and the only personal data we can see is the pseudonymous subscription record in RevenueCat's dashboard, the aggregate counts in TelemetryDeck's, and the per-install records in AppsFlyer's.
+**Us.** We are established in Ukraine, which is outside the EEA and has no European Commission adequacy decision. Where you give data to us directly, that is a direct collection rather than a Chapter V transfer (per EDPB Guidelines 05/2021 on the interplay of Art. 3 and Chapter V). In practice there is almost nothing to collect: there is no account, and the only personal data we can look at is the pseudonymous subscription record in RevenueCat's dashboard, the aggregate counts in TelemetryDeck's, and the per-install records in AppsFlyer's. DNS lookups pass through our server but are not saved, so there is nothing to look at.
 
 ## 5. How long anything is kept
 
 - **On your device and in your private iCloud:** until you delete it. We cannot delete it for you, and we cannot stop you deleting it.
-- **On our systems:** nothing. The two small services in sections 14 and 15 keep no records. The third-party servers holding anything of ours are RevenueCat's, TelemetryDeck's and AppsFlyer's — see below.
+- **On our systems:** nothing about you. The DNS server keeps no record of lookups, and the two small services in sections 14 and 15 keep no records. The third-party servers holding anything of ours are RevenueCat's, TelemetryDeck's and AppsFlyer's — see below.
+- **DNS lookups:** answered and not saved. Site addresses stay in the server's memory for up to two days, without anything about who asked. We don't know how long Fly.io keeps its own connection data, because it doesn't publish that.
 - **A line you emailed us for publication:** for as long as we use your words, until you ask us to stop. See section 2.
 - **Purchase records:** retained by Apple and RevenueCat under their own retention schedules, and as required by tax and accounting law.
 - **Usage counts on your device:** removed when the app is deleted.
@@ -169,7 +182,7 @@ One thing we cannot give you, and it is why this entry is longer than RevenueCat
 **Address:** Vidpochinku 12, Kyiv, Ukraine
 **Privacy contact:** [support@trysilex.com](mailto:support@trysilex.com) (also reachable at [stopgamblesupport@gmail.com](mailto:stopgamblesupport@gmail.com), the address shown inside current builds of the app)
 
-We have not appointed a Data Protection Officer; we are not required to, because we carry out no large-scale monitoring and hold no special-category data on our systems (see §3).
+We have not appointed a Data Protection Officer; we believe we are not required to: we don't monitor anyone, and we store no special-category data on our systems (see §3).
 
 ## 7. Your rights
 
@@ -181,6 +194,7 @@ If you are in the EEA or UK you have the right to **access** your data, to **rec
 - **Purchase data** — contact Apple, or contact us and we will pass the request to RevenueCat, which acts as our processor.
 - **Usage analytics** — your **Art. 21 right to object** to our legitimate interests has a switch rather than a support queue: Settings → Your data → **Share anonymous usage**, off. It stops new signals immediately, removes the sink and deletes the batch waiting on disk. You do not have to write to us and you do not have to give a reason. What was already sent cannot be pulled back, and cannot be found again either, because nothing in it identifies you.
 - **Ad measurement** — the same switch is your objection to this too. To have what AppsFlyer already holds about your install deleted, use AppsFlyer's own form (section 2). We cannot look your install up for you, for the reason above: we hold nothing that ties an install to a person.
+- **DNS lookups**: we save none, so there is nothing to show, correct or delete. Turning the shield off withdraws your consent and stops them at once.
 
 Write to [support@trysilex.com](mailto:support@trysilex.com) and we will respond within one month, as required by Art. 12(3).
 
@@ -194,13 +208,15 @@ Write to [support@trysilex.com](mailto:support@trysilex.com) and we will respond
 
 ## 9. Sensitive information, and why the design is the policy
 
-What you record here concerns your health and your finances, and we treat it that way. No accounts to breach, nothing on any server of ours to subpoena, and nothing held by any vendor that could be read back as *your* recovery. The strongest protection we can offer is not holding your data at all — and that part is structural rather than a promise: there is no key, no backup and no copy, so there is nothing to quietly reverse a decision about.
+What you record here concerns your health and your finances, and we treat it that way. No accounts to breach, no record on any server of ours to hand over, and nothing held by any vendor that could be read back as *your* recovery. The strongest protection we can offer is not holding your data at all — and that part is structural rather than a promise: there is no key, no backup and no copy, so there is nothing to quietly reverse a decision about.
 
 **What changed.** Until August 2026 this section also said there was no analytics vendor holding a copy. That is no longer true: TelemetryDeck holds a count of how many installs reached each screen. It is a real reduction in the guarantee and we are not going to call it anything else. What survives is the part doing the work — the content stays on your phone, the identifier attached to those counts cannot be tied to you or followed between apps, and the whole thing has a switch. What we gave up is the ability to say the word *none*.
 
 In November 2026 a second vendor was added: AppsFlyer is told that an install happened and whether a trial or purchase followed, so that we can tell which ads are worth running. That is a second reduction, and the same things survive it — nothing you recorded leaves your phone, no advertising identifier exists, and the switch covers it.
 
 On 22 November 2026 there was a third, and it is the one we like least: while we advertise on Facebook and Instagram, Meta is told that an install exists (section 2, "Meta ads"). Nothing you recorded leaves your phone and the switch still covers it, but for as long as it lasts we can no longer say that no advertising company learns of a single install. If it ends, the date goes here.
+
+At the end of December 2026 there was a fourth. Mullvad closed the public DNS service our shield relied on, so we now run that server ourselves. Before, we could say we were not in the path of your lookups. Now we are, whenever the shield is on. We save none of them, and the shield is still off until you turn it on.
 
 ## 10. Children
 
@@ -217,6 +233,8 @@ Adding AppsFlyer in November 2026 is a material change of the same kind, and it 
 So the promise now reads: material changes are named in this section and in the App Store release notes of the version that makes them, and any change that widens what leaves your device ships with the control for it in the same release.
 
 The Meta sharing of 22 November 2026 is a material change that this promise did not foresee. Nothing new leaves your device; what changed is that AppsFlyer passes part of it on, and that was switched on in AppsFlyer's settings, not in an app release. So there were no release notes to name it in. It is named here on the day it began, the existing switch covers it, and the next release's notes will mention it.
+
+Moving the DNS shield to our own server, in version 1.8.4 on iPhone and 1.4.1 on Android, is a material change. It is named here and in the release notes of those versions. The control is the one that was always there: the shield itself.
 
 ## 12. Contact
 

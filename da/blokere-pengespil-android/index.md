@@ -2,9 +2,9 @@
 
 # Sådan blokerer du pengespil på Android
 
-Af [Kyrylo Lozovyi](https://trysilex.com/da/om-silex/) · 25. november 2026
+Af [Kyrylo Lozovyi](https://trysilex.com/da/om-silex/) · 25. november 2026 · Opdateret 29. december 2026
 
-**Kort svar:** Android har den bedste gratis spærring mod pengespil af alle telefoner, og næsten ingen bruger den: **Indstillinger → Netværk og internet → Privat DNS → Hostname for privat DNS-udbyder**, sat til en filtrerende tjeneste som `family.dns.mullvad.net`. Det dækker alle apps og browsere, både på wi-fi og mobildata, på cirka to minutter og helt gratis. Læg derefter en **blokering med låst periode** oveni, en **spærring på pengene** og **ROFUS**.
+**Kort svar:** Android har den bedste gratis spærring mod pengespil af alle telefoner, og næsten ingen bruger den: **Indstillinger → Netværk og internet → Privat DNS → Hostname for privat DNS-udbyder**, sat til en filtrerende tjeneste som `child.joindns4.eu`. Det dækker alle apps og browsere, både på wi-fi og mobildata, på cirka to minutter og helt gratis. Læg derefter en **blokering med låst periode** oveni, en **spærring på pengene** og **ROFUS**.
 
 **Det ærlige svar først:** Silex findes til Android nu, men du har ikke brug for appen til noget på denne side. Det her er opsætningen, vi ville give en ven med en Android, og den indbyggede gratis løsning er bedre end de fleste apps, der koster penge.
 
@@ -21,8 +21,12 @@ Tjenester, der filtrerer pengespil:
 
 | Hostnavn | Det filtrerer den | Pris |
 |---|---|---|
-| `family.dns.mullvad.net` | Pengespil, voksenindhold, reklamer og sporing | Gratis, ingen konto, offentliggjort politik om ikke at logge |
+| `child.joindns4.eu` | Pengespil, voksenindhold, vold, stoffer og farlige sider | Gratis, ingen konto. Drives af DNS4EU og er lavet til folk i EU |
 | `<dit-id>.dns.nextdns.io` | Det, du selv slår til (pengespil er en kategori med ét tryk) | Gratis niveau, kræver konto, giver dig log og kontrol |
+
+**Bruger du stadig `family.dns.mullvad.net`?** Den blev tidligere anbefalet her på siden. Mullvad lukkede tjenesten den 2. november 2026, og en telefon, der stadig er sat til den, kan ikke åbne nogen hjemmesider. Skift til en af adresserne ovenfor. Har du brug for at få internettet tilbage først, så vælg **Automatisk** i samme menu.
+
+Vi prøvede DNS4EU's adresse den 29. december 2026. Den blokerede alle de 20 spilsider, vi testede.
 
 **Test det.** Åbn en browser, du normalt ikke bruger, og prøv en spilside, du faktisk har brugt. Den skal slet ikke kunne indlæses, ikke bare se mærkelig ud. Kan den det, så tjek, om en VPN er slået til. En VPN overtager DNS og tilsidesætter indstillingen, uden at du får besked.
 

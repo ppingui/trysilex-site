@@ -44,16 +44,17 @@
   <h1>Privacy Policy</h1>
 
 
-<p class="small">Last updated: 14 December 2026. Canonical version of this notice; it
+<p class="small">Last updated: 29 December 2026. Canonical version of this notice; it
   replaces the Notion-hosted copy linked from older builds of the app.</p>
 
 <p class="lede">Silex is built on one principle: <strong>your recovery is nobody's
   dataset.</strong></p>
 
 <p><em>We</em> store nothing about you on any server, hold no accounts, and have no way to
-  read anything you write in this app. (The only code we run on servers is two optional
-  tools that have nothing to do with the app: the Notion connector in §14 and Silex Help in
-  §15. Neither keeps anything.) Two third parties do run servers
+  read anything you write in this app. We do run a few servers. One group belongs to the
+  app: if you turn on the DNS shield, your phone asks our server for the address of each site
+  it opens, and we keep no record of it (section 2). The other two are optional tools outside
+  the app: the Notion connector in §14 and Silex Help in §15. They keep nothing either. Two third parties do run servers
   that receive something: an analytics service is sent the <em>names</em> of the screens
   you reach, and an ad-measurement service is told that the app was installed and whether
   a trial or purchase followed. One switch in Settings stops both. This page explains exactly what that means —
@@ -102,16 +103,37 @@
   privacy policy</a>.</p>
 
 <h3>The DNS shield — only if you turn it on</h3>
-<p>This installs an encrypted-DNS (DoH) configuration so gambling domains fail to
-  resolve across your apps and browsers. While it is on, your device's DNS lookups are
-  answered by
-  <a href="https://mullvad.net/en/help/dns-over-https-and-dns-over-tls" rel="nofollow">Mullvad's
-  public resolver</a> under their
-  <a href="https://mullvad.net/en/help/no-logging-data-policy/" rel="nofollow">no-logging
-  policy</a>. Advanced users may point it at their own NextDNS configuration instead.
-  Mullvad or NextDNS act as independent controllers for those lookups under their own
-  policies — we are not in that path and never see your browsing. Turning the shield off
-  in iOS Settings ends this immediately.</p>
+<p>When you open a site, your phone first asks a DNS server for the site's address. The
+  shield sends those questions, encrypted, to our own server at
+  <code>dns.trysilex.com</code>. For gambling sites the server refuses to answer, so they
+  don't load. This covers every app and browser on the phone, so while the shield is on,
+  our server receives the name of every site and service your phone looks up. It does not
+  receive the pages you open, what you type, or anything from Silex itself.</p>
+<p><strong>What we keep: nothing about you.</strong> The server is set not to log questions
+  or answers. To work faster it holds site addresses in memory for up to two days, without
+  anything about who asked. That is a setting we chose, not something that would be
+  impossible to change. If it ever changes, this page will say so before it happens.</p>
+<p><strong>Who else is involved.</strong> The servers are rented from <strong>Fly.io,
+  Inc.</strong> and stand in Frankfurt, Germany, and Tokyo, Japan. Your phone connects to
+  Fly.io's network, which decrypts the question and passes it to our server. So Fly.io sees
+  your IP address and handles the question on the way. On iPhone it also attaches your IP
+  address to the request; our server ignores it and does not save it. Fly.io does not
+  publish whether, or for how long, its network keeps connection data. The part of its log
+  that we can see lists technical errors, and the entries we checked on 24 December 2026
+  held no visitor addresses and no site names. See
+  <a href="https://fly.io/legal/privacy-policy/" rel="nofollow">Fly.io's privacy
+  policy</a>.</p>
+<p>To find an address, our server asks the name servers responsible for that site. They see
+  our server, not you.</p>
+<p><strong>If you used the shield before.</strong> Versions up to 1.8.3 on iPhone and 1.4.0
+  on Android sent these questions to Mullvad's public DNS service, which closed on
+  2 November 2026. When you open version 1.8.4 or later on iPhone, the app moves your shield
+  to our server. Android doesn't let an app change this setting, so there the shield stays on
+  the old address until you enter the new one yourself.</p>
+<p><strong>Your choice.</strong> On iPhone you can enter your own NextDNS configuration
+  instead. Then the questions go to NextDNS under its own policy, and not to us. On Android
+  you can enter any other address in the same setting. Turning the shield off in your phone's
+  settings (on Android: Private DNS) ends all of this immediately.</p>
 
 <h3>Blocklist updates</h3>
 <p>The app periodically downloads public gambling-domain lists from jsDelivr and
@@ -333,10 +355,13 @@
         only while we advertise on Meta, and on the same switch ending it</td>
     </tr>
     <tr>
-      <td>DNS lookups, while the shield is enabled</td>
-      <td>Block gambling domains device-wide</td>
-      <td><strong>Art. 6(1)(a)</strong> — your consent, given by enabling the shield and
-        approving the iOS dialog; withdrawable at any time by turning it off</td>
+      <td>Names of the sites your phone looks up, and the IP address the request comes from,
+        while the shield is on</td>
+      <td>Block gambling sites in every app</td>
+      <td><strong>Art. 6(1)(a) and Art. 9(2)(a)</strong>: your explicit consent, given by
+        turning the shield on. On iPhone you approve the iOS dialog, on Android you enter our
+        address in the phone's settings. You can withdraw it at any time by turning the shield
+        off</td>
     </tr>
     <tr>
       <td>A line you choose to email us for publication</td>
@@ -357,9 +382,11 @@
   information about health and about a possible behavioural addiction, which is
   special-category data under <strong>Art. 9</strong>. That is exactly why the app is
   designed the way it is: that data never reaches us, so we never rely on an Art. 9
-  condition for it. The one exception is a line you choose to email us for publication:
-  it can reveal the same thing, so for that we rely on your explicit consent under
-  Art. 9(2)(a).</p>
+  condition for it. There are two exceptions, and for both we rely on your
+  explicit consent under Art. 9(2)(a). One is a line you choose to email us for publication.
+  The other is the DNS shield: the sites a phone looks up can say something about a person's
+  health, and so can the fact that it uses this shield. We save neither, but our server
+  handles them for a moment, and that counts.</p>
 <p>The harder question is the analytics, and we would rather work through it than wave
   it away. A signal reading <code>funnel.question_04</code> carries no content — but
   Silex is a gambling-recovery app, and the Court of Justice has held that data which
@@ -440,6 +467,12 @@
   receives to decide who sees ads. <em>Read from Meta's Business Tools Terms on
   20 November 2026; we have not verified Meta's transfer mechanism beyond what those
   terms say.</em></p>
+<p><strong>Fly.io</strong> (Fly.io, Inc.) runs the servers behind the DNS shield. It says
+  it acts as our processor for what passes through them, and that it complies with the EU–US
+  Data Privacy Framework, its UK Extension and the Swiss–US framework. Our servers are in
+  Germany and Japan; the European Commission has an adequacy decision for Japan. Your phone
+  may first reach a Fly.io entry point in another country. <em>Read from Fly.io's privacy
+  statement (24 October 2026) and Data Privacy Framework page on 24 December 2026.</em></p>
 <p><strong>Apple</strong> — see Apple's privacy policy for its own transfer safeguards.
   Your private iCloud data is governed by Apple's terms and is not transferred by us,
   because we never hold it.</p>
@@ -447,17 +480,21 @@
   no European Commission adequacy decision. Where you give data to us directly, that is
   a direct collection rather than a Chapter V transfer (per EDPB Guidelines 05/2021 on
   the interplay of Art. 3 and Chapter V). In practice there is almost nothing to
-  collect: there is no account, and the only personal data we can see is the pseudonymous
+  collect: there is no account, and the only personal data we can look at is the pseudonymous
   subscription record in RevenueCat's dashboard, the aggregate counts in
-  TelemetryDeck's, and the per-install records in AppsFlyer's.</p>
+  TelemetryDeck's, and the per-install records in AppsFlyer's. DNS lookups pass
+  through our server but are not saved, so there is nothing to look at.</p>
 
 <h2>5. How long anything is kept</h2>
 <ul>
   <li><strong>On your device and in your private iCloud:</strong> until you delete it.
     We cannot delete it for you, and we cannot stop you deleting it.</li>
-  <li><strong>On our systems:</strong> nothing. The two small services in sections 14 and 15
-    keep no records. The third-party servers holding anything of ours are RevenueCat's, TelemetryDeck's and AppsFlyer's —
+  <li><strong>On our systems:</strong> nothing about you. The DNS server keeps no record of
+    lookups, and the two small services in sections 14 and 15 keep no records. The third-party servers holding anything of ours are RevenueCat's, TelemetryDeck's and AppsFlyer's —
     see below.</li>
+  <li><strong>DNS lookups:</strong> answered and not saved. Site addresses stay in the
+    server's memory for up to two days, without anything about who asked. We don't know how
+    long Fly.io keeps its own connection data, because it doesn't publish that.</li>
   <li><strong>A line you emailed us for publication:</strong> for as long as we use your
     words, until you ask us to stop. See section 2.</li>
   <li><strong>Purchase records:</strong> retained by Apple and RevenueCat under their
@@ -490,9 +527,8 @@
   (also reachable at
   <a href="mailto:stopgamblesupport@gmail.com">stopgamblesupport@gmail.com</a>, the
   address shown inside current builds of the app)</p>
-<p>We have not appointed a Data Protection Officer; we are not required to, because we
-  carry out no large-scale monitoring and hold no special-category data on our systems
-  (see §3).</p>
+<p>We have not appointed a Data Protection Officer; we believe we are not required
+  to: we don't monitor anyone, and we store no special-category data on our systems (see §3).</p>
 
 <h2>7. Your rights</h2>
 <p>If you are in the EEA or UK you have the right to <strong>access</strong> your data,
@@ -523,6 +559,8 @@
     have what AppsFlyer already holds about your install deleted, use AppsFlyer's own form
     (section 2). We cannot look your install up for you, for the reason above: we hold
     nothing that ties an install to a person.</li>
+  <li><strong>DNS lookups</strong>: we save none, so there is nothing to show, correct or
+    delete. Turning the shield off withdraws your consent and stops them at once.</li>
 </ul>
 <p>Write to <a href="mailto:support@trysilex.com">support@trysilex.com</a> and we will
   respond within one month, as required by Art. 12(3).</p>
@@ -543,7 +581,7 @@
 
 <h2>9. Sensitive information, and why the design is the policy</h2>
 <p>What you record here concerns your health and your finances, and we treat it that
-  way. No accounts to breach, nothing on any server of ours to subpoena, and nothing held by any
+  way. No accounts to breach, no record on any server of ours to hand over, and nothing held by any
   vendor that could be read back as <em>your</em> recovery. The strongest protection we
   can offer is not holding your data at all — and that part is structural rather than a
   promise: there is no key, no backup and no copy, so there is nothing to quietly reverse
@@ -565,6 +603,10 @@
   "Meta ads"). Nothing you recorded leaves your phone and the switch still covers it,
   but for as long as it lasts we can no longer say that no advertising company learns
   of a single install. If it ends, the date goes here.</p>
+<p>At the end of December 2026 there was a fourth. Mullvad closed the public DNS service our
+  shield relied on, so we now run that server ourselves. Before, we could say we were not in
+  the path of your lookups. Now we are, whenever the shield is on. We save none of them, and
+  the shield is still off until you turn it on.</p>
 
 <h2>10. Children</h2>
 <p>Silex is intended for adults and is not directed at children. We do not knowingly
@@ -593,6 +635,9 @@
   it on, and that was switched on in AppsFlyer's settings, not in an app release. So
   there were no release notes to name it in. It is named here on the day it began, the
   existing switch covers it, and the next release's notes will mention it.</p>
+<p>Moving the DNS shield to our own server, in version 1.8.4 on iPhone and 1.4.1 on Android,
+  is a material change. It is named here and in the release notes of those versions. The
+  control is the one that was always there: the shield itself.</p>
 
 <h2>12. Contact</h2>
 <p><a href="mailto:support@trysilex.com">support@trysilex.com</a></p>
