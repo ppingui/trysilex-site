@@ -2,7 +2,7 @@
 
 # Så blockerar du spelsajter och spelappar på iPhone
 
-Av [Kyrylo Lozovyi](https://trysilex.com/sv/om-silex/) · 25 november 2026
+Av [Kyrylo Lozovyi](https://trysilex.com/sv/om-silex/) · 25 november 2026 · Uppdaterad 29 december 2026
 
 **Kort svar:** Skärmtid räcker inte ensamt. Det som håller är kombinationen: en **DNS-profil för hela telefonen** (täcker alla appar och webbläsare), **Skärmtid med en lösenkod som någon annan har** (stoppar ominstallation) och två lager utanför telefonen: **Spelpaus**, som inte kan avslutas i förtid, och en **spärr på pengarna hos banken**. Att ställa in alltihop tar ungefär en halvtimme.
 
@@ -55,7 +55,7 @@ iOS låter en app eller en konfigurationsprofil installera en inställning för 
 
 Gratis och betalda alternativ som filtrerar spel om pengar:
 
-- **Mullvads öppna DoH-tjänst**: en gratis ”family”-variant som blockerar spel om pengar bland flera kategorier, med en publicerad policy om att inget loggas.
+- **DNS4EU:s variant med barnskydd**: gratis, för personer i EU. Den blockerar spel om pengar tillsammans med vuxeninnehåll, våld och droger.
 - **NextDNS**: gratisnivå som räcker för måttlig användning, med en blockeringslista för spel som du slår på plus en stor katalog med listor från andra användare.
 - **Control D**: samma idé, filtrering per kategori, gratisnivå finns.
 - **En blockerare som installerar profilen åt dig**, till exempel [Silex](https://trysilex.com/sv/), som ställer in en krypterad DNS-sköld och slår ihop öppna listor med speldomäner så att du slipper sköta någon själv.

@@ -48,7 +48,7 @@
   <a href="https://trysilex.com/privacy/">englanninkielisestä versiosta</a>, sovelletaan
   englanninkielistä versiota.</p>
 
-<p class="small">Päivitetty viimeksi 14. joulukuuta 2026. Selosteen varsinainen versio
+<p class="small">Päivitetty viimeksi 29. joulukuuta 2026. Selosteen varsinainen versio
   julkaistaan tällä sivustolla; se korvaa Notionissa olleen kopion, johon sovelluksen
   vanhemmat versiot linkittävät.</p>
 
@@ -57,9 +57,7 @@
 
 <p><em>Me</em> emme tallenna sinusta mitään millekään palvelimelle, meillä ei ole
   käyttäjätilejä eikä meillä ole mitään keinoa lukea, mitä kirjoitat tässä sovelluksessa.
-  (Ainoa palvelimilla ajamamme koodi on kaksi vapaaehtoista työkalua, joilla ei ole tekemistä
-  sovelluksen kanssa: kohdan 14 Notion-liitin ja kohdan 15 Silex Help. Kumpikaan ei säilytä
-  mitään.) Kahdella ulkopuolisella taholla on kuitenkin palvelimia, jotka saavat
+  Meillä on kuitenkin muutama palvelin. Yksi ryhmä kuuluu sovellukseen: jos otat DNS-kilven käyttöön, puhelimesi kysyy palvelimeltamme jokaisen avaamansa sivuston osoitetta, emmekä tallenna siitä mitään (kohta 2). Kaksi muuta ovat vapaaehtoisia työkaluja sovelluksen ulkopuolella: kohdan 14 Notion-liitin ja kohdan 15 Silex Help. Nekään eivät säilytä mitään. Kahdella ulkopuolisella taholla on kuitenkin palvelimia, jotka saavat
   jotain: analytiikkapalvelulle lähetetään niiden näkymien <em>nimet</em>, joihin pääset,
   ja mainosten mittauspalvelulle kerrotaan, että sovellus asennettiin ja seurasiko siitä
   kokeilujakso tai osto. Yksi kytkin Asetuksissa lopettaa molemmat. Tällä sivulla kerrotaan
@@ -114,15 +112,12 @@
   tietosuojakäytäntö</a>.</p>
 
 <h3>DNS-kilpi, vain jos otat sen käyttöön</h3>
-<p>Kilpi asentaa salatun DNS-määrityksen (DoH), jonka ansiosta rahapelidomainit eivät avaudu
-  sovelluksissasi eivätkä selaimissasi. Kun kilpi on päällä, laitteesi DNS-kyselyihin vastaa
-  <a href="https://mullvad.net/en/help/dns-over-https-and-dns-over-tls" rel="nofollow">Mullvadin
-  julkinen DNS-palvelin</a>, joka noudattaa Mullvadin
-  <a href="https://mullvad.net/en/help/no-logging-data-policy/" rel="nofollow">lokittomuuskäytäntöä</a>.
-  Edistyneet käyttäjät voivat ohjata kyselyt sen sijaan omaan NextDNS-määritykseensä. Mullvad
-  ja NextDNS toimivat näiden kyselyiden osalta itsenäisinä rekisterinpitäjinä omien
-  käytäntöjensä mukaan. Me emme ole siinä välissä emmekä koskaan näe selaamistasi. Kun
-  kytket kilven pois iOS:n asetuksissa, tämä loppuu heti.</p>
+<p>Kun avaat sivuston, puhelin kysyy ensin DNS-palvelimelta sivuston osoitetta. Kilpi lähettää nämä kyselyt salattuina omalle palvelimellemme osoitteeseen <code>dns.trysilex.com</code>. Rahapelisivustojen kohdalla palvelin kieltäytyy vastaamasta, joten ne eivät lataudu. Tämä koskee kaikkia puhelimen sovelluksia ja selaimia, joten kilven ollessa päällä palvelimemme saa jokaisen sellaisen sivuston ja palvelun nimen, jota puhelimesi kysyy. Se ei saa tietää, mitä sivuja avaat tai mitä kirjoitat, eikä se saa mitään itse Silexistä.</p>
+<p><strong>Mitä säilytämme: emme mitään sinusta.</strong> Palvelin on asetettu olemaan kirjaamatta kyselyitä ja vastauksia lokiin. Toimiakseen nopeammin se pitää sivustojen osoitteita muistissa enintään kaksi vuorokautta ilman mitään tietoa siitä, kuka kysyi. Se on meidän valitsemamme asetus, ei jotain, mitä olisi mahdotonta muuttaa. Jos se joskus muuttuu, siitä kerrotaan tällä sivulla ennen muutosta.</p>
+<p><strong>Ketkä muut ovat mukana.</strong> Palvelimet on vuokrattu <strong>Fly.io, Inc.</strong> -yhtiöltä, ja ne sijaitsevat Frankfurtissa Saksassa ja Tokiossa Japanissa. Puhelimesi ottaa yhteyden Fly.io:n verkkoon, joka purkaa kyselyn salauksen ja välittää kyselyn palvelimellemme. Fly.io siis näkee IP-osoitteesi ja käsittelee kyselyn matkalla. iPhonessa verkko myös liittää IP-osoitteesi pyyntöön; palvelimemme ei käytä sitä eikä tallenna sitä. Fly.io ei kerro julkisesti, säilyttääkö sen verkko yhteystietoja tai kuinka kauan. Siinä osassa sen lokia, jonka me näemme, on teknisiä virheitä, eikä 24. joulukuuta 2026 tarkistamissamme merkinnöissä ollut kävijöiden osoitteita eikä sivustojen nimiä. Katso <a href="https://fly.io/legal/privacy-policy/" rel="nofollow">Fly.io:n tietosuojakäytäntö</a>.</p>
+<p>Löytääkseen osoitteen palvelimemme kysyy sitä sivustosta vastaavilta nimipalvelimilta. Ne näkevät palvelimemme, eivät sinua.</p>
+<p><strong>Jos olet käyttänyt kilpeä aiemmin.</strong> iPhonen versiot 1.8.3:een asti ja Androidin versiot 1.4.0:aan asti lähettivät kyselyt Mullvadin julkiseen DNS-palveluun, joka suljettiin 2. marraskuuta 2026. Kun avaat iPhonessa version 1.8.4 tai uudemman, sovellus siirtää kilpesi palvelimellemme. Android ei anna sovellusten muuttaa tätä asetusta, joten siellä vanha osoite pysyy voimassa, kunnes kirjoitat uuden itse.</p>
+<p><strong>Sinä valitset.</strong> iPhonessa voit antaa tilalle oman NextDNS-määrityksesi. Silloin kyselyt menevät NextDNS:lle sen oman käytännön mukaisesti eivätkä meille. Androidissa voit kirjoittaa samaan asetukseen minkä tahansa muun osoitteen. Tämä kaikki loppuu heti, kun kytket kilven pois puhelimen asetuksissa (Androidissa: Yksityinen DNS).</p>
 
 <h3>Estolistojen päivitykset</h3>
 <p>Sovellus lataa aika ajoin julkisia rahapelidomainien listoja jsDelivristä ja GitHubista.
@@ -351,11 +346,9 @@
         niin kauan kuin mainostamme Metassa ja että sama kytkin lopettaa sen</td>
     </tr>
     <tr>
-      <td>DNS-kyselyt, kun kilpi on käytössä</td>
-      <td>Rahapelidomainien estäminen koko laitteessa</td>
-      <td><strong>6 artiklan 1 kohdan a alakohta</strong>: suostumuksesi, jonka annat ottamalla
-        kilven käyttöön ja hyväksymällä iOS:n kysymyksen; voit peruuttaa sen milloin tahansa
-        kytkemällä kilven pois</td>
+      <td>Niiden sivustojen nimet, joita puhelimesi kysyy, ja IP-osoite, josta pyyntö tulee, kun kilpi on päällä</td>
+      <td>Rahapelisivustojen estäminen kaikissa sovelluksissa</td>
+      <td><strong>6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta</strong>: nimenomainen suostumuksesi, jonka annat ottamalla kilven käyttöön. iPhonessa hyväksyt iOS:n kysymyksen, Androidissa kirjoitat osoitteemme puhelimen asetuksiin. Voit peruuttaa sen milloin tahansa kytkemällä kilven pois</td>
     </tr>
     <tr>
       <td>Lause, jonka päätät lähettää meille sähköpostilla julkaistavaksi</td>
@@ -378,9 +371,7 @@
   toiminnallisesta riippuvuudesta. Ne ovat <strong>9 artiklan</strong> mukaisia erityisiin
   henkilötietoryhmiin kuuluvia tietoja. Juuri siksi sovellus on suunniteltu niin kuin se on:
   nuo tiedot eivät koskaan päädy meille, joten emme koskaan nojaa niiden osalta 9 artiklan
-  edellytykseen. Ainoa poikkeus on lause, jonka päätät lähettää meille sähköpostilla
-  julkaistavaksi: se voi paljastaa saman asian, joten sen osalta nojaamme nimenomaiseen
-  suostumukseesi 9 artiklan 2 kohdan a alakohdan nojalla.</p>
+  edellytykseen. Poikkeuksia on kaksi, ja molemmissa nojaamme nimenomaiseen suostumukseesi 9 artiklan 2 kohdan a alakohdan nojalla. Toinen on lause, jonka päätät lähettää meille sähköpostilla julkaistavaksi. Toinen on DNS-kilpi: sivustot, joita puhelin kysyy, voivat kertoa jotain ihmisen terveydestä, ja niin voi myös se, että puhelin käyttää tätä kilpeä. Emme tallenna kumpaakaan, mutta palvelimemme käsittelee niitä hetken, ja sekin lasketaan.</p>
 <p>Vaikeampi kysymys on analytiikka, ja käymme sen mieluummin läpi kuin sivuutamme sen.
   Signaalissa <code>funnel.question_04</code> ei ole sisältöä. Silex on kuitenkin sovellus
   rahapelaamisesta toipumiseen, ja unionin tuomioistuin on katsonut, että myös tieto, joka
@@ -466,6 +457,7 @@
   se käyttää saamiaan tietoja päättääkseen, kuka näkee mainoksia. <em>Luettu Metan Business
   Tools -ehdoista 20. marraskuuta 2026; emme ole varmistaneet Metan siirtomekanismia enempää
   kuin mitä noissa ehdoissa sanotaan.</em></p>
+<p><strong>Fly.io</strong> (Fly.io, Inc.) ylläpitää DNS-kilven palvelimia. Yhtiö kertoo toimivansa henkilötietojen käsittelijänämme sen osalta, mikä kulkee niiden kautta, ja noudattavansa EU:n ja Yhdysvaltojen Data Privacy Framework -järjestelyä, sen Yhdistyneen kuningaskunnan laajennusta sekä Sveitsin ja Yhdysvaltojen järjestelyä. Palvelimemme ovat Saksassa ja Japanissa, ja Euroopan komissio on tehnyt Japanista päätöksen tietosuojan riittävyydestä. Puhelimesi saattaa ensin ottaa yhteyden Fly.io:n liityntäpisteeseen jossain muussa maassa. <em>Luettu Fly.io:n tietosuojakäytännöstä (24. lokakuuta 2026) ja Data Privacy Framework -sivulta 24. joulukuuta 2026.</em></p>
 <p><strong>Apple</strong>: katso Applen tietosuojakäytännöstä sen omat siirtoja koskevat
   suojatoimet. Yksityisiä iCloud-tietojasi koskevat Applen ehdot, emmekä me siirrä niitä, koska
   ne eivät koskaan ole meillä.</p>
@@ -473,18 +465,18 @@
   ei ole Euroopan komission päätöstä tietosuojan riittävyydestä. Kun annat tietoja suoraan meille,
   kyse on suorasta keräämisestä eikä V luvun mukaisesta siirrosta (Euroopan tietosuojaneuvoston
   ohjeet 05/2021, jotka koskevat 3 artiklan ja V luvun välistä suhdetta). Käytännössä kerättävää
-  ei juuri ole: tiliä ei ole, ja ainoat henkilötiedot, jotka me näemme, ovat pseudonyymi
+  ei juuri ole: tiliä ei ole, ja ainoat henkilötiedot, joita voimme katsoa, ovat pseudonyymi
   tilaustieto RevenueCatin hallintanäkymässä, kootut luvut TelemetryDeckin näkymässä ja
-  asennuskohtaiset tiedot AppsFlyerin näkymässä.</p>
+  asennuskohtaiset tiedot AppsFlyerin näkymässä. DNS-kyselyt kulkevat palvelimemme kautta, mutta niitä ei tallenneta, joten niissä ei ole mitään katsottavaa.</p>
 
 <h2>5. Kuinka kauan mitäkin säilytetään</h2>
 <ul>
   <li><strong>Laitteellasi ja yksityisessä iCloudissasi:</strong> kunnes poistat ne. Me emme voi
     poistaa niitä puolestasi emmekä estää sinua poistamasta niitä.</li>
-  <li><strong>Meidän järjestelmissämme:</strong> ei mitään. Kohtien 14 ja 15 kaksi pientä palvelua
-    eivät säilytä mitään tietoja.
+  <li><strong>Meidän järjestelmissämme:</strong> ei mitään sinusta. DNS-palvelin ei tallenna kyselyitä, eivätkä kohtien 14 ja 15 kaksi pientä palvelua säilytä mitään tietoja.
     Ulkopuoliset palvelimet, joilla on jotain meihin liittyvää, ovat RevenueCatin,
     TelemetryDeckin ja AppsFlyerin; katso alla.</li>
+  <li><strong>DNS-kyselyt:</strong> niihin vastataan, eikä niitä tallenneta. Sivustojen osoitteet pysyvät palvelimen muistissa enintään kaksi vuorokautta ilman mitään tietoa siitä, kuka kysyi. Emme tiedä, kuinka kauan Fly.io säilyttää omia yhteystietojaan, koska se ei kerro sitä julkisesti.</li>
   <li><strong>Lause, jonka lähetit meille sähköpostilla julkaistavaksi:</strong> niin kauan kuin
     käytämme sanojasi, kunnes pyydät meitä lopettamaan. Katso kohta 2.</li>
   <li><strong>Ostotiedot:</strong> Apple ja RevenueCat säilyttävät ne omien säilytysaikojensa
@@ -516,9 +508,7 @@
   (tavoitat meidät myös osoitteesta
   <a href="mailto:stopgamblesupport@gmail.com">stopgamblesupport@gmail.com</a>, joka näkyy
   sovelluksen nykyisissä versioissa)</p>
-<p>Emme ole nimittäneet tietosuojavastaavaa. Meidän ei tarvitse, koska emme tee laajamittaista
-  seurantaa emmekä säilytä järjestelmissämme erityisiin henkilötietoryhmiin kuuluvia tietoja
-  (katso kohta 3).</p>
+<p>Emme ole nimittäneet tietosuojavastaavaa. Käsityksemme mukaan meidän ei tarvitse: emme seuraa ketään emmekä tallenna järjestelmiimme erityisiin henkilötietoryhmiin kuuluvia tietoja (katso kohta 3).</p>
 
 <h2>7. Oikeutesi</h2>
 <p>Jos olet ETA-alueella tai Yhdistyneessä kuningaskunnassa, sinulla on oikeus <strong>saada
@@ -546,8 +536,8 @@
     koska mikään siinä ei yksilöi sinua.</li>
   <li><strong>Mainosten mittaus</strong>: sama kytkin on vastustuksesi tähänkin. Jos haluat, että
     AppsFlyerin asennuksestasi jo hallussaan pitämät tiedot poistetaan, käytä AppsFlyerin omaa
-    lomaketta (kohta 2). Me emme voi etsiä asennustasi puolestasi edellä kerrotusta syystä: meillä
-    ei ole mitään, mikä yhdistäisi asennuksen ihmiseen.</li>
+    lomaketta (kohta 2). Me emme voi etsiä asennustasi puolestasi edellä kerrotusta syystä: meillä ei ole mitään, mikä yhdistäisi asennuksen ihmiseen.</li>
+  <li><strong>DNS-kyselyt</strong>: emme tallenna niitä, joten ei ole mitään näytettävää, oikaistavaa tai poistettavaa. Kun kytket kilven pois, peruutat suostumuksesi ja kyselyt loppuvat heti.</li>
 </ul>
 <p>Kirjoita osoitteeseen <a href="mailto:support@trysilex.com">support@trysilex.com</a>, niin
   vastaamme kuukauden kuluessa, kuten 12 artiklan 3 kohdassa edellytetään.</p>
@@ -569,8 +559,7 @@
 
 <h2>9. Arkaluonteiset tiedot, ja miksi sovelluksen rakenne on varsinainen käytäntö</h2>
 <p>Se, mitä kirjaat tähän, koskee terveyttäsi ja rahojasi, ja kohtelemme sitä sen mukaisesti. Ei
-  tilejä, joihin murtautua, ei omilla palvelimillamme mitään, minkä voisi vaatia luovutettavaksi
-  oikeuden määräyksellä, eikä millään toimittajalla mitään, mikä olisi luettavissa takaisin <em>sinun</em> toipumiseksesi. Vahvin
+  tilejä, joihin murtautua, ei omilla palvelimillamme mitään tallennettua, minkä voisi luovuttaa, eikä millään toimittajalla mitään, mikä olisi luettavissa takaisin <em>sinun</em> toipumiseksesi. Vahvin
   suoja, jonka voimme tarjota, on se, ettei meillä ole tietojasi lainkaan. Se osa on rakenteellinen
   eikä lupaus: avainta, varmuuskopiota ja kopiota ei ole, joten ei ole mitään, minkä suhteen voisimme hiljaa
   muuttaa mieltämme.</p>
@@ -589,6 +578,7 @@
   mainokset”). Mitään kirjaamaasi ei lähde puhelimestasi, ja kytkin kattaa tämänkin, mutta niin
   kauan kuin tämä kestää, emme voi enää sanoa, ettei yksikään mainosyhtiö saa tietää yhdestäkään
   asennuksesta. Jos se loppuu, päivämäärä tulee tähän.</p>
+<p>Joulukuun 2026 lopussa tuli neljäs. Mullvad sulki julkisen DNS-palvelun, jonka varassa kilpemme oli, joten nyt ylläpidämme palvelinta itse. Aiemmin saatoimme sanoa, ettemme ole kyselyidesi välissä. Nyt olemme, aina kun kilpi on päällä. Emme tallenna niistä yhtäkään, ja kilpi on yhä pois päältä, kunnes otat sen käyttöön.</p>
 
 <h2>10. Lapset</h2>
 <p>Silex on tarkoitettu aikuisille eikä sitä ole suunnattu lapsille. Emme tietoisesti kerää tietoja
@@ -615,8 +605,8 @@
   osannut ennakoida. Mitään uutta ei lähde laitteeltasi. Muuttunut on se, että AppsFlyer välittää
   osan siitä eteenpäin, ja se kytkettiin päälle AppsFlyerin asetuksissa eikä sovelluksen
   julkaisussa. Siksi ei ollut versiotietoja, joissa sen olisi voinut nimetä. Se nimetään tässä
-  alkamispäivänään, olemassa oleva kytkin kattaa sen, ja seuraavan julkaisun versiotiedot
-  mainitsevat sen.</p>
+  alkamispäivänään, olemassa oleva kytkin kattaa sen, ja seuraavan julkaisun versiotiedot mainitsevat sen.</p>
+<p>DNS-kilven siirtyminen omalle palvelimellemme iPhonen versiossa 1.8.4 ja Androidin versiossa 1.4.1 on olennainen muutos. Se nimetään tässä ja noiden versioiden versiotiedoissa. Hallintakeino on sama kuin aina ennenkin: itse kilpi.</p>
 
 <h2>12. Yhteystiedot</h2>
 <p><a href="mailto:support@trysilex.com">support@trysilex.com</a></p>

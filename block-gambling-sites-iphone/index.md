@@ -2,7 +2,7 @@
 
 # How to block gambling sites and apps on iPhone
 
-By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated November 25, 2026
+By [Kyrylo Lozovyi](https://trysilex.com/about/) · August 10, 2026 · Updated December 29, 2026
 
 **Short answer:** Screen Time alone won't do it. The combination that holds is: a **system-wide DNS profile** (covers every app and browser), **Screen Time restrictions with the passcode held by someone else** (stops reinstalling), and the two layers you cannot undo in a craving: **operator self-exclusion** and a **bank gambling block**. Setting up all four takes about 30 minutes.
 
@@ -55,7 +55,7 @@ iOS lets an app or a configuration profile install an encrypted-DNS (DoH) settin
 
 Free and paid options that filter gambling:
 
-- **Mullvad's public DoH resolvers**: a free "family" resolver that blocks gambling among other categories, run under a published no-logging policy.
+- **DNS4EU's child-protection resolver**: free, meant for people in the EU. It blocks gambling along with adult content, violence and drugs.
 - **NextDNS**: free tier for moderate query volumes, with a gambling blocklist you switch on plus a large catalogue of community lists.
 - **Control D**: similar idea, category filtering, free tier available.
 - **A blocker app that installs the profile for you**, including [Silex](https://trysilex.com/), which sets up an encrypted-DNS shield and merges public gambling-domain lists so you never maintain one by hand.

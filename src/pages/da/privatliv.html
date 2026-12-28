@@ -3,7 +3,7 @@
   "slug": "privatliv",
   "en": "privacy",
   "type": "page",
-  "updated": "2026-11-25",
+  "updated": "2026-12-29",
   "title": "Privatlivspolitik – Silex",
   "description": "Silex gemmer intet om dig på nogen server, har ingen konti og kan ikke læse, hvad du skriver. Hele GDPR-teksten og de få tilfælde, hvor data forlader telefonen.",
   "h1": "Privatlivspolitik"
@@ -12,14 +12,13 @@
 <p class="small">Dette er en oversættelse. Hvis den afviger fra den <a href="https://trysilex.com/privacy/">engelske
   version</a>, er det den engelske version, der gælder.</p>
 
-<p class="small">Senest opdateret: 14. december 2026. Den engelske version på trysilex.com er originalen. Den
+<p class="small">Senest opdateret: 29. december 2026. Den engelske version på trysilex.com er originalen. Den
   erstatter den kopi hos Notion, som ældre versioner af appen linker til.</p>
 
 <p class="lede">Silex er bygget på ét princip: <strong>din bedring er ingens datasæt.</strong></p>
 
 <p><em>Vi</em> gemmer intet om dig på nogen server, har ingen konti og har ingen mulighed for at læse noget af det, du
-  skriver i appen. (Den eneste kode, vi kører på servere, er to valgfrie værktøjer, der intet har med appen at
-  gøre: Notion-forbindelsen i afsnit 14 og Silex Help i afsnit 15. Ingen af dem gemmer noget.) To tredjeparter driver servere, der modtager noget: en analysetjeneste får tilsendt
+  skriver i appen. Vi driver dog nogle få servere. Den ene gruppe hører til appen: slår du DNS-skjoldet til, spørger telefonen vores server om adressen på hver side, den åbner, og vi gemmer intet om det (afsnit 2). De to andre er valgfrie værktøjer uden for appen: Notion-forbindelsen i afsnit 14 og Silex Help i afsnit 15. De gemmer heller ikke noget. To tredjeparter driver servere, der modtager noget: en analysetjeneste får tilsendt
   <em>navnene</em> på de skærme, du når til, og en tjeneste til annoncemåling får at vide, at appen blev installeret,
   og om det førte til en prøveperiode eller et køb. Én kontakt i Indstillinger stopper begge dele. Denne side
   forklarer præcis, hvad det betyder, også de få steder, hvor data faktisk forlader din telefon, for en
@@ -64,13 +63,12 @@
   <a href="https://www.revenuecat.com/privacy/" rel="nofollow">RevenueCats privatlivspolitik</a>.</p>
 
 <h3>DNS-skjoldet: kun hvis du slår det til</h3>
-<p>Skjoldet installerer en konfiguration til krypteret DNS (DoH), så spildomæner ikke kan slås op i dine apps og
-  browsere. Mens det er slået til, besvares din enheds DNS-opslag af
-  <a href="https://mullvad.net/en/help/dns-over-https-and-dns-over-tls" rel="nofollow">Mullvads offentlige
-  DNS-server</a> efter deres <a href="https://mullvad.net/en/help/no-logging-data-policy/" rel="nofollow">politik om
-  ikke at logge</a>. Øvede brugere kan i stedet pege det mod deres egen NextDNS-konfiguration. Mullvad eller NextDNS
-  er selvstændigt dataansvarlige for de opslag efter deres egne politikker. Vi er ikke inde over opslagene og ser
-  aldrig, hvad du browser. Slår du skjoldet fra i iPhonens Indstillinger, stopper det med det samme.</p>
+<p>Når du åbner en hjemmeside, spørger telefonen først en DNS-server om sidens adresse. Skjoldet sender de spørgsmål, krypteret, til vores egen server på <code>dns.trysilex.com</code>. For spilsider nægter serveren at svare, så de bliver ikke indlæst. Det gælder alle apps og browsere på telefonen, så mens skjoldet er slået til, modtager vores server navnet på hver hjemmeside og tjeneste, telefonen slår op. Den får ikke at vide, hvilke sider du åbner, hvad du skriver, eller noget fra selve Silex.</p>
+<p><strong>Hvad vi gemmer: intet om dig.</strong> Serveren er sat til ikke at logge spørgsmål eller svar. For at arbejde hurtigere har den siders adresser i hukommelsen i op til to døgn, uden noget om, hvem der spurgte. Det er en indstilling, vi har valgt, ikke noget, der ville være umuligt at ændre. Hvis den nogensinde ændres, står det her, før det sker.</p>
+<p><strong>Hvem der ellers er involveret.</strong> Serverne lejes af <strong>Fly.io, Inc.</strong> og står i Frankfurt i Tyskland og i Tokyo i Japan. Telefonen opretter forbindelse til Fly.io's netværk, som dekrypterer spørgsmålet og sender det videre til vores server. Fly.io ser altså din IP-adresse og håndterer spørgsmålet undervejs. På iPhone vedhæfter netværket også din IP-adresse til anmodningen; vores server ser bort fra den og gemmer den ikke. Fly.io oplyser ikke, om eller hvor længe netværket gemmer oplysninger om forbindelser. Den del af deres log, vi kan se, indeholder tekniske fejl, og de poster, vi tjekkede den 24. december 2026, indeholdt hverken besøgendes adresser eller navne på hjemmesider. Se <a href="https://fly.io/legal/privacy-policy/" rel="nofollow">Fly.io's privatlivspolitik</a>.</p>
+<p>For at finde en adresse spørger vores server de navneservere, der har ansvaret for siden. De ser vores server, ikke dig.</p>
+<p><strong>Hvis du har brugt skjoldet før.</strong> Versioner til og med 1.8.3 på iPhone og 1.4.0 på Android sendte spørgsmålene til Mullvads åbne DNS-tjeneste, som lukkede den 2. november 2026. Når du åbner version 1.8.4 eller nyere på iPhone, flytter appen skjoldet til vores server. Android lader ikke apps ændre den indstilling, så dér bliver den gamle adresse stående, indtil du selv skriver den nye ind.</p>
+<p><strong>Dit valg.</strong> På iPhone kan du indtaste din egen NextDNS-konfiguration i stedet. Så går spørgsmålene til NextDNS efter deres egen politik og ikke til os. På Android kan du skrive en hvilken som helst anden adresse i den samme indstilling. Det hele stopper med det samme, når du slår skjoldet fra i telefonens indstillinger (på Android: Privat DNS).</p>
 
 <h3>Opdatering af blokeringslisten</h3>
 <p>Appen henter med mellemrum offentlige lister over spildomæner fra jsDelivr og GitHub. Som ved enhver download af en
@@ -263,10 +261,9 @@
         stopper det</td>
     </tr>
     <tr>
-      <td>DNS-opslag, mens skjoldet er slået til</td>
-      <td>Blokere spildomæner på hele enheden</td>
-      <td><strong>Art. 6, stk. 1, litra a</strong> – dit samtykke, som du giver ved at slå skjoldet til og godkende
-        dialogboksen fra iOS. Du kan til enhver tid trække det tilbage ved at slå skjoldet fra</td>
+      <td>Navnene på de hjemmesider, telefonen slår op, og den IP-adresse, anmodningen kommer fra, mens skjoldet er slået til</td>
+      <td>Blokere spilsider i alle apps</td>
+      <td><strong>Art. 6, stk. 1, litra a, og art. 9, stk. 2, litra a</strong>: dit udtrykkelige samtykke, som du giver ved at slå skjoldet til. På iPhone godkender du dialogboksen fra iOS, på Android skriver du vores adresse ind i telefonens indstillinger. Du kan til enhver tid trække det tilbage ved at slå skjoldet fra</td>
     </tr>
     <tr>
       <td>Et par ord, du vælger at sende os på e-mail til offentliggørelse</td>
@@ -286,9 +283,7 @@
 <p><strong>Særlige kategorier af personoplysninger (helbredsoplysninger).</strong> Det, du registrerer her, afslører
   oplysninger om helbred og om en mulig adfærdsafhængighed, og det er en særlig kategori af personoplysninger efter
   <strong>art. 9</strong>. Det er netop derfor, appen er designet, som den er: de oplysninger når aldrig frem til os,
-  så vi støtter os aldrig på en betingelse i art. 9 for dem. Den eneste undtagelse er et par ord, du vælger at sende
-  os på e-mail til offentliggørelse: de kan afsløre det samme, så for dem støtter vi os på dit udtrykkelige samtykke
-  efter art. 9, stk. 2, litra a.</p>
+  så vi støtter os aldrig på en betingelse i art. 9 for dem. Der er to undtagelser, og for dem begge støtter vi os på dit udtrykkelige samtykke efter art. 9, stk. 2, litra a. Den ene er et par ord, du vælger at sende os på e-mail til offentliggørelse. Den anden er DNS-skjoldet: de hjemmesider, en telefon slår op, kan sige noget om en persons helbred, og det kan det også, at telefonen bruger dette skjold. Vi gemmer ingen af delene, men vores server håndterer dem et øjeblik, og det tæller.</p>
 <p>Det sværere spørgsmål er analysen, og vi vil hellere arbejde os igennem det end vifte det væk. Et signal, der lyder
   <code>funnel.question_04</code>, rummer intet indhold. Men Silex er en app til folk, der vil fri af pengespil, og
   EU-Domstolen har fastslået, at data, der kun <em>indirekte</em> afslører en særlig kategori, alligevel er omfattet
@@ -356,22 +351,21 @@
   dataansvarlig med os, når den bruger det, den modtager, til at bestemme, hvem der ser annoncer. <em>Læst i Metas
   Business Tools Terms den 20. november 2026. Vi har ikke kontrolleret Metas overførselsmekanisme ud over det, de
   vilkår siger.</em></p>
+<p><strong>Fly.io</strong> (Fly.io, Inc.) driver serverne bag DNS-skjoldet. Virksomheden oplyser, at den er vores databehandler for det, der passerer gennem dem, og at den følger EU–US Data Privacy Framework, den britiske udvidelse og rammen mellem Schweiz og USA. Vores servere står i Tyskland og Japan, og Europa-Kommissionen har en afgørelse om tilstrækkeligt beskyttelsesniveau for Japan. Telefonen kan først nå et af Fly.io's adgangspunkter i et andet land. <em>Læst i Fly.io's privatlivspolitik (24. oktober 2026) og på siden om Data Privacy Framework den 24. december 2026.</em></p>
 <p><strong>Apple</strong>: se Apples privatlivspolitik for dens egne garantier ved overførsel. Dine private
   iCloud-data er underlagt Apples vilkår og overføres ikke af os, fordi vi aldrig har dem.</p>
 <p><strong>Os.</strong> Vi er etableret i Ukraine, som ligger uden for EØS og ikke er omfattet af en afgørelse fra
   Europa-Kommissionen om tilstrækkeligt beskyttelsesniveau. Når du giver oplysninger direkte til os, er det en direkte
   indsamling og ikke en overførsel efter kapitel V (efter EDPB's retningslinjer 05/2021 om samspillet mellem art. 3 og
-  kapitel V). I praksis er der næsten intet at indsamle: der er ingen konto, og de eneste personoplysninger, vi kan
-  se, er den pseudonymiserede abonnementspost i RevenueCats oversigt, de samlede antal i TelemetryDecks og posterne
-  pr. installation i AppsFlyers.</p>
+  kapitel V). I praksis er der næsten intet at indsamle: der er ingen konto, og de eneste personoplysninger, vi kan se på, er den pseudonymiserede abonnementspost i RevenueCats oversigt, de samlede antal i TelemetryDecks og posterne pr. installation i AppsFlyers. DNS-opslag passerer gennem vores server, men bliver ikke gemt, så dér er der intet at se på.</p>
 
 <h2>5. Hvor længe noget opbevares</h2>
 <ul>
   <li><strong>På din enhed og i din private iCloud:</strong> indtil du sletter det. Vi kan ikke slette det for dig, og
     vi kan ikke forhindre dig i at slette det.</li>
-  <li><strong>På vores systemer:</strong> intet. De to små tjenester i afsnit 14 og 15 gemmer ingen
-    oplysninger. De tredjepartsservere, der har noget, som
+  <li><strong>På vores systemer:</strong> intet om dig. DNS-serveren gemmer ingen opslag, og de to små tjenester i afsnit 14 og 15 gemmer ingen oplysninger. De tredjepartsservere, der har noget, som
     er vores, er RevenueCats, TelemetryDecks og AppsFlyers. Se nedenfor.</li>
+  <li><strong>DNS-opslag:</strong> bliver besvaret og ikke gemt. Siders adresser ligger i serverens hukommelse i op til to døgn, uden noget om, hvem der spurgte. Vi ved ikke, hvor længe Fly.io gemmer sine egne oplysninger om forbindelser, fordi de ikke oplyser det.</li>
   <li><strong>Et par ord, du har sendt os på e-mail til offentliggørelse:</strong> så længe vi bruger dine ord, indtil
     du beder os om at stoppe. Se afsnit 2.</li>
   <li><strong>Købsoplysninger:</strong> opbevares af Apple og RevenueCat efter deres egne opbevaringsplaner og i det
@@ -397,8 +391,7 @@
   <strong>Kontakt om privatliv:</strong> <a href="mailto:support@trysilex.com">support@trysilex.com</a> (kan også
   kontaktes på <a href="mailto:stopgamblesupport@gmail.com">stopgamblesupport@gmail.com</a>, den adresse, der vises i
   de nuværende versioner af appen)</p>
-<p>Vi har ikke udpeget en databeskyttelsesrådgiver. Det har vi ikke pligt til, fordi vi ikke foretager overvågning i
-  stort omfang og ikke har særlige kategorier af personoplysninger på vores systemer (se afsnit 3).</p>
+<p>Vi har ikke udpeget en databeskyttelsesrådgiver. Vi mener ikke, at vi har pligt til det: vi overvåger ingen, og vi gemmer ingen særlige kategorier af personoplysninger på vores systemer (se afsnit 3).</p>
 
 <h2>7. Dine rettigheder</h2>
 <p>Befinder du dig i EØS eller Storbritannien, har du ret til <strong>indsigt</strong> i dine data, til
@@ -424,6 +417,7 @@
   <li><strong>Annoncemåling:</strong> den samme kontakt er også din indsigelse mod dette. Vil du have det, AppsFlyer
     allerede har om din installation, slettet, så brug AppsFlyers egen formular (afsnit 2). Vi kan ikke slå din
     installation op for dig, af grunden ovenfor: vi har intet, der knytter en installation til en person.</li>
+  <li><strong>DNS-opslag:</strong> vi gemmer ingen, så der er intet at vise, rette eller slette. Når du slår skjoldet fra, trækker du dit samtykke tilbage, og opslagene stopper med det samme.</li>
 </ul>
 <p>Skriv til <a href="mailto:support@trysilex.com">support@trysilex.com</a>, så svarer vi inden for en måned, som art.
   12, stk. 3, kræver.</p>
@@ -442,7 +436,7 @@
 
 <h2>9. Følsomme oplysninger, og hvorfor designet er politikken</h2>
 <p>Det, du registrerer her, handler om dit helbred og din økonomi, og sådan behandler vi det. Der er ingen konti at
-  bryde ind i, intet på nogen server hos os at kræve udleveret og intet hos nogen leverandør, der kunne læses som <em>din</em>
+  bryde ind i, ingen oplysninger på nogen server hos os at udlevere og intet hos nogen leverandør, der kunne læses som <em>din</em>
   bedring. Den stærkeste beskyttelse, vi kan give, er slet ikke at have dine data. Den del ligger i konstruktionen og
   er ikke bare et løfte: der er ingen nøgle, ingen sikkerhedskopi og ingen kopi, så der er intet, vi i stilhed kan
   ombestemme os om.</p>
@@ -460,6 +454,7 @@
   Instagram, får Meta at vide, at en installation findes (afsnit 2, »Annoncer hos Meta«). Intet, du har registreret,
   forlader din telefon, og kontakten dækker det stadig, men så længe det varer, kan vi ikke længere sige, at ingen
   annoncevirksomhed får kendskab til en enkelt installation. Hvis det slutter, skriver vi datoen her.</p>
+<p>I slutningen af december 2026 kom en fjerde. Mullvad lukkede den åbne DNS-tjeneste, som skjoldet byggede på, så nu driver vi selv den server. Før kunne vi sige, at vi ikke var inde over dine opslag. Det er vi nu, så længe skjoldet er slået til. Vi gemmer ingen af dem, og skjoldet er stadig slået fra, indtil du slår det til.</p>
 
 <h2>10. Børn</h2>
 <p>Silex er beregnet til voksne og henvender sig ikke til børn. Vi indsamler ikke bevidst oplysninger fra nogen under
@@ -484,6 +479,7 @@
   noget nyt din enhed. Det, der er ændret, er, at AppsFlyer sender en del af det videre, og det blev slået til i
   AppsFlyers indstillinger, ikke i en version af appen. Der var derfor ingen versionsnoter at nævne det i. Det nævnes
   her den dag, det begyndte, den eksisterende kontakt dækker det, og noterne til den næste version vil nævne det.</p>
+<p>At DNS-skjoldet flytter til vores egen server, i version 1.8.4 på iPhone og 1.4.1 på Android, er en væsentlig ændring. Den nævnes her og i noterne til de versioner. Kontrollen er den, der altid har været der: selve skjoldet.</p>
 
 <h2>12. Kontakt</h2>
 <p><a href="mailto:support@trysilex.com">support@trysilex.com</a></p>

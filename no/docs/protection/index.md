@@ -6,7 +6,7 @@ Vern-fanen viser fem lag som en ring, *Beskyttelseslag: N/5*. To slås på i app
 
 ## 1. DNS-skjold for hele systemet
 
-Skjoldet er det største enkeltlaget. Det installerer en innstilling for kryptert DNS (DNS over HTTPS) som gjør at spilldomener ikke lastes i noen app eller nettleser på telefonen, ikke bare i Safari. Oppslagene besvares av Mullvads DNS-tjeneste for familier, som har en policy om ikke å logge; Silex er ikke med i den veien og ser aldri hva du surfer på. I tillegg til pengespill filtrerer familietjenesten også reklame, sporing, skadelig programvare og voksensider.
+Skjoldet er det største enkeltlaget. Det installerer en innstilling for kryptert DNS (DNS over HTTPS) som gjør at spilldomener ikke lastes i noen app eller nettleser på telefonen, ikke bare i Safari. Oppslagene besvares av vår egen server, som ikke lagrer dem. Den blokkerer bare spillsider, ikke reklame eller voksensider.
 
 1. Åpne **Vern** i Silex og trykk på DNS-skjoldet (eller på rådet *Slå på skjoldet ditt* mot slutten av dag 1).
 2. Godkjenn dialogen der iOS spør om å legge til en DNS-konfigurasjon.

@@ -14,10 +14,10 @@ Silex har ingen kontoer og ingen egen server som lagrer noe om deg. Denne siden 
 - **Abonnement (RevenueCat).** Kjøpskvitteringer og en anonym bruker-ID for appen, så abonnementet ditt virker og kan gjenopprettes. RevenueCat får også Apples anonyme token for annonseattribusjon, hvis det finnes et.
 - **Anonym bruk (TelemetryDeck).** Hvilke skjermer og steg som blir brukt, uten navn, svar eller beløp. Slå det av i Innstillinger med *Del anonym bruk*.
 - **Annonsemåling (AppsFlyer).** At appen ble installert, og om det førte til en prøveperiode eller et kjøp, så vi kan se hvilke annonser det er verdt å betale for. Ingen annonse-ID og ingenting du skriver. Fra 22. november 2026, så lenge vi annonserer på Facebook og Instagram, gir AppsFlyer opplysningen om at appen er installert og åpnet videre til Meta, så Meta kan telle hva annonsene deres fører til; [personvernerklæringen](https://trysilex.com/no/personvern/) sier nøyaktig hva den inneholder. Den samme bryteren, *Del anonym bruk*, slår av alt dette.
-- **DNS-oppslag** går, mens skjoldet er på, til Mullvads DNS-tjeneste, som har en policy om ikke å logge. Silex ser dem aldri.
+- **DNS-oppslag** går, mens skjoldet er på, til vår egen server, som ikke lagrer dem.
 - **Oppdateringer av blokkeringslisten.** Silex laster ned den offentlige blokkeringslisten for pengespill fra et innholdsnettverk (CDN). Ingenting om deg sendes med forespørselen.
 
-Silex sender ingenting du skriver, og ingenting om nettstedene du besøker.
+Silex sender ingenting du skriver. Navnene på nettsteder du åpner, når oss bare mens skjoldet er på, og vi lagrer dem ikke.
 
 ## Å slette dataene dine
 

@@ -2,7 +2,7 @@
 
 # Cómo bloquear apuestas y casinos en el iPhone
 
-Por [Kyrylo Lozovyi](https://trysilex.com/about/) · 26 de octubre de 2026 · Actualizado 25 de noviembre de 2026
+Por [Kyrylo Lozovyi](https://trysilex.com/about/) · 26 de octubre de 2026 · Actualizado 29 de diciembre de 2026
 
 **Respuesta corta:** Tiempo de uso solo no basta. La combinación que aguanta es: un **perfil DNS para todo el dispositivo** (cubre todas las apps y navegadores), **Tiempo de uso con el código en manos de otra persona** (impide reinstalar) y las dos barreras que no se deshacen en un impulso: la **autoprohibición** y el **bloqueo de pagos en el banco**. Todo junto lleva unos 30 minutos.
 
@@ -47,7 +47,7 @@ Comprobamos los menús de iOS 27 en iOS 27.1, en el simulador de Apple, el 25 de
 
 Es el método que casi todas las guías se saltan, y el más fuerte de los que viven en el propio teléfono. Toda app y navegador necesita resolver un nombre de dominio antes de conectarse; si la resolución falla, la web de apuestas no carga. Sin extensiones, sin configurar cada navegador, y con datos móviles también.
 
-El iPhone permite que una app o un perfil de configuración instale un DNS cifrado para todo el dispositivo. Si lo apuntas a un servicio que filtra el juego, dejan de cargar todas las casas de apuestas, casinos y tragaperras online. Opciones: los resolvedores públicos de Mullvad (uno «family» gratuito que filtra juego), NextDNS (con lista de juego activable) o una app que lo instale por ti, como [Silex](https://trysilex.com/es/como-dejar-de-apostar/).
+El iPhone permite que una app o un perfil de configuración instale un DNS cifrado para todo el dispositivo. Si lo apuntas a un servicio que filtra el juego, dejan de cargar todas las casas de apuestas, casinos y tragaperras online. Opciones: NextDNS (con lista de juego activable) o una app que lo instale por ti, como [Silex](https://trysilex.com/es/como-dejar-de-apostar/).
 
 Compruébalo: en Ajustes → General → VPN, DNS y gestión de dispositivos debe aparecer tu configuración de DNS seleccionada, y una web de apuestas no debería cargar.
 

@@ -2,7 +2,7 @@
 
 # Bloquer les sites de paris et casinos sur iPhone
 
-Par [Kyrylo Lozovyi](https://trysilex.com/about/) · 26 octobre 2026 · Mis à jour le 25 novembre 2026
+Par [Kyrylo Lozovyi](https://trysilex.com/about/) · 26 octobre 2026 · Mis à jour le 29 décembre 2026
 
 **En bref :** Temps d'écran seul ne suffit pas. La combinaison qui tient : un **profil DNS pour tout l'appareil** (couvre toutes les apps et tous les navigateurs), **Temps d'écran avec un code détenu par quelqu'un d'autre** (empêche de réinstaller), et les deux barrières qui ne se défont pas sur un coup de tête : l'**interdiction volontaire de jeux** de l'ANJ et le **blocage bancaire**. Le tout prend environ 30 minutes.
 
@@ -47,7 +47,7 @@ Nous avons vérifié les menus d'iOS 27 sous iOS 27.1, dans le simulateur d'Appl
 
 C'est la méthode que presque tous les guides oublient, et la plus solide de celles qui vivent sur le téléphone. Chaque app et chaque navigateur doit résoudre un nom de domaine avant de se connecter ; si la résolution échoue, le site ne se charge pas. Pas d'extension, pas de réglage navigateur par navigateur — et en données mobiles aussi.
 
-L'iPhone permet à une app ou à un profil de configuration d'installer un DNS chiffré pour tout l'appareil. S'il pointe vers un service qui filtre les jeux d'argent, plus aucun site de paris, de casino ou de machines à sous ne se charge — y compris les sites illégaux non couverts par l'ANJ. Options : les résolveurs publics de Mullvad (un résolveur « family » gratuit qui filtre les jeux), NextDNS (liste jeux d'argent à activer) ou une app qui le configure pour vous, comme [Silex](https://trysilex.com/fr/arreter-de-jouer-aux-jeux-d-argent/).
+L'iPhone permet à une app ou à un profil de configuration d'installer un DNS chiffré pour tout l'appareil. S'il pointe vers un service qui filtre les jeux d'argent, plus aucun site de paris, de casino ou de machines à sous ne se charge — y compris les sites illégaux non couverts par l'ANJ. Options : le résolveur « protection des enfants » de DNS4EU (gratuit, destiné aux personnes dans l'UE, il filtre aussi les jeux), NextDNS (liste jeux d'argent à activer) ou une app qui le configure pour vous, comme [Silex](https://trysilex.com/fr/arreter-de-jouer-aux-jeux-d-argent/).
 
 Vérifiez : dans Réglages → Général → VPN, DNS et gestion de l'appareil, votre configuration DNS doit être sélectionnée, et un site de paris ne doit pas se charger.
 

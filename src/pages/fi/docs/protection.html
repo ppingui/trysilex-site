@@ -4,7 +4,7 @@
   "en": "docs/protection",
   "type": "page",
   "order": 2,
-  "updated": "2026-11-25",
+  "updated": "2026-12-29",
   "title": "Suojakerrokset: DNS-kilpi ja Safari-esto",
   "description": "Miten Silex estää rahapelit: koko järjestelmän DNS-kilpi, Safari-esto sekä pelikielto, pankin esto ja mainosten katkaisu, jotka teet sovelluksen ulkopuolella.",
   "h1": "Suojakerrokset"
@@ -16,10 +16,7 @@
 
 <h2>1. Koko järjestelmän DNS-kilpi</h2>
 <p>Kilpi on kerroksista suurin. Se asentaa salatun DNS-asetuksen (DNS over HTTPS), jonka ansiosta rahapelidomainit
-  eivät lataudu missään puhelimen sovelluksessa tai selaimessa, ei vain Safarissa. Kyselyihin vastaa Mullvadin
-  family-DNS-palvelin Mullvadin lokittomuuskäytännön mukaan. Silex ei ole siinä välissä eikä koskaan näe selaamistasi.
-  Family-palvelin suodattaa rahapelien lisäksi mainokset, seurantaohjelmat, haittaohjelmat ja
-  aikuisviihdesivustot.</p>
+  eivät lataudu missään puhelimen sovelluksessa tai selaimessa, ei vain Safarissa. Kyselyihin vastaa oma palvelimemme, joka ei tallenna niitä. Se estää vain rahapelisivustot, ei mainoksia eikä aikuisviihdesivustoja.</p>
 <ol>
   <li>Avaa Silexissä <strong>Suoja</strong> ja napauta DNS-kilpeä (tai neuvoa <em>Ota kilpesi käyttöön</em>
     päivän 1 loppupuolella).</li>

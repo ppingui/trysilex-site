@@ -14,10 +14,10 @@ Silexillä ei ole tilejä eikä omaa palvelinta, jolla olisi mitään sinusta. T
 - **Tilaukset (RevenueCat).** Ostokuitit ja anonyymi sovelluskäyttäjän tunniste, jotta tilauksesi toimii ja sen voi palauttaa. Se saa myös Applen anonyymin mainosattribuutiotunnuksen, jos sellainen on olemassa.
 - **Anonyymi käyttö (TelemetryDeck).** Mitä näkymiä ja vaiheita käytetään, ilman nimiä, vastauksia tai summia. Kytke se pois Asetuksissa valinnalla *Jaa anonyymit käyttötiedot*.
 - **Mainosten mittaus (AppsFlyer).** Että sovellus asennettiin ja seurasiko siitä kokeilujakso tai osto, jotta tiedämme, mitä mainoksia kannattaa pitää käynnissä. Ei mainostunnistetta eikä mitään kirjoittamaasi. 22. marraskuuta 2026 alkaen, niin kauan kuin mainostamme Facebookissa ja Instagramissa, AppsFlyer välittää asennus- ja avaustiedon Metalle, jotta Meta voi laskea, mitä sen mainokset tuottavat; [tietosuojakäytännössä](https://trysilex.com/fi/tietosuoja/) kerrotaan tarkasti, mitä siinä on. Sama *Jaa anonyymit käyttötiedot* -kytkin sammuttaa tämän kaiken.
-- **DNS-kyselyt** menevät kilven ollessa päällä Mullvadin DNS-palvelimelle sen lokittomuuskäytännön mukaan. Silex ei näe niitä koskaan.
+- **DNS-kyselyt** menevät kilven ollessa päällä omalle palvelimellemme, joka ei tallenna niitä.
 - **Estolistojen päivitykset.** Silex lataa julkisen rahapelien estolistan sisällönjakeluverkosta. Pyynnössä ei lähetetä mitään sinusta.
 
-Silex ei lähetä mitään kirjoittamaasi eikä mitään sivustoista, joilla käyt.
+Silex ei lähetä mitään kirjoittamaasi. Avaamiesi sivustojen nimet päätyvät meille vain kilven ollessa päällä, emmekä tallenna niitä.
 
 ## Tietojesi poistaminen
 

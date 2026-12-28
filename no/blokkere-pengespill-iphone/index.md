@@ -2,7 +2,7 @@
 
 # Slik blokkerer du spillsider og spillapper på iPhone
 
-Av [Kyrylo Lozovyi](https://trysilex.com/no/om-silex/) · 25. november 2026
+Av [Kyrylo Lozovyi](https://trysilex.com/no/om-silex/) · 25. november 2026 · Oppdatert 29. desember 2026
 
 **Kort svar:** Skjermtid alene holder ikke. Det som holder, er kombinasjonen: en **DNS-profil for hele telefonen** (dekker alle apper og nettlesere) eller **Gamban, som er gratis i Norge**, **Skjermtid med en kode noen andre har** (stopper ny installering), og de to lagene du ikke kan angre i suget: **utestenging hos spillselskapene** og **en sperre i banken som bare banken kan oppheve**. Å sette opp alt tar omtrent en halvtime.
 
@@ -55,7 +55,7 @@ iOS lar en app eller en konfigurasjonsprofil installere en innstilling for krypt
 Gratis og betalte valg som filtrerer pengespill:
 
 - **Gamban**: **gratis i Norge**. Du får lisensen av Hjelpelinjen på [800 800 40](tel:80080040) (hverdager 09.00–18.00, chat 11.00–15.00), Spillavhengighet Norge på [477 00 200](tel:47700200) (hverdager 10–15), Norsk Tipping på [62 50 77 70](tel:62507770) eller Rikstoto på [ansvarligspill@rikstoto.no](mailto:ansvarligspill@rikstoto.no). En ferdig app i stedet for en profil du setter opp selv, og den dekker pc-en også.
-- **Mullvads åpne DoH-tjenester**: en gratis «family»-variant som blokkerer pengespill blant flere kategorier, med en publisert policy om at ingenting logges.
+- **DNS4EUs variant med barnebeskyttelse**: gratis, laget for folk i EU. Den blokkerer pengespill sammen med innhold for voksne, vold og narkotika.
 - **NextDNS**: et gratisnivå for moderat bruk, med en blokkeringsliste for pengespill du slår på, pluss en stor katalog med lister fra andre brukere.
 - **Control D**: samme idé, filtrering etter kategori, gratisnivå finnes.
 - **En blokkeringsapp som installerer profilen for deg**, for eksempel [Silex](https://trysilex.com/no/), som setter opp et kryptert DNS-skjold og slår sammen åpne lister med spilldomener, så du slipper å holde noen ved like selv.

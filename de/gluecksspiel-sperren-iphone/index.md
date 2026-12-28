@@ -2,7 +2,7 @@
 
 # Glücksspiel auf dem iPhone sperren
 
-Von [Kyrylo Lozovyi](https://trysilex.com/about/) · 26. Oktober 2026 · Aktualisiert am 25. November 2026
+Von [Kyrylo Lozovyi](https://trysilex.com/about/) · 26. Oktober 2026 · Aktualisiert am 29. Dezember 2026
 
 **Kurz gesagt:** Bildschirmzeit allein reicht nicht. Was hält, ist die Kombination: ein **DNS-Profil fürs ganze Gerät** (deckt alle Apps und Browser ab), **Bildschirmzeit mit einem Code, den jemand anderes kennt** (verhindert Neuinstallation) und die zwei Sperren, die sich im Impuls nicht aufheben lassen: die **OASIS-Selbstsperre** und die **Zahlungssperre bei der Bank**. Alles zusammen dauert etwa 30 Minuten.
 
@@ -47,7 +47,7 @@ Die Menüs von iOS 27 haben wir am 25. November 2026 unter iOS 27.1 in Apples Si
 
 Diese Methode überspringen fast alle Ratgeber, dabei ist sie die stärkste, die auf dem Handy selbst läuft. Jede App und jeder Browser muss einen Domainnamen auflösen, bevor er sich verbindet; scheitert die Auflösung, lädt die Seite nicht. Keine Erweiterung, keine Einstellung pro Browser – und auch im Mobilfunknetz.
 
-Das iPhone erlaubt einer App oder einem Konfigurationsprofil, ein verschlüsseltes DNS fürs ganze Gerät einzurichten. Zeigt es auf einen Dienst, der Glücksspiel filtert, lädt keine Wett-, Casino- oder Slot-Seite mehr – auch keine ohne deutsche Lizenz. Optionen: die öffentlichen Resolver von Mullvad (ein kostenloser «family»-Resolver filtert Glücksspiel), NextDNS (Glücksspiel-Liste zum Einschalten) oder eine App, die das für dich einrichtet, wie [Silex](https://trysilex.com/de/mit-dem-gluecksspiel-aufhoeren/).
+Das iPhone erlaubt einer App oder einem Konfigurationsprofil, ein verschlüsseltes DNS fürs ganze Gerät einzurichten. Zeigt es auf einen Dienst, der Glücksspiel filtert, lädt keine Wett-, Casino- oder Slot-Seite mehr – auch keine ohne deutsche Lizenz. Optionen: der Kinderschutz-Resolver von DNS4EU (kostenlos, für Menschen in der EU, filtert auch Glücksspiel), NextDNS (Glücksspiel-Liste zum Einschalten) oder eine App, die das für dich einrichtet, wie [Silex](https://trysilex.com/de/mit-dem-gluecksspiel-aufhoeren/).
 
 Prüf es: Unter Einstellungen → Allgemein → VPN, DNS & Geräteverwaltung sollte deine DNS-Konfiguration ausgewählt sein, und eine Glücksspielseite sollte nicht laden.
 

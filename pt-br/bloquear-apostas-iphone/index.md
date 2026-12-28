@@ -2,7 +2,7 @@
 
 # Como bloquear bets e cassinos no iPhone
 
-Por [Kyrylo Lozovyi](https://trysilex.com/about/) · 26 de outubro de 2026 · Atualizado em 25 de novembro de 2026
+Por [Kyrylo Lozovyi](https://trysilex.com/about/) · 26 de outubro de 2026 · Atualizado em 29 de dezembro de 2026
 
 **Resposta curta:** Só o Tempo de Uso não basta. A combinação que segura é: um **perfil DNS para o aparelho inteiro** (cobre todos os apps e navegadores), **Tempo de Uso com o código nas mãos de outra pessoa** (impede reinstalar) e as duas barreiras que não se desfazem num impulso: a **autoexclusão na plataforma do governo** e o **bloqueio de pagamentos no banco**. Tudo junto leva uns 30 minutos.
 
@@ -47,7 +47,7 @@ Conferimos os menus do iOS 27 no iOS 27.1, no simulador da Apple, em 25 de novem
 
 É o método que quase todo guia pula, e o mais forte dos que ficam no próprio celular. Todo app e navegador precisa resolver um nome de domínio antes de conectar; se a resolução falha, a bet não carrega. Sem extensão, sem configurar navegador por navegador, e nos dados móveis também.
 
-O iPhone permite que um app ou perfil de configuração instale um DNS criptografado para o aparelho todo. Apontando para um serviço que filtra apostas, nenhuma bet, cassino ou jogo do tigrinho carrega — inclusive os sites não autorizados. Opções: os resolvedores públicos da Mullvad (um «family» gratuito que filtra apostas), o NextDNS (com lista de apostas para ativar) ou um app que instala para você, como o [Silex](https://trysilex.com/pt-br/como-parar-de-apostar/).
+O iPhone permite que um app ou perfil de configuração instale um DNS criptografado para o aparelho todo. Apontando para um serviço que filtra apostas, nenhuma bet, cassino ou jogo do tigrinho carrega — inclusive os sites não autorizados. Opções: o NextDNS (com lista de apostas para ativar) ou um app que instala para você, como o [Silex](https://trysilex.com/pt-br/como-parar-de-apostar/).
 
 Confira: em Ajustes → Geral → VPN, DNS e Gerenciamento de Dispositivos, a sua configuração de DNS deve aparecer selecionada, e um site de apostas não deve carregar.
 

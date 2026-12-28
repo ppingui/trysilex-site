@@ -6,7 +6,7 @@ Fanen Beskyt viser fem lag som en ring, *N/5 lag*. To af dem slår du til i appe
 
 ## 1. DNS-skjold for hele systemet
 
-Skjoldet er det største enkelte lag. Det installerer en indstilling til krypteret DNS (DNS over HTTPS), så spildomæner ikke kan indlæses i nogen app eller browser på telefonen, ikke kun i Safari. Opslagene bliver besvaret af Mullvads DNS-server til familier under Mullvads politik om ikke at logge. Silex er ikke inde over opslagene og ser aldrig, hvad du browser. Ud over pengespil filtrerer serveren også annoncer, sporing, skadelig software og voksensider.
+Skjoldet er det største enkelte lag. Det installerer en indstilling til krypteret DNS (DNS over HTTPS), så spildomæner ikke kan indlæses i nogen app eller browser på telefonen, ikke kun i Safari. Opslagene bliver besvaret af vores egen server, som ikke gemmer dem. Den blokerer kun spilsider, ikke annoncer eller voksensider.
 
 1. Åbn **Beskyt** i Silex, og tryk på DNS-skjoldet (eller på rådet *Slå dit skjold til* hen mod slutningen af dag 1).
 2. Godkend dialogboksen fra iOS, der spørger, om der må tilføjes en DNS-konfiguration.

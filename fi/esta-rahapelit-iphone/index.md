@@ -2,7 +2,7 @@
 
 # Näin estät rahapelisivustot ja -sovellukset iPhonessa
 
-Kirjoittanut [Kyrylo Lozovyi](https://trysilex.com/fi/tietoa-silexista/) · 25. marraskuuta 2026
+Kirjoittanut [Kyrylo Lozovyi](https://trysilex.com/fi/tietoa-silexista/) · 25. marraskuuta 2026 · Päivitetty 29. joulukuuta 2026
 
 **Lyhyesti:** Ruutuaika ei yksin riitä. Yhdistelmä, joka pitää, on tämä: **koko järjestelmän DNS-profiili** (kattaa kaikki sovellukset ja selaimet), **Ruutuajan rajoitukset, joiden pääsykoodi on jollakulla muulla** (estää uudelleenasennuksen), ja kaksi kerrosta, jotka ovat puhelimen ulkopuolella: **pelikielto** ja **rahan reittien sulkeminen**. Puhelimen osuus vie noin 30 minuuttia. Suomessa siitä kannattaa aloittaa, koska kansallista pelikieltorekisteriä ei vielä ole.
 
@@ -57,7 +57,7 @@ iOS antaa sovelluksen tai profiilin asentaa salatun DNS:n (DoH), joka koskee kok
 
 Ilmaisia ja maksullisia vaihtoehtoja, jotka suodattavat rahapelit:
 
-- **Mullvadin julkiset DoH-palvelimet**: ilmainen ”family”-palvelin, joka estää muun muassa rahapelit ja jonka julkisen käytännön mukaan lokeja ei tallenneta.
+- **DNS4EU:n lapsia suojaava palvelin**: ilmainen, tarkoitettu EU:ssa asuville. Se estää rahapelien lisäksi aikuisviihteen, väkivallan ja huumeet.
 - **NextDNS**: ilmainen taso kohtuulliseen käyttöön, kytkettävä rahapelilista ja suuri valikoima yhteisön listoja.
 - **Control D**: sama ajatus, suodatus luokittain, ilmainen taso.
 - **Estosovellus, joka asentaa profiilin puolestasi**, esimerkiksi [Silex](https://trysilex.com/fi/). Se ottaa käyttöön salatun DNS-kilven ja yhdistää julkiset rahapelilistat, joten et ylläpidä listaa itse.

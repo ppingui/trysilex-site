@@ -6,7 +6,7 @@ Fliken Skydd visar fem lager som en ring, *Aktiva lager: N/5*. Två slår du på
 
 ## 1. DNS-sköld för hela systemet
 
-Skölden är det enskilt största lagret. Den lägger in en inställning för krypterad DNS (DNS över HTTPS), så att speldomäner inte laddas i någon app eller webbläsare på telefonen, inte bara i Safari. Uppslagen besvaras av Mullvads DNS-server för familjer, enligt Mullvads policy att inte logga. Silex är inte inblandad i uppslagen och ser aldrig vad du surfar på. Förutom spel om pengar filtrerar servern också annonser, spårare, skadlig kod och vuxensajter.
+Skölden är det enskilt största lagret. Den lägger in en inställning för krypterad DNS (DNS över HTTPS), så att speldomäner inte laddas i någon app eller webbläsare på telefonen, inte bara i Safari. Uppslagen besvaras av vår egen server, som inte sparar dem. Den blockerar bara spelsajter, inte annonser eller vuxensajter.
 
 1. Öppna **Skydd** i Silex och tryck på DNS-skölden (eller på förslaget *Slå på din sköld* mot slutet av dag 1).
 2. Godkänn frågan från iOS om att lägga till en DNS-konfiguration.

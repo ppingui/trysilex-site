@@ -6,7 +6,7 @@ Suoja-välilehti näyttää viisi kerrosta renkaana, *N/5 kerrosta*. Kaksi oteta
 
 ## 1. Koko järjestelmän DNS-kilpi
 
-Kilpi on kerroksista suurin. Se asentaa salatun DNS-asetuksen (DNS over HTTPS), jonka ansiosta rahapelidomainit eivät lataudu missään puhelimen sovelluksessa tai selaimessa, ei vain Safarissa. Kyselyihin vastaa Mullvadin family-DNS-palvelin Mullvadin lokittomuuskäytännön mukaan. Silex ei ole siinä välissä eikä koskaan näe selaamistasi. Family-palvelin suodattaa rahapelien lisäksi mainokset, seurantaohjelmat, haittaohjelmat ja aikuisviihdesivustot.
+Kilpi on kerroksista suurin. Se asentaa salatun DNS-asetuksen (DNS over HTTPS), jonka ansiosta rahapelidomainit eivät lataudu missään puhelimen sovelluksessa tai selaimessa, ei vain Safarissa. Kyselyihin vastaa oma palvelimemme, joka ei tallenna niitä. Se estää vain rahapelisivustot, ei mainoksia eikä aikuisviihdesivustoja.
 
 1. Avaa Silexissä **Suoja** ja napauta DNS-kilpeä (tai neuvoa *Ota kilpesi käyttöön* päivän 1 loppupuolella).
 2. Hyväksy iOS:n kysymys, jossa pyydetään lupaa lisätä DNS-määritys.
